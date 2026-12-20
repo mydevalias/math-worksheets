@@ -3,8 +3,9 @@
 
 import { simpleType } from './simple.js';
 import { expressionsType } from './expressions.js';
+import { equationsType } from './equations.js';
 
-export const PROBLEM_TYPES = [simpleType, expressionsType];
+export const PROBLEM_TYPES = [simpleType, expressionsType, equationsType];
 
 export function findType(id) {
     return PROBLEM_TYPES.find((type) => type.id === id);

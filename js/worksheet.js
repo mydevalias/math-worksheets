@@ -23,6 +23,14 @@ function nowText() {
         ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
 }
 
+// "12 + 8 =", or for an equation "3 x a + 5 = 26   a ="
+export function question(problem) {
+    if (problem.unknown) {
+        return problem.text + '   ' + problem.unknown + ' =';
+    }
+    return problem.text + ' =';
+}
+
 // settings = { type, count, ...the type's own fields }
 // Returns { test } or { error }
 export function generateTest(settings) {
@@ -92,7 +100,7 @@ export function buildText(test, withAnswers) {
         const p = problems[i];
         const answer = withAnswers ? String(p.answer).padEnd(blankWidth) : '_'.repeat(blankWidth);
         const number = String(i + 1).padStart(numberWidth);
-        cells.push(number + ') ' + p.text + ' = ' + answer);
+        cells.push(number + ') ' + question(p) + ' ' + answer);
     }
 
     let cellWidth = 0;
@@ -109,7 +117,7 @@ export function buildText(test, withAnswers) {
     const lines = [];
     lines.push(test.title.toUpperCase() + (withAnswers ? '  -  ANSWERS' : ''));
     lines.push('Date: ' + test.date + '    Name: ______________');
-    lines.push('Test ID: ' + test.id);
+    lines.push((test.number ? 'Test ' + test.number + '    ' : '') + 'ID: ' + test.id);
     lines.push('');
 
     // A blank line between rows leaves room to work, but only if it still fits on one page.

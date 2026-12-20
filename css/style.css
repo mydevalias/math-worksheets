@@ -38,6 +38,7 @@ button.primary { background: #2b5fd9; color: #fff; border-color: #2b5fd9; }
 #problems li.right input { background: #dff3df; border-color: #3a9a3a; }
 #problems li.wrong input { background: #fbe0e0; border-color: #c33; }
 .correction { color: #c33; font-size: 13px; }
+.shown-answer { color: #2a6; font-size: 13px; }
 #error { color: #c33; }
 #score { font-weight: bold; }
 #savedList { padding-left: 18px; }

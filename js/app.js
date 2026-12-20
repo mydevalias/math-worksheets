@@ -1,8 +1,8 @@
 // Page wiring: builds the settings form, shows tests, checks answers.
 
 import { PROBLEM_TYPES, findType } from './problem-types/index.js';
-import { generateTest, buildText } from './worksheet.js';
-import { loadAllTests, saveTest, deleteTest } from './storage.js';
+import { generateTest, buildText, question } from './worksheet.js';
+import { loadAllTests, saveTest, saveNewTest, findTest, deleteTest } from './storage.js';
 
 let currentTest = null;
 
@@ -119,7 +119,7 @@ function showExamples() {
             list.appendChild(item);
             return;
         }
-        item.textContent = problem.text + ' = ' + problem.answer;
+        item.textContent = question(problem) + ' ' + problem.answer;
         list.appendChild(item);
     }
 }
@@ -138,12 +138,13 @@ function downloadText(filename, text) {
 // Tests saved before the counters existed have no such fields.
 function answersSeenText(test) {
     const checked = test.timesChecked || 0;
+    const shown = test.timesAnswersShown || 0;
     const downloaded = test.timesAnswersDownloaded || 0;
-    return 'Answers seen: checked ' + checked + 'x, downloaded ' + downloaded + 'x';
+    return 'Answers seen: checked ' + checked + 'x, shown ' + shown + 'x, downloaded ' + downloaded + 'x';
 }
 
 function showTestHeader(test) {
-    byId('testMeta').textContent = test.date + '  ·  ID: ' + test.id;
+    byId('testMeta').textContent = 'Test ' + test.number + '  ·  ' + test.date + '  ·  ID: ' + test.id;
     byId('answersSeen').textContent = answersSeenText(test);
     byId('score').textContent = test.score === null ? '' : test.score;
 }
@@ -160,10 +161,10 @@ function showTest(test) {
     let longestText = 0;
     for (let i = 0; i < test.problems.length; i++) {
         const p = test.problems[i];
-        longestText = Math.max(longestText, p.text.length);
+        longestText = Math.max(longestText, question(p).length);
         const item = document.createElement('li');
         const label = document.createElement('span');
-        label.textContent = String(i + 1).padStart(2) + ') ' + p.text + ' =';
+        label.textContent = String(i + 1).padStart(2) + ') ' + question(p);
         const input = document.createElement('input');
         input.inputMode = 'numeric';
         input.value = test.typed[i] || '';
@@ -171,7 +172,7 @@ function showTest(test) {
         item.appendChild(input);
         list.appendChild(item);
     }
-    list.classList.toggle('wide', longestText > 18);
+    list.classList.toggle('wide', longestText > 20);
 }
 
 function checkAnswers() {
@@ -214,6 +215,24 @@ function checkAnswers() {
     showSavedList();
 }
 
+// Each answer next to its box, without marking anything right or wrong.
+function showAnswers() {
+    const test = currentTest;
+    const items = document.querySelectorAll('#problems li');
+    for (let i = 0; i < items.length; i++) {
+        if (!items[i].querySelector('.shown-answer')) {
+            const answer = document.createElement('span');
+            answer.className = 'shown-answer';
+            answer.textContent = test.problems[i].answer;
+            items[i].appendChild(answer);
+        }
+    }
+    test.timesAnswersShown = (test.timesAnswersShown || 0) + 1;
+    showTestHeader(test);
+    saveTest(test);
+    showSavedList();
+}
+
 // ---------- Saved tests ----------
 
 function showSavedList() {
@@ -228,7 +247,7 @@ function showSavedList() {
     }
     for (const test of tests) {
         const item = document.createElement('li');
-        item.textContent = test.date + ' — ' + test.title + (test.score ? ' — ' + test.score : '') +
+        item.textContent = 'Test ' + test.number + ' — ' + test.date + ' — ' + test.title + (test.score ? ' — ' + test.score : '') +
             ' — ' + answersSeenText(test) + ' ';
         const id = document.createElement('small');
         id.textContent = test.id;
@@ -269,28 +288,27 @@ function init() {
         const outcome = generateTest(readSettings());
         byId('error').textContent = outcome.error || '';
         if (outcome.test) {
-            saveTest(outcome.test);
-            showTest(outcome.test);
+            showTest(saveNewTest(outcome.test));
             showSavedList();
         }
     };
 
     byId('downloadQuestions').onclick = () => {
-        downloadText('test-' + currentTest.id + '.txt', buildText(currentTest, false));
+        downloadText('test-' + currentTest.number + '.txt', buildText(currentTest, false));
     };
     byId('downloadAnswers').onclick = () => {
         currentTest.timesAnswersDownloaded = (currentTest.timesAnswersDownloaded || 0) + 1;
         saveTest(currentTest);
         showTestHeader(currentTest);
         showSavedList();
-        downloadText('test-' + currentTest.id + '-answers.txt', buildText(currentTest, true));
+        downloadText('test-' + currentTest.number + '-answers.txt', buildText(currentTest, true));
     };
     byId('check').onclick = checkAnswers;
+    byId('showAnswers').onclick = showAnswers;
 
     byId('findButton').onclick = () => {
-        const id = byId('findId').value.trim();
-        const test = loadAllTests()[id];
-        byId('error').textContent = test ? '' : 'No saved test with that ID in this browser.';
+        const test = findTest(byId('findId').value);
+        byId('error').textContent = test ? '' : 'No saved test with that number or ID in this browser.';
         if (test) {
             showTest(test);
         }
