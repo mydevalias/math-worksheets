@@ -1,0 +1,302 @@
+// Page wiring: builds the settings form, shows tests, checks answers.
+
+import { PROBLEM_TYPES, findType } from './problem-types/index.js';
+import { generateTest, buildText } from './worksheet.js';
+import { loadAllTests, saveTest, deleteTest } from './storage.js';
+
+let currentTest = null;
+
+function byId(id) {
+    return document.getElementById(id);
+}
+
+// ---------- Settings form ----------
+
+// A row of clickable buttons. `multiple` lets several be on at once (checkboxes),
+// otherwise exactly one is on (radio buttons).
+function makeChips(field, multiple) {
+    const group = document.createElement('div');
+    group.id = 'field-' + field.name;
+    group.className = 'chips';
+    for (const option of field.options) {
+        const chip = document.createElement('label');
+        chip.className = 'chip';
+        const input = document.createElement('input');
+        input.type = multiple ? 'checkbox' : 'radio';
+        input.name = 'field-' + field.name;
+        input.value = option.value;
+        input.checked = multiple ? field.default.includes(option.value) : option.value === field.default;
+        const main = document.createElement('span');
+        main.className = 'chip-main';
+        main.textContent = option.label;
+        const hint = document.createElement('span');
+        hint.className = 'chip-hint';
+        hint.textContent = option.hint;
+        chip.append(input, main, hint);
+        group.appendChild(chip);
+    }
+    return group;
+}
+
+function makeFieldControl(field) {
+    if (field.kind === 'choice') {
+        return makeChips(field, false);
+    }
+    if (field.kind === 'multi') {
+        return makeChips(field, true);
+    }
+    if (field.kind === 'number') {
+        const input = document.createElement('input');
+        input.id = 'field-' + field.name;
+        input.type = 'number';
+        input.min = field.min;
+        input.max = field.max;
+        input.value = field.default;
+        return input;
+    }
+    throw new Error('Unknown field kind: ' + field.kind);
+}
+
+function showTypeFields() {
+    const type = findType(byId('type').value);
+    const container = byId('typeFields');
+    container.innerHTML = '';
+    for (const field of type.fields) {
+        const wrapper = document.createElement('div');
+        // Number boxes sit side by side; button rows get a line of their own.
+        wrapper.className = field.kind === 'number' ? 'field' : 'field full-row';
+        const title = document.createElement('span');
+        title.className = 'field-label';
+        title.textContent = field.label;
+        wrapper.append(title, makeFieldControl(field));
+        container.appendChild(wrapper);
+    }
+    showExamples();
+}
+
+function readFieldValue(field) {
+    const control = byId('field-' + field.name);
+    if (field.kind === 'number') {
+        return Number(control.value);
+    }
+    const checked = Array.from(control.querySelectorAll('input:checked'), (input) => input.value);
+    if (field.kind === 'multi') {
+        return checked;
+    }
+    return checked[0];
+}
+
+function readSettings() {
+    const type = findType(byId('type').value);
+    const settings = { type: type.id, count: Number(byId('count').value) };
+    for (const field of type.fields) {
+        settings[field.name] = readFieldValue(field);
+    }
+    return settings;
+}
+
+// A few sample problems with answers, so the settings are easy to judge before generating.
+function showExamples() {
+    const settings = readSettings();
+    const type = findType(settings.type);
+    const list = byId('examples');
+    list.innerHTML = '';
+
+    const settingsError = type.validate(settings);
+    if (settingsError) {
+        const item = document.createElement('li');
+        item.className = 'example-error';
+        item.textContent = settingsError;
+        list.appendChild(item);
+        return;
+    }
+    for (let i = 0; i < 3; i++) {
+        const problem = type.makeProblem(settings);
+        const item = document.createElement('li');
+        if (problem === null) {
+            item.className = 'example-error';
+            item.textContent = 'No problems fit these settings.';
+            list.appendChild(item);
+            return;
+        }
+        item.textContent = problem.text + ' = ' + problem.answer;
+        list.appendChild(item);
+    }
+}
+
+// ---------- Test ----------
+
+function downloadText(filename, text) {
+    const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = filename;
+    link.click();
+    URL.revokeObjectURL(link.href);
+}
+
+// Tests saved before the counters existed have no such fields.
+function answersSeenText(test) {
+    const checked = test.timesChecked || 0;
+    const downloaded = test.timesAnswersDownloaded || 0;
+    return 'Answers seen: checked ' + checked + 'x, downloaded ' + downloaded + 'x';
+}
+
+function showTestHeader(test) {
+    byId('testMeta').textContent = test.date + '  ·  ID: ' + test.id;
+    byId('answersSeen').textContent = answersSeenText(test);
+    byId('score').textContent = test.score === null ? '' : test.score;
+}
+
+function showTest(test) {
+    currentTest = test;
+
+    byId('test').hidden = false;
+    byId('testTitle').textContent = test.title;
+    showTestHeader(test);
+
+    const list = byId('problems');
+    list.innerHTML = '';
+    let longestText = 0;
+    for (let i = 0; i < test.problems.length; i++) {
+        const p = test.problems[i];
+        longestText = Math.max(longestText, p.text.length);
+        const item = document.createElement('li');
+        const label = document.createElement('span');
+        label.textContent = String(i + 1).padStart(2) + ') ' + p.text + ' =';
+        const input = document.createElement('input');
+        input.inputMode = 'numeric';
+        input.value = test.typed[i] || '';
+        item.appendChild(label);
+        item.appendChild(input);
+        list.appendChild(item);
+    }
+    list.classList.toggle('wide', longestText > 18);
+}
+
+function checkAnswers() {
+    const test = currentTest;
+    const items = document.querySelectorAll('#problems li');
+    let correct = 0;
+    let wrong = 0;
+    let blank = 0;
+
+    for (let i = 0; i < items.length; i++) {
+        const item = items[i];
+        const input = item.querySelector('input');
+        const old = item.querySelector('.correction');
+        if (old) {
+            old.remove();
+        }
+        item.classList.remove('right', 'wrong');
+
+        const typed = input.value.trim();
+        test.typed[i] = typed;
+        if (typed === '') {
+            blank++;
+        } else if (Number(typed) === test.problems[i].answer) {
+            correct++;
+            item.classList.add('right');
+        } else {
+            wrong++;
+            item.classList.add('wrong');
+            const correction = document.createElement('span');
+            correction.className = 'correction';
+            correction.textContent = test.problems[i].answer;
+            item.appendChild(correction);
+        }
+    }
+
+    test.score = 'Correct: ' + correct + '/' + items.length + '   Wrong: ' + wrong + '   Blank: ' + blank;
+    test.timesChecked = (test.timesChecked || 0) + 1;
+    showTestHeader(test);
+    saveTest(test);
+    showSavedList();
+}
+
+// ---------- Saved tests ----------
+
+function showSavedList() {
+    const list = byId('savedList');
+    list.innerHTML = '';
+    const tests = Object.values(loadAllTests());
+    tests.sort((x, y) => (x.date < y.date ? 1 : -1));
+
+    if (tests.length === 0) {
+        list.innerHTML = '<li><small>No saved tests yet.</small></li>';
+        return;
+    }
+    for (const test of tests) {
+        const item = document.createElement('li');
+        item.textContent = test.date + ' — ' + test.title + (test.score ? ' — ' + test.score : '') +
+            ' — ' + answersSeenText(test) + ' ';
+        const id = document.createElement('small');
+        id.textContent = test.id;
+        const openButton = document.createElement('button');
+        openButton.textContent = 'Open';
+        openButton.onclick = () => showTest(test);
+        const deleteButton = document.createElement('button');
+        deleteButton.textContent = 'Delete';
+        deleteButton.onclick = () => {
+            if (confirm('Delete this test?')) {
+                deleteTest(test.id);
+                showSavedList();
+            }
+        };
+        item.appendChild(id);
+        item.appendChild(openButton);
+        item.appendChild(deleteButton);
+        list.appendChild(item);
+    }
+}
+
+// ---------- Start ----------
+
+function init() {
+    const typeSelect = byId('type');
+    for (const type of PROBLEM_TYPES) {
+        const option = document.createElement('option');
+        option.value = type.id;
+        option.textContent = type.name;
+        typeSelect.appendChild(option);
+    }
+    typeSelect.onchange = showTypeFields;
+    byId('typeFields').addEventListener('input', showExamples);
+    byId('moreExamples').onclick = showExamples;
+    showTypeFields();
+
+    byId('generate').onclick = () => {
+        const outcome = generateTest(readSettings());
+        byId('error').textContent = outcome.error || '';
+        if (outcome.test) {
+            saveTest(outcome.test);
+            showTest(outcome.test);
+            showSavedList();
+        }
+    };
+
+    byId('downloadQuestions').onclick = () => {
+        downloadText('test-' + currentTest.id + '.txt', buildText(currentTest, false));
+    };
+    byId('downloadAnswers').onclick = () => {
+        currentTest.timesAnswersDownloaded = (currentTest.timesAnswersDownloaded || 0) + 1;
+        saveTest(currentTest);
+        showTestHeader(currentTest);
+        showSavedList();
+        downloadText('test-' + currentTest.id + '-answers.txt', buildText(currentTest, true));
+    };
+    byId('check').onclick = checkAnswers;
+
+    byId('findButton').onclick = () => {
+        const id = byId('findId').value.trim();
+        const test = loadAllTests()[id];
+        byId('error').textContent = test ? '' : 'No saved test with that ID in this browser.';
+        if (test) {
+            showTest(test);
+        }
+    };
+
+    showSavedList();
+}
+
+init();
