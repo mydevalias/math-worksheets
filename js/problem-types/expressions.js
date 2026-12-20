@@ -13,6 +13,9 @@ const BRACKETS = [['(', ')'], ['[', ']'], ['{', '}']];
 
 const BRACKET_LABELS = ['No brackets', '( )', '( ) [ ]', '( ) [ ] { }'];
 
+// So that one problem with its number and answer blank fits on one 80-character line.
+const MAX_TEXT_LENGTH = 60;
+
 const LEVELS = {
     easy: { maxNumber: 20, maxFactor: 5, minOperations: 1, maxOperations: 2, maxValue: 100 },
     medium: { maxNumber: 100, maxFactor: 9, minOperations: 2, maxOperations: 2, maxValue: 1000 },
@@ -246,7 +249,7 @@ export const expressionsType = {
         const bracketDepth = Number(settings.brackets);
         for (let attempt = 0; attempt < 5000; attempt++) {
             const chain = makeChain(bracketDepth, settings.operations, level);
-            if (chain !== null) {
+            if (chain !== null && chain.text.length <= MAX_TEXT_LENGTH) {
                 return { text: chain.text, answer: chain.value };
             }
         }

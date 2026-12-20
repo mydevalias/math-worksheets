@@ -71,6 +71,12 @@ export function generateTest(settings) {
     return { test: test };
 }
 
+// The text file is meant to be printed on A4: about 80 characters fit across
+// and about 60 lines fit down a page in a monospace font at 10-11 pt.
+const PAGE_WIDTH = 80;
+const PAGE_LINES = 60;
+const COLUMN_GAP = '   ';
+
 export function buildText(test, withAnswers) {
     const problems = test.problems;
 
@@ -93,11 +99,10 @@ export function buildText(test, withAnswers) {
     for (const cell of cells) {
         cellWidth = Math.max(cellWidth, cell.length);
     }
-    let columns = 1;
-    if (cellWidth <= 25) {
-        columns = 3;
-    } else if (cellWidth <= 40) {
-        columns = 2;
+    // As many columns as fit across the page, at most 3; long expressions get one per line.
+    let columns = 3;
+    while (columns > 1 && columns * cellWidth + (columns - 1) * COLUMN_GAP.length > PAGE_WIDTH) {
+        columns--;
     }
     const rows = Math.ceil(cells.length / columns);
 
@@ -107,6 +112,9 @@ export function buildText(test, withAnswers) {
     lines.push('Test ID: ' + test.id);
     lines.push('');
 
+    // A blank line between rows leaves room to work, but only if it still fits on one page.
+    const spaceRows = lines.length + rows * 2 <= PAGE_LINES;
+
     for (let row = 0; row < rows; row++) {
         const parts = [];
         for (let column = 0; column < columns; column++) {
@@ -115,8 +123,10 @@ export function buildText(test, withAnswers) {
                 parts.push(cells[index].padEnd(cellWidth));
             }
         }
-        lines.push(parts.join('   ').trimEnd());
-        lines.push('');
+        lines.push(parts.join(COLUMN_GAP).trimEnd());
+        if (spaceRows) {
+            lines.push('');
+        }
     }
     return lines.join('\n');
 }

@@ -98,6 +98,21 @@ test('division alone is refused with [ ] or { }', () => {
     assert.match(outcome.error, /Division on its own/);
 });
 
+test('text file fits an A4 page across, and on one page when it can', () => {
+    for (const brackets of ['0', '1', '3']) {
+        for (const count of [10, 28, 60]) {
+            const { test: worksheet } = generateTest({ type: 'expressions', count, operations: ALL_OPS, brackets, difficulty: 'hard' });
+            const lines = buildText(worksheet, false).split('\n');
+            for (const line of lines) {
+                assert.ok(line.length <= 80, 'too wide: ' + line);
+            }
+            if (count <= 28) {
+                assert.ok(lines.length <= 60, count + ' problems took ' + lines.length + ' lines');
+            }
+        }
+    }
+});
+
 test('text file has every problem and answer', () => {
     const { test: worksheet } = generateTest({ type: 'expressions', count: 12, operations: ALL_OPS, brackets: '3', difficulty: 'medium' });
     const text = buildText(worksheet, true);
