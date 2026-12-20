@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Math Worksheet Generator</title>
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 0; background: #f6f6f4; color: #222; }
+        main { max-width: 900px; margin: 0 auto; padding: 24px; }
+        h1 { margin-top: 0; }
+        section { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+        .settings { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+        .settings label { display: flex; flex-direction: column; font-size: 14px; gap: 4px; }
+        input, select, button { font-size: 15px; padding: 6px 8px; }
+        input[type=number] { width: 70px; }
+        button { cursor: pointer; border: 1px solid #888; border-radius: 6px; background: #fff; }
+        button.primary { background: #2b5fd9; color: #fff; border-color: #2b5fd9; }
+        .test-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+        .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+        #problems { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 24px;
+            list-style: none; padding: 0; font-family: ui-monospace, monospace; font-size: 16px; }
+        #problems li { display: flex; align-items: center; gap: 6px; white-space: pre; }
+        #problems input { width: 90px; font-family: inherit; }
+        #problems li.right input { background: #dff3df; border-color: #3a9a3a; }
+        #problems li.wrong input { background: #fbe0e0; border-color: #c33; }
+        .correction { color: #c33; font-size: 13px; }
+        #error { color: #c33; }
+        #score { font-weight: bold; }
+        #savedList { padding-left: 18px; }
+        #savedList li { margin-bottom: 6px; }
+        #savedList button { font-size: 13px; padding: 2px 8px; margin-left: 6px; }
+        small { color: #666; }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Math worksheet generator</h1>
+
+    <section class="settings">
+        <label>Operation
+            <select id="operation">
+                <option value="mul">Multiplication (x)</option>
+                <option value="add">Addition (+)</option>
+                <option value="sub">Subtraction (-)</option>
+                <option value="div">Division (:)</option>
+            </select>
+        </label>
+        <label>Digits left <input id="digitsLeft" type="number" min="1" max="6" value="2"></label>
+        <label>Digits right <input id="digitsRight" type="number" min="1" max="6" value="3"></label>
+        <label>Difficulty
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard" selected>Hard</option>
+            </select>
+        </label>
+        <label>Problems <input id="count" type="number" min="1" max="200" value="60"></label>
+        <button id="generate" class="primary">Generate test</button>
+    </section>
+    <p id="error"></p>
+
+    <section id="test" hidden>
+        <div class="test-header">
+            <div>
+                <strong id="testTitle"></strong><br>
+                <small id="testMeta"></small>
+            </div>
+            <div class="buttons">
+                <button id="downloadQuestions">Download test (.txt)</button>
+                <button id="downloadAnswers">Download answers (.txt)</button>
+                <button id="check" class="primary">Check answers</button>
+            </div>
+        </div>
+        <p id="score"></p>
+        <ol id="problems"></ol>
+    </section>
+
+    <section>
+        <h2>Saved tests</h2>
+        <p>
+            <input id="findId" placeholder="Paste a test ID" size="40">
+            <button id="findButton">Open</button>
+        </p>
+        <ul id="savedList"></ul>
+    </section>
+</main>
+
+<script>
+    const OPERATIONS = {
+        add: { name: 'Addition', sign: '+' },
+        sub: { name: 'Subtraction', sign: '-' },
+        mul: { name: 'Multiplication', sign: 'x' },
+        div: { name: 'Division', sign: ':' },
+    };
+    const STORAGE_KEY = 'math-worksheets';
+
+    // ---------- Number generation ----------
+
+    function randomInt(min, max) {
+        return min + Math.floor(Math.random() * (max - min + 1));
+    }
+
+    function smallest(digits) {
+        return digits === 1 ? 1 : 10 ** (digits - 1);
+    }
+
+    function largest(digits) {
+        return 10 ** digits - 1;
+    }
+
+    // easy:   any number
+    // medium: does not end in 0
+    // hard:   no 0 or 1 digits anywhere, does not end in 5
+    function fitsDifficulty(n, difficulty) {
+        const text = String(n);
+        const lastDigit = text[text.length - 1];
+        if (difficulty === 'easy') {
+            return true;
+        }
+        if (difficulty === 'medium') {
+            return lastDigit !== '0';
+        }
+        if (text.includes('0') || text.includes('1')) {
+            return false;
+        }
+        return lastDigit !== '5';
+    }
+
+    function randomNumber(digits, difficulty) {
+        for (let attempt = 0; attempt < 1000; attempt++) {
+            const n = randomInt(smallest(digits), largest(digits));
+            if (fitsDifficulty(n, difficulty)) {
+                return n;
+            }
+        }
+        return randomInt(smallest(digits), largest(digits));
+    }
+
+    // Division: left = dividend digits, right = divisor digits. Always divides exactly.
+    function makeDivision(digitsLeft, digitsRight, difficulty) {
+        for (let attempt = 0; attempt < 1000; attempt++) {
+            const divisor = randomNumber(digitsRight, difficulty);
+            const minQuotient = Math.max(2, Math.ceil(smallest(digitsLeft) / divisor));
+            const maxQuotient = Math.floor(largest(digitsLeft) / divisor);
+            if (minQuotient > maxQuotient) {
+                continue;
+            }
+            const quotient = randomInt(minQuotient, maxQuotient);
+            if (fitsDifficulty(quotient, difficulty) || attempt > 900) {
+                return { a: divisor * quotient, b: divisor, result: quotient };
+            }
+        }
+        return null;
+    }
+
+    function makeProblem(operation, digitsLeft, digitsRight, difficulty) {
+        if (operation === 'div') {
+            return makeDivision(digitsLeft, digitsRight, difficulty);
+        }
+
+        let a = randomNumber(digitsLeft, difficulty);
+        let b = randomNumber(digitsRight, difficulty);
+
+        if (operation === 'add') {
+            return { a: a, b: b, result: a + b };
+        }
+        if (operation === 'sub') {
+            if (a < b) {
+                const temp = a;
+                a = b;
+                b = temp;
+            }
+            return { a: a, b: b, result: a - b };
+        }
+        return { a: a, b: b, result: a * b };
+    }
+
+    function newId() {
+        if (globalThis.crypto && crypto.randomUUID) {
+            return crypto.randomUUID();
+        }
+        return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
+            const r = Math.floor(Math.random() * 16);
+            const v = c === 'x' ? r : (r % 4) + 8;
+            return v.toString(16);
+        });
+    }
+
+    function nowText() {
+        const d = new Date();
+        const pad = (n) => String(n).padStart(2, '0');
+        return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) +
+            ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+    }
+
+    // Returns { test } or { error }
+    function generateTest(settings) {
+        const { operation, digitsLeft, digitsRight, difficulty, count } = settings;
+
+        if (!(digitsLeft >= 1 && digitsLeft <= 6 && digitsRight >= 1 && digitsRight <= 6)) {
+            return { error: 'Digits must be between 1 and 6.' };
+        }
+        if (!(count >= 1 && count <= 200)) {
+            return { error: 'Number of problems must be between 1 and 200.' };
+        }
+        if ((operation === 'sub' || operation === 'div') && digitsLeft < digitsRight) {
+            return { error: 'For subtraction and division the left side needs at least as many digits as the right side.' };
+        }
+
+        const problems = [];
+        const seen = new Set();
+        let attempts = 0;
+        while (problems.length < count && attempts < count * 50) {
+            attempts++;
+            const problem = makeProblem(operation, digitsLeft, digitsRight, difficulty);
+            if (problem === null) {
+                return { error: 'Could not make division problems with these digits. Try more digits on the left.' };
+            }
+            const key = problem.a + '|' + problem.b;
+            // Allow repeats only if there are not enough different problems (e.g. 1 digit x 1 digit)
+            if (seen.has(key) && attempts < count * 40) {
+                continue;
+            }
+            seen.add(key);
+            problems.push(problem);
+        }
+
+        const test = {
+            id: newId(),
+            date: nowText(),
+            settings: settings,
+            problems: problems,
+            typed: [],
+            score: null,
+        };
+        return { test: test };
+    }
+
+    function testTitle(test) {
+        const s = test.settings;
+        const op = OPERATIONS[s.operation];
+        return op.name + ' - ' + s.digitsLeft + ' digits ' + op.sign + ' ' + s.digitsRight +
+            ' digits (' + s.difficulty + ')';
+    }
+
+    // ---------- Text file ----------
+
+    function buildText(test, withAnswers) {
+        const sign = OPERATIONS[test.settings.operation].sign;
+        const problems = test.problems;
+
+        let longestAnswer = 0;
+        for (const p of problems) {
+            longestAnswer = Math.max(longestAnswer, String(p.result).length);
+        }
+        const blankWidth = Math.max(8, longestAnswer + 2);
+        const numberWidth = String(problems.length).length;
+
+        const cells = [];
+        for (let i = 0; i < problems.length; i++) {
+            const p = problems[i];
+            const answer = withAnswers ? String(p.result).padEnd(blankWidth) : '_'.repeat(blankWidth);
+            const number = String(i + 1).padStart(numberWidth);
+            cells.push(number + ') ' + p.a + ' ' + sign + ' ' + p.b + ' = ' + answer);
+        }
+
+        let cellWidth = 0;
+        for (const cell of cells) {
+            cellWidth = Math.max(cellWidth, cell.length);
+        }
+        const columns = cellWidth <= 25 ? 3 : 2;
+        const rows = Math.ceil(cells.length / columns);
+
+        const lines = [];
+        lines.push(testTitle(test).toUpperCase() + (withAnswers ? '  -  ANSWERS' : ''));
+        lines.push('Date: ' + test.date + '    Name: ______________');
+        lines.push('Test ID: ' + test.id);
+        lines.push('');
+
+        for (let row = 0; row < rows; row++) {
+            const parts = [];
+            for (let column = 0; column < columns; column++) {
+                const index = row + column * rows;
+                if (index < cells.length) {
+                    parts.push(cells[index].padEnd(cellWidth));
+                }
+            }
+            lines.push(parts.join('   ').trimEnd());
+            lines.push('');
+        }
+        return lines.join('\n');
+    }
+
+    // ---------- Local storage ----------
+
+    function loadAllTests() {
+        try {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            return raw ? JSON.parse(raw) : {};
+        } catch (e) {
+            return {};
+        }
+    }
+
+    function saveTest(test) {
+        try {
+            const all = loadAllTests();
+            all[test.id] = test;
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
+        } catch (e) {
+            // Storage full or blocked: the test still works, it just isn't remembered.
+        }
+    }
+
+    function deleteTest(id) {
+        try {
+            const all = loadAllTests();
+            delete all[id];
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(all));
+        } catch (e) {
+        }
+    }
+
+    // ---------- Page ----------
+
+    let currentTest = null;
+
+    function downloadText(filename, text) {
+        const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+        const link = document.createElement('a');
+        link.href = URL.createObjectURL(blob);
+        link.download = filename;
+        link.click();
+        URL.revokeObjectURL(link.href);
+    }
+
+    function showTest(test) {
+        currentTest = test;
+        const sign = OPERATIONS[test.settings.operation].sign;
+
+        document.getElementById('test').hidden = false;
+        document.getElementById('testTitle').textContent = testTitle(test);
+        document.getElementById('testMeta').textContent = test.date + '  ·  ID: ' + test.id;
+        document.getElementById('score').textContent = test.score === null ? '' : test.score;
+
+        const list = document.getElementById('problems');
+        list.innerHTML = '';
+        for (let i = 0; i < test.problems.length; i++) {
+            const p = test.problems[i];
+            const item = document.createElement('li');
+            const label = document.createElement('span');
+            label.textContent = String(i + 1).padStart(2) + ') ' + p.a + ' ' + sign + ' ' + p.b + ' =';
+            const input = document.createElement('input');
+            input.inputMode = 'numeric';
+            input.value = test.typed[i] || '';
+            item.appendChild(label);
+            item.appendChild(input);
+            list.appendChild(item);
+        }
+    }
+
+    function checkAnswers() {
+        const test = currentTest;
+        const items = document.querySelectorAll('#problems li');
+        let correct = 0;
+        let wrong = 0;
+        let blank = 0;
+
+        for (let i = 0; i < items.length; i++) {
+            const item = items[i];
+            const input = item.querySelector('input');
+            const old = item.querySelector('.correction');
+            if (old) {
+                old.remove();
+            }
+            item.classList.remove('right', 'wrong');
+
+            const typed = input.value.trim();
+            test.typed[i] = typed;
+            if (typed === '') {
+                blank++;
+            } else if (Number(typed) === test.problems[i].result) {
+                correct++;
+                item.classList.add('right');
+            } else {
+                wrong++;
+                item.classList.add('wrong');
+                const correction = document.createElement('span');
+                correction.className = 'correction';
+                correction.textContent = test.problems[i].result;
+                item.appendChild(correction);
+            }
+        }
+
+        test.score = 'Correct: ' + correct + '/' + items.length + '   Wrong: ' + wrong + '   Blank: ' + blank;
+        document.getElementById('score').textContent = test.score;
+        saveTest(test);
+        showSavedList();
+    }
+
+    function showSavedList() {
+        const list = document.getElementById('savedList');
+        list.innerHTML = '';
+        const tests = Object.values(loadAllTests());
+        tests.sort((x, y) => (x.date < y.date ? 1 : -1));
+
+        if (tests.length === 0) {
+            list.innerHTML = '<li><small>No saved tests yet.</small></li>';
+            return;
+        }
+        for (const test of tests) {
+            const item = document.createElement('li');
+            item.textContent = test.date + ' — ' + testTitle(test) + (test.score ? ' — ' + test.score : '') + ' ';
+            const id = document.createElement('small');
+            id.textContent = test.id;
+            const openButton = document.createElement('button');
+            openButton.textContent = 'Open';
+            openButton.onclick = () => showTest(test);
+            const deleteButton = document.createElement('button');
+            deleteButton.textContent = 'Delete';
+            deleteButton.onclick = () => {
+                if (confirm('Delete this test?')) {
+                    deleteTest(test.id);
+                    showSavedList();
+                }
+            };
+            item.appendChild(id);
+            item.appendChild(openButton);
+            item.appendChild(deleteButton);
+            list.appendChild(item);
+        }
+    }
+
+    function readSettings() {
+        return {
+            operation: document.getElementById('operation').value,
+            digitsLeft: Number(document.getElementById('digitsLeft').value),
+            digitsRight: Number(document.getElementById('digitsRight').value),
+            difficulty: document.getElementById('difficulty').value,
+            count: Number(document.getElementById('count').value),
+        };
+    }
+
+    function init() {
+        document.getElementById('generate').onclick = () => {
+            const outcome = generateTest(readSettings());
+            document.getElementById('error').textContent = outcome.error || '';
+            if (outcome.test) {
+                saveTest(outcome.test);
+                showTest(outcome.test);
+                showSavedList();
+            }
+        };
+
+        document.getElementById('downloadQuestions').onclick = () => {
+            downloadText('test-' + currentTest.id + '.txt', buildText(currentTest, false));
+        };
+        document.getElementById('downloadAnswers').onclick = () => {
+            downloadText('test-' + currentTest.id + '-answers.txt', buildText(currentTest, true));
+        };
+        document.getElementById('check').onclick = checkAnswers;
+
+        document.getElementById('findButton').onclick = () => {
+            const id = document.getElementById('findId').value.trim();
+            const test = loadAllTests()[id];
+            document.getElementById('error').textContent = test ? '' : 'No saved test with that ID in this browser.';
+            if (test) {
+                showTest(test);
+            }
+        };
+
+        showSavedList();
+    }
+
+    if (typeof document !== 'undefined') {
+        init();
+    }
+</script>
+</body>
+</html>
