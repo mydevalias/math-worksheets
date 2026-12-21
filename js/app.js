@@ -3,8 +3,10 @@
 import { hasHelp } from '../help/topics.js';
 import { PROBLEM_TYPES, findType } from './problem-types/index.js';
 import { generateTest, buildText, buildStepsText, question, isCorrect } from './worksheet.js';
+import { firstLanguage, rememberLanguage } from './language.js';
 import { loadAllTests, saveTest, saveNewTest, findTest, deleteTest } from './storage.js';
 
+const DEFAULT_COUNT = 30;
 let currentTest = null;
 
 function byId(id) {
@@ -77,7 +79,12 @@ function showTypeFields() {
         const title = document.createElement('span');
         title.className = 'field-label';
         title.textContent = field.label;
-        wrapper.append(title, makeFieldControl(field));
+        const isLanguage = field.name === 'language';
+        const control = makeFieldControl(isLanguage ? { ...field, default: firstLanguage(field.options.map((o) => o.value)) } : field);
+        if (isLanguage) {
+            control.addEventListener('change', () => rememberLanguage(readFieldValue(field)));
+        }
+        wrapper.append(title, control);
         container.appendChild(wrapper);
     }
     settingsChanged();
@@ -123,31 +130,50 @@ function readSettings() {
     return settings;
 }
 
+const LOAD_ERROR = 'Could not load the problems. Check the internet connection and try again.';
+let examplesRun = 0;
+
 // A few sample problems with answers, so the settings are easy to judge before generating.
-function showExamples() {
+async function showExamples() {
     const settings = readSettings();
     const type = findType(settings.type);
     const list = byId('examples');
-    list.innerHTML = '';
-
-    const settingsError = type.validate(settings);
-    if (settingsError) {
+    const showError = (message) => {
         const item = document.createElement('li');
         item.className = 'example-error';
-        item.textContent = settingsError;
-        list.appendChild(item);
+        item.textContent = message;
+        list.replaceChildren(item);
+    };
+
+    const thisRun = ++examplesRun;
+    const settingsError = type.validate(settings);
+    if (settingsError) {
+        showError(settingsError);
         return;
     }
-    const sheet = {};
-    for (let i = 0; i < 3; i++) {
-        const problem = type.makeProblem(settings, sheet);
-        const item = document.createElement('li');
-        if (problem === null) {
-            item.className = 'example-error';
-            item.textContent = 'No problems fit these settings.';
-            list.appendChild(item);
+    const howMany = type.onePerPage ? 1 : 3;
+    let sheet = {};
+    if (type.loadSheet) {
+        try {
+            sheet = await type.loadSheet(settings, howMany);
+        } catch (e) {
+            console.error(e);
+            showError(LOAD_ERROR);
             return;
         }
+        // The settings changed while this was loading: newer examples are on their way.
+        if (thisRun !== examplesRun) {
+            return;
+        }
+    }
+    list.innerHTML = '';
+    for (let i = 0; i < howMany; i++) {
+        const problem = type.makeProblem(settings, sheet);
+        if (problem === null) {
+            showError('No problems fit these settings.');
+            return;
+        }
+        const item = document.createElement('li');
         item.textContent = question(problem) + ' ' + answerText(problem);
         list.appendChild(item);
     }
@@ -202,11 +228,18 @@ function showTest(test) {
         longestAnswer = Math.max(longestAnswer, answerText(p).length);
         const item = document.createElement('li');
         const label = document.createElement('span');
-        label.textContent = String(i + 1).padStart(2) + ') ' + question(p);
+        label.textContent = String(i + 1).padStart(2) + ') ' + (p.answerLabel ? p.text : question(p));
         const input = document.createElement('input');
         input.inputMode = typeof p.answer === 'number' ? 'numeric' : 'text';
         input.value = test.typed[i] || '';
         item.appendChild(label);
+        if (p.answerLabel) {
+            // A question in words takes the whole width; the answer goes under it.
+            label.className = 'words';
+            const answerLabel = document.createElement('span');
+            answerLabel.textContent = p.answerLabel;
+            item.appendChild(answerLabel);
+        }
         item.appendChild(input);
         if (p.answerUnit) {
             const unit = document.createElement('span');
@@ -217,7 +250,9 @@ function showTest(test) {
     }
     // Columns wide enough for "12) ", the problem, and its unit and correction after the box.
     list.style.setProperty('--problem-chars', 4 + longestText + longestAnswer);
-    list.classList.toggle('one-column', findType(test.settings.type).oneColumn === true);
+    const type = findType(test.settings.type);
+    list.classList.toggle('one-column', type.oneColumn === true || type.onePerPage === true);
+    list.lang = test.settings.language || 'en';
 }
 
 function checkAnswers() {
@@ -331,13 +366,34 @@ function init() {
         option.textContent = type.name;
         typeSelect.appendChild(option);
     }
-    typeSelect.onchange = showTypeFields;
+    let previousType = findType(typeSelect.value);
+    typeSelect.onchange = () => {
+        const type = findType(typeSelect.value);
+        // Keep the number that was typed, except when going to or from word problems.
+        if (type.defaultCount || previousType.defaultCount) {
+            byId('count').value = type.defaultCount || DEFAULT_COUNT;
+        }
+        previousType = type;
+        showTypeFields();
+    };
     byId('typeFields').addEventListener('input', settingsChanged);
     byId('moreExamples').onclick = showExamples;
     showTypeFields();
 
-    byId('generate').onclick = () => {
-        const outcome = generateTest(readSettings());
+    byId('generate').onclick = async () => {
+        const settings = readSettings();
+        const type = findType(settings.type);
+        let sheet = {};
+        if (type.loadSheet && !type.validate(settings)) {
+            try {
+                sheet = await type.loadSheet(settings, settings.count);
+            } catch (e) {
+                console.error(e);
+                byId('error').textContent = LOAD_ERROR;
+                return;
+            }
+        }
+        const outcome = generateTest(settings, sheet);
         byId('error').textContent = outcome.error || '';
         if (outcome.test) {
             showTest(saveNewTest(outcome.test));

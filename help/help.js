@@ -4,8 +4,7 @@ import { TOPICS } from './topics.js';
 import { TEXTS } from './texts/index.js';
 import { findType } from '../js/problem-types/index.js';
 import { question } from '../js/worksheet.js';
-
-const LANGUAGE_KEY = 'math-worksheets-language';
+import { firstLanguage, rememberLanguage } from '../js/language.js';
 
 function element(tag, className, text) {
     const el = document.createElement(tag);
@@ -16,26 +15,6 @@ function element(tag, className, text) {
         el.textContent = text;
     }
     return el;
-}
-
-// The language picked last time, else the browser's, else English.
-function firstLanguage() {
-    let saved = null;
-    try {
-        saved = localStorage.getItem(LANGUAGE_KEY);
-    } catch (e) {
-        console.warn('Could not read the saved language:', e);
-    }
-    const wanted = [saved, ...navigator.languages.map((code) => code.split('-')[0])];
-    return wanted.find((code) => Object.hasOwn(TEXTS, code)) || 'en';
-}
-
-function rememberLanguage(code) {
-    try {
-        localStorage.setItem(LANGUAGE_KEY, code);
-    } catch (e) {
-        console.warn('Could not save the language:', e);
-    }
 }
 
 function makeExample(example, sentences) {
@@ -119,7 +98,7 @@ function show(code) {
     document.getElementById('topics').replaceChildren(...TOPICS.map((topic) => makeTopic(topic, text)));
 }
 
-show(firstLanguage());
+show(firstLanguage(Object.keys(TEXTS)));
 // The sections did not exist yet when the browser looked for the linked one.
 const linked = document.getElementById(location.hash.slice(1));
 if (linked) {

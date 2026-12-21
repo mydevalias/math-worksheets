@@ -620,7 +620,8 @@ function hardest(type) {
     return settings;
 }
 
-for (const type of PROBLEM_TYPES) {
+// Word problems are tested in word.test.js: they print one page per problem.
+for (const type of PROBLEM_TYPES.filter((t) => !t.onePerPage)) {
     test(`${type.id}: test and answers fit one A4 page, working fits A4 pages`, () => {
         for (const settings of [defaultSettings(type), hardest(type)]) {
             const outcome = generateTest(settings);

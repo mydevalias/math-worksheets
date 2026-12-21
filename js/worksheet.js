@@ -25,6 +25,9 @@ function nowText() {
 
 // "12 + 8 =", or for an equation "3 x a + 5 = 26   a ="
 export function question(problem) {
+    if (problem.answerLabel) {
+        return problem.text + ' ' + problem.answerLabel;
+    }
     if (problem.unknown) {
         return problem.text + '   ' + problem.unknown + ' =';
     }
@@ -45,8 +48,9 @@ export function isCorrect(problem, typed) {
 }
 
 // settings = { type, count, ...the type's own fields }
+// sheet: what type.loadSheet gave, for the types that load their problems.
 // Returns { test } or { error }
-export function generateTest(settings) {
+export function generateTest(settings, sheet = {}) {
     const type = findType(settings.type);
     if (!type) {
         return { error: 'Unknown problem type.' };
@@ -60,9 +64,8 @@ export function generateTest(settings) {
         return { error: settingsError };
     }
 
-    // Shared by all problems of this test, so a type can balance the sheet
+    // `sheet` is shared by all problems of this test, so a type can balance them
     // (e.g. use every operation about equally, and no shape twice).
-    const sheet = {};
     const problems = [];
     const seen = new Set();
     let attempts = 0;
@@ -87,6 +90,7 @@ export function generateTest(settings) {
         date: nowText(),
         title: type.title(settings),
         answerHint: type.answerHint || '',
+        labels: type.labels ? type.labels(settings) : ENGLISH_LABELS,
         settings: settings,
         problems: problems,
         typed: [],
@@ -96,6 +100,9 @@ export function generateTest(settings) {
         timesAnswersDownloaded: 0,
     };
 
+    if (type.onePerPage) {
+        return { test: test };
+    }
     const page = layOut(test, false);
     if (page.lines.length > PAGE_LINES) {
         return { error: 'Only ' + page.capacity + ' problems like these fit on one A4 page. Pick ' + page.capacity + ' or fewer.' };
@@ -109,12 +116,19 @@ export function generateTest(settings) {
 const PAGE_WIDTH = 80;
 const PAGE_LINES = 60;
 const COLUMN_GAP = '   ';
+const ENGLISH_LABELS = { date: 'Date', name: 'Name', test: 'Test', answers: 'Answers', working: 'Answers with working', page: 'page' };
+
+// Tests saved before word problems existed have no labels.
+function labelsOf(test) {
+    return test.labels || ENGLISH_LABELS;
+}
 
 function headerLines(test, heading) {
+    const labels = labelsOf(test);
     const lines = [];
-    lines.push(test.title.toUpperCase() + (heading ? '  -  ' + heading : ''));
-    lines.push('Date: ' + test.date + '    Name: ______________');
-    lines.push((test.number ? 'Test ' + test.number + '    ' : '') + 'ID: ' + test.id);
+    lines.push(test.title.toUpperCase() + (heading ? '  -  ' + heading.toUpperCase() : ''));
+    lines.push(labels.date + ': ' + test.date + '    ' + labels.name + ': ______________');
+    lines.push((test.number ? labels.test + ' ' + test.number + '    ' : '') + 'ID: ' + test.id);
     if (test.answerHint) {
         lines.push(test.answerHint);
     }
@@ -156,7 +170,7 @@ function layOut(test, withAnswers) {
     }
     const rows = Math.ceil(cells.length / columns);
 
-    const lines = headerLines(test, withAnswers ? 'ANSWERS' : '');
+    const lines = headerLines(test, withAnswers ? labelsOf(test).answers : '');
     const capacity = columns * (PAGE_LINES - lines.length);
     // The rest of the page is shared out as blank lines under each row: room to work.
     const linesPerRow = Math.floor((PAGE_LINES - lines.length) / rows);
@@ -177,7 +191,71 @@ function layOut(test, withAnswers) {
     return { lines, capacity };
 }
 
+// How many columns a text takes: Chinese characters are two wide, and the marks that
+// Hindi puts on a letter take no room of their own.
+function textWidth(text) {
+    let width = 0;
+    for (const character of text) {
+        if (/\p{Mn}/u.test(character)) {
+            continue;
+        }
+        width += /[\p{Script=Han}\u3000-\u303f\uff00-\uffef]/u.test(character) ? 2 : 1;
+    }
+    return width;
+}
+
+// Splits a text into lines of at most `width` columns, between words. Chinese has no
+// spaces, so there any character may start a line, except closing punctuation.
+export function wrapText(text, width) {
+    const pieces = text.match(/\p{Script=Han}[，。？！：；、）]*|[^\s\p{Script=Han}]+|\s+/gu);
+    const lines = [];
+    let current = '';
+    for (const piece of pieces) {
+        if (textWidth(current + piece.trimEnd()) > width) {
+            lines.push(current.trimEnd());
+            current = piece.trimStart();
+        } else {
+            current += piece;
+        }
+    }
+    lines.push(current.trimEnd());
+    return lines;
+}
+
+// "1) Ana buys ...", with the lines after the first indented to line up with it.
+function wrappedProblem(test, index) {
+    const number = index + 1 + ') ';
+    const indent = ' '.repeat(number.length);
+    return wrapText(test.problems[index].text, PAGE_WIDTH - number.length)
+        .map((line, i) => (i === 0 ? number : indent) + line);
+}
+
+// Where the answer goes on a page with one problem; the space above it is for working.
+const ANSWER_LINE = 56;
+
+function buildOnePerPage(test) {
+    return test.problems.map((p, i) => {
+        const page = [...headerLines(test, ''), ...wrappedProblem(test, i)];
+        while (page.length < ANSWER_LINE - 1) {
+            page.push('');
+        }
+        page.push(p.answerLabel + ' ________________ ' + p.answerUnit);
+        return page.join('\n');
+    }).join('\n\f');
+}
+
+function isOnePerPage(test) {
+    return findType(test.settings.type).onePerPage === true;
+}
+
 export function buildText(test, withAnswers) {
+    if (isOnePerPage(test)) {
+        if (!withAnswers) {
+            return buildOnePerPage(test);
+        }
+        const answers = test.problems.map((p, i) => i + 1 + ') ' + p.answer + ' ' + p.answerUnit);
+        return [...headerLines(test, labelsOf(test).answers), ...answers].join('\n');
+    }
     return layOut(test, withAnswers).lines.join('\n');
 }
 
@@ -206,6 +284,12 @@ function wrapAtEquals(text, width) {
 export function buildStepsText(test) {
     const blocks = [];
     for (let i = 0; i < test.problems.length; i++) {
+        if (isOnePerPage(test)) {
+            const p = test.problems[i];
+            const answer = p.answerLabel + ' ' + p.answer + ' ' + p.answerUnit;
+            blocks.push([...wrappedProblem(test, i), '', ...[...p.steps, answer].map((line) => '   ' + line), '', '']);
+            continue;
+        }
         const first = problemLine(test, i, true).trimEnd();
         const indent = ' '.repeat(first.indexOf(')') + 2);
         const block = [first];
@@ -219,11 +303,11 @@ export function buildStepsText(test) {
     }
 
     const pages = [];
-    let page = headerLines(test, 'ANSWERS WITH WORKING');
+    let page = headerLines(test, labelsOf(test).working);
     for (const block of blocks) {
         if (page.length + block.length > PAGE_LINES) {
             pages.push(page);
-            page = ['Test ' + (test.number || '') + ' - answers with working, page ' + (pages.length + 1), ''];
+            page = [labelsOf(test).test + ' ' + (test.number || '') + ' - ' + labelsOf(test).working.toLowerCase() + ', ' + labelsOf(test).page + ' ' + (pages.length + 1), ''];
         }
         page.push(...block);
     }
