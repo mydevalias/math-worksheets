@@ -1,5 +1,6 @@
 // Page wiring: builds the settings form, shows tests, checks answers.
 
+import { hasHelp } from '../help/topics.js';
 import { PROBLEM_TYPES, findType } from './problem-types/index.js';
 import { generateTest, buildText, buildStepsText, question, isCorrect } from './worksheet.js';
 import { loadAllTests, saveTest, saveNewTest, findTest, deleteTest } from './storage.js';
@@ -8,6 +9,12 @@ let currentTest = null;
 
 function byId(id) {
     return document.getElementById(id);
+}
+
+// Only the harder types have an explanation in help/.
+function showHelpLink(id, typeId) {
+    byId(id).hidden = !hasHelp(typeId);
+    byId(id).href = 'help/#' + typeId;
 }
 
 // ---------- Settings form ----------
@@ -59,6 +66,7 @@ function makeFieldControl(field) {
 
 function showTypeFields() {
     const type = findType(byId('type').value);
+    showHelpLink('typeHelp', type.id);
     const container = byId('typeFields');
     container.innerHTML = '';
     for (const field of type.fields) {
@@ -180,6 +188,7 @@ function showTest(test) {
 
     byId('test').hidden = false;
     byId('testTitle').textContent = test.title;
+    showHelpLink('testHelp', test.settings.type);
     byId('answerHint').textContent = test.answerHint || '';
     showTestHeader(test);
 

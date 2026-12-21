@@ -60,6 +60,14 @@ numbers, worked backwards from the answer (`36 -> 4 x 9 -> 4 x (15 - 6)`). So, b
 Two settings are refused with a message: brackets with only `+` or only `x` (they would change
 nothing), and `( ) [ ] { }` on easy with only `+` and `x` (the numbers outgrow the times tables).
 
+## Help for children
+
+`help/` explains the harder types (order of operations, equations, division with remainder, fractions,
+rounding, Roman numerals) in very simple words, in English, Chinese, Spanish and Hindi. The page links to
+the right section with **How do I solve these?**. The maths is in `help/topics.js`, shared by all
+languages; the words are in `help/texts/`, one file per language. To add a language, copy `en.js`,
+translate it and list it in `help/texts/index.js`; the tests check that no sentence is missing.
+
 ## Tests
 
 ```
