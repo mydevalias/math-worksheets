@@ -1,10 +1,9 @@
 // Word problems, picked at random from js/word-problems/: one file per problem, holding
 // its sums (shared by all languages) and its words in every language.
-// To add a problem, add the next file of its level and raise the number in HOW_MANY.
+// js/word-problems/index.js says which problems each level has.
 
 import { shuffle } from '../random.js';
-
-export const HOW_MANY = { easy: 34, medium: 33, hard: 33 };
+import { WORD_PROBLEMS } from '../word-problems/index.js';
 
 // `labels` are the words printed around the problem on the sheet.
 export const LANGUAGES = {
@@ -35,8 +34,8 @@ export const LANGUAGES = {
     },
 };
 
-export async function loadWordProblem(level, number) {
-    const module = await import('../word-problems/' + level + '/' + String(number).padStart(2, '0') + '.js');
+export async function loadWordProblem(id) {
+    const module = await import('../word-problems/problems/' + id + '.js');
     return module.default;
 }
 
@@ -54,8 +53,8 @@ export const wordType = {
             name: 'difficulty', label: 'Difficulty', kind: 'choice', default: 'easy',
             options: [
                 { value: 'easy', label: 'Easy', hint: '2 or 3 steps' },
-                { value: 'medium', label: 'Medium', hint: '3 or 4 steps' },
-                { value: 'hard', label: 'Hard', hint: '3 to 5 steps' },
+                { value: 'medium', label: 'Medium', hint: '3 to 5 steps' },
+                { value: 'hard', label: 'Hard', hint: '4 to 9 steps, fractions and percent' },
             ],
         },
     ],
@@ -64,10 +63,10 @@ export const wordType = {
         if (!LANGUAGES[settings.language]) {
             return 'Unknown language.';
         }
-        const available = HOW_MANY[settings.difficulty];
-        if (!available) {
+        if (!WORD_PROBLEMS[settings.difficulty]) {
             return 'Unknown difficulty.';
         }
+        const available = WORD_PROBLEMS[settings.difficulty].length;
         if (settings.count > available) {
             return 'There are ' + available + ' ' + settings.difficulty + ' word problems. Pick ' + available + ' or fewer.';
         }
@@ -85,9 +84,8 @@ export const wordType = {
 
     // Loads `count` different problems, picked at random.
     async loadSheet(settings, count) {
-        const numbers = Array.from({ length: HOW_MANY[settings.difficulty] }, (_, i) => i + 1);
-        const picked = shuffle(numbers).slice(0, count);
-        return { waiting: await Promise.all(picked.map((number) => loadWordProblem(settings.difficulty, number))) };
+        const picked = shuffle(WORD_PROBLEMS[settings.difficulty]).slice(0, count);
+        return { waiting: await Promise.all(picked.map(loadWordProblem)) };
     },
 
     makeProblem(settings, sheet) {

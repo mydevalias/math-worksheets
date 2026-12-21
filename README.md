@@ -42,7 +42,7 @@ Numbers go up by one for every new test and are never given twice, even after a 
 - **Number patterns:** `4, 7, 10, 13, 16, a`; harder ones double, halve or change the step.
 - **Converting units:** `3 m 45 cm = ___ cm` for length, mass, capacity and time.
 - **Roman numerals:** `47 = XLVII` and back.
-- **Word problems:** a random problem from a pilot set of 100, in English, Chinese, Spanish, Hindi or
+- **Word problems:** a random problem from a growing set, in English, Chinese, Spanish, Hindi or
   Romanian. Each one is printed on its own A4 page, with room to work and a line for the answer.
 
 ### How the order-of-operations problems are made
@@ -70,10 +70,11 @@ as `js/word-problems/LICENSE-GSM8K.txt`): shorter and simpler wording, metric un
 into small steps. The numbers and the answers are the original ones; the currency and a few things in the
 stories change with the language.
 
-Each problem is one file in `js/word-problems/easy`, `medium` or `hard`, with its sums (shared by all
-languages) and its words in every language. Only the picked problems are loaded. To add one, add the next
-number (`35.js`) and raise the count in `HOW_MANY` in `js/problem-types/word.js`; the tests check that every
-language is there, uses the same numbers, and has a step for each sum.
+Each problem is one file in `js/word-problems/problems/`, named after its number in GSM8K, with its sums
+(shared by all languages) and its words in every language. `js/word-problems/index.js` says which problems
+each level has; the page loads that list and then only the problems it picks. To add one, write its file and
+put its number in the index. The tests check that every language is there, uses the same numbers, and has a
+step for each sum.
 
 ## Help for children
 
@@ -102,6 +103,6 @@ sheet fits one A4 page, and how tests are numbered, saved and found.
 - `js/worksheet.js`: makes a test from the settings and turns it into the text file.
 - `js/storage.js`: saves, numbers and finds tests in the browser.
 - `js/language.js`: remembers the language picked for word problems and help.
-- `js/word-problems/`: the word problems, one file each.
+- `js/word-problems/`: the word problems, one file each, and their index.
 - `js/problem-types/`: one file per problem type, listed in `index.js`;
   `expression-builder.js` builds the order-of-operations problems and equations.

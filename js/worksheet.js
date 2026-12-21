@@ -253,8 +253,8 @@ export function buildText(test, withAnswers) {
         if (!withAnswers) {
             return buildOnePerPage(test);
         }
-        const answers = test.problems.map((p, i) => i + 1 + ') ' + p.answer + ' ' + p.answerUnit);
-        return [...headerLines(test, labelsOf(test).answers), ...answers].join('\n');
+        const answers = test.problems.map((p, i) => [i + 1 + ') ' + p.answer + ' ' + p.answerUnit]);
+        return buildPages(test, labelsOf(test).answers, answers);
     }
     return layOut(test, withAnswers).lines.join('\n');
 }
@@ -279,8 +279,7 @@ function wrapAtEquals(text, width) {
     return lines;
 }
 
-// The answer sheet with the working for every problem. Each problem's working stays
-// on one page; pages are separated by a form feed, the plain-text page break.
+// The answer sheet with the working for every problem.
 export function buildStepsText(test) {
     const blocks = [];
     for (let i = 0; i < test.problems.length; i++) {
@@ -302,12 +301,19 @@ export function buildStepsText(test) {
         blocks.push(block);
     }
 
+    return buildPages(test, labelsOf(test).working, blocks);
+}
+
+// Puts blocks of lines on as many pages as they need, never splitting a block.
+// Pages are separated by a form feed, the plain-text page break.
+function buildPages(test, heading, blocks) {
+    const labels = labelsOf(test);
     const pages = [];
-    let page = headerLines(test, labelsOf(test).working);
+    let page = headerLines(test, heading);
     for (const block of blocks) {
         if (page.length + block.length > PAGE_LINES) {
             pages.push(page);
-            page = [labelsOf(test).test + ' ' + (test.number || '') + ' - ' + labelsOf(test).working.toLowerCase() + ', ' + labelsOf(test).page + ' ' + (pages.length + 1), ''];
+            page = [labels.test + ' ' + (test.number || '') + ' - ' + heading.toLowerCase() + ', ' + labels.page + ' ' + (pages.length + 1), ''];
         }
         page.push(...block);
     }
