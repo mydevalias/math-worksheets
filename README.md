@@ -6,7 +6,8 @@ Makes printable arithmetic worksheets, keeps them in the browser, and checks the
 
 1. **Make a test.** Open `index.html`, pick a problem type and its settings, look at the examples,
    choose how many problems, then press **Generate test**.
-2. **Print it.** Press **Download test (.txt)** and print the file. It fits an A4 page (80 columns).
+2. **Print it.** Press **Download test (.txt)** and print the file. It always fits one A4 page
+   (80 columns, 60 lines); if more problems are asked for than fit, the page says how many do.
    The top shows the test number and its ID: `Test 12    ID: 3f2a...`.
 3. **The child solves it on paper.**
 4. **Open it again.** Type the test number (`12`) under **Saved tests** and press **Open**. Check that
@@ -14,7 +15,8 @@ Makes printable arithmetic worksheets, keeps them in the browser, and checks the
 5. **Check it.** Type the child's answers into the boxes and press **Check answers**: wrong ones are
    marked with the right answer next to them, and the score is saved with the test.
    **Show answers** shows every answer without marking anything; **Download answers (.txt)** gives
-   an answer sheet to print.
+   an answer sheet to print, and **Download answers with working (.txt)** one that explains each
+   answer step by step (A4 pages, separated by page breaks; a problem's working is never split).
 
 Each test remembers how often its answers were seen (checked, shown, downloaded), so you can tell
 whether the answers were looked at before the child finished.
@@ -24,21 +26,34 @@ Numbers go up by one for every new test and are never given twice, even after a 
 
 ## Problem types
 
-- **One operation (digits):** e.g. `47 x 382`, with the number of digits on each side.
+- **One operation (digits):** e.g. `47 x 382`, with the number of digits on each side. For `+` and
+  `-` you can ask for problems with or without carrying (borrowing).
 - **Order of operations with brackets:** e.g. `{[(12 + 8) : 4 + 3] x 2 - 5} : 3`.
-- **Equations (find a):** e.g. `3 x a + 5 = 26   a = ___`. Built like the order-of-operations
-  problems, with one number hidden as `a` (`x` is the multiplication sign, so the unknown is `a`).
+- **Equations (find a):** e.g. `3 x a + 5 = 26   a = ___` (`x` is the multiplication sign, so the
+  unknown is `a`). On harder levels `a` sits deeper, so it takes more steps to undo.
+- **Division with remainder:** `47 : 5 = 9 r 2` (typed as `9 r 2`, `9r2` or `9 rest 2`).
+- **Fraction of a number:** `3/4 of 20 = 15`.
+- **Rounding:** `4768 to the nearest 100 = 4800`, including the tricky half-way and carry-over cases.
+- **Converting units:** `3 m 45 cm = ___ cm` for length, mass, capacity and time.
+- **Roman numerals:** `47 = XLVII` and back.
 
-For the last two you pick the operations: `+ - x :` are on by default, and you can add squares and
-cubes (`7²`, `3³`) and square roots (`√49`). Brackets go from none up to `( ) [ ] { }`.
-Easy, medium and hard set how big the numbers and results get.
+### How the order-of-operations problems are made
 
-Every problem works out in whole numbers that are never negative, at every step: divisions are exact,
-a subtraction never takes away more than is there, and a root is always of a perfect square.
-Each equation has exactly one answer.
+They are written the way a teacher would: first the shape (which operations go where), then the
+numbers, worked backwards from the answer (`36 -> 4 x 9 -> 4 x (15 - 6)`). So, by construction:
 
-A few settings cannot be made, and the page says so: `x` alone with `[ ]` or `{ }` on medium or hard
-(the products get too big), and equations with only `+` and `√` on hard with `{ }` (too long for a line).
+- every step is a whole number of at least 1; divisions are exact; there is no `x 1`, `: 1` or `+ 0`;
+- brackets are only where they change the result (never `13 + (10 x 4)`);
+- when `+`/`-` and `x`/`:` are both picked, every problem has a trap: working strictly left to right
+  gives a wrong answer (`3 + 4 x 5`);
+- the expression is worked out in the order it is read, so easy problems stay within the times tables
+  at every step, as a child would do them;
+- across a sheet every operation turns up about equally often, no two problems have the same shape
+  (when there are enough shapes), and problems go from easier to harder.
+
+`+ - x :` are on by default; squares and cubes (`7²`, `3³`) and square roots (`√49`) can be added.
+Two settings are refused with a message: brackets with only `+` or only `x` (they would change
+nothing), and `( ) [ ] { }` on easy with only `+` and `x` (the numbers outgrow the times tables).
 
 ## Tests
 
@@ -46,14 +61,17 @@ A few settings cannot be made, and the page says so: `x` alone with `[ ]` or `{ 
 npm test
 ```
 
-The tests work every problem out with their own calculator: the answer must match and every step must
-be a whole number that is not negative. For equations they also try every other value of `a` from 0 to
-well past the answer, and none may fit. They also check that the text file fits 80 columns, and how
-tests are numbered, saved and found.
+The tests check every rule above with their own calculator, for every combination of settings:
+the answer and every step, the times tables on easy, that removing any pair of brackets changes the
+result, the left-to-right trap, balance and order across a sheet, that every line of working is right,
+and for equations that no other `a` fits. Each new type is checked the same way (remainders below the
+divisor, correct rounding, Roman numerals read back, unit amounts). They also check that every type's
+sheet fits one A4 page, and how tests are numbered, saved and found.
 
 ## Files
 
 - `index.html`, `css/style.css`, `js/app.js`: the page.
 - `js/worksheet.js`: makes a test from the settings and turns it into the text file.
 - `js/storage.js`: saves, numbers and finds tests in the browser.
-- `js/problem-types/`: one file per problem type, listed in `index.js`.
+- `js/problem-types/`: one file per problem type, listed in `index.js`;
+  `expression-builder.js` builds the order-of-operations problems and equations.

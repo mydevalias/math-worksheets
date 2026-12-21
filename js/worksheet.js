@@ -31,6 +31,19 @@ export function question(problem) {
     return problem.text + ' =';
 }
 
+// Whether what was typed is the answer. Numbers may be typed with spaces (1 000);
+// text answers (9 r 2, XLVII) ignore spaces and capitals, and "rest" counts as "r".
+export function isCorrect(problem, typed) {
+    const cleaned = typed.trim().toUpperCase().replace(/\s+/g, '').replace('REST', 'R');
+    if (cleaned === '') {
+        return false;
+    }
+    if (typeof problem.answer === 'number') {
+        return Number(cleaned) === problem.answer;
+    }
+    return cleaned === String(problem.answer).toUpperCase().replace(/\s+/g, '');
+}
+
 // settings = { type, count, ...the type's own fields }
 // Returns { test } or { error }
 export function generateTest(settings) {
@@ -47,12 +60,15 @@ export function generateTest(settings) {
         return { error: settingsError };
     }
 
+    // Shared by all problems of this test, so a type can balance the sheet
+    // (e.g. use every operation about equally, and no shape twice).
+    const sheet = {};
     const problems = [];
     const seen = new Set();
     let attempts = 0;
     while (problems.length < count && attempts < count * 50) {
         attempts++;
-        const problem = type.makeProblem(settings);
+        const problem = type.makeProblem(settings, sheet);
         if (problem === null) {
             return { error: 'Could not make problems with these settings. Try other digits or operations.' };
         }
@@ -63,11 +79,14 @@ export function generateTest(settings) {
         seen.add(problem.text);
         problems.push(problem);
     }
+    // Easier problems first. sort() keeps the order of equally hard ones.
+    problems.sort((x, y) => (x.difficulty || 0) - (y.difficulty || 0));
 
     const test = {
         id: newId(),
         date: nowText(),
         title: type.title(settings),
+        answerHint: type.answerHint || '',
         settings: settings,
         problems: problems,
         typed: [],
@@ -76,33 +95,56 @@ export function generateTest(settings) {
         timesChecked: 0,
         timesAnswersDownloaded: 0,
     };
+
+    const page = layOut(test, false);
+    if (page.lines.length > PAGE_LINES) {
+        return { error: 'Only ' + page.capacity + ' problems like these fit on one A4 page. Pick ' + page.capacity + ' or fewer.' };
+    }
     return { test: test };
 }
 
 // The text file is meant to be printed on A4: about 80 characters fit across
 // and about 60 lines fit down a page in a monospace font at 10-11 pt.
+// The test always fits one page; generateTest refuses more problems than that.
 const PAGE_WIDTH = 80;
 const PAGE_LINES = 60;
 const COLUMN_GAP = '   ';
 
-export function buildText(test, withAnswers) {
-    const problems = test.problems;
+function headerLines(test, heading) {
+    const lines = [];
+    lines.push(test.title.toUpperCase() + (heading ? '  -  ' + heading : ''));
+    lines.push('Date: ' + test.date + '    Name: ______________');
+    lines.push((test.number ? 'Test ' + test.number + '    ' : '') + 'ID: ' + test.id);
+    if (test.answerHint) {
+        lines.push(test.answerHint);
+    }
+    lines.push('');
+    return lines;
+}
 
+function blankWidth(test) {
     let longestAnswer = 0;
-    for (const p of problems) {
+    for (const p of test.problems) {
         longestAnswer = Math.max(longestAnswer, String(p.answer).length);
     }
-    const blankWidth = Math.max(8, longestAnswer + 2);
-    const numberWidth = String(problems.length).length;
+    return Math.max(8, longestAnswer + 2);
+}
 
+// "12) 3 x a + 5 = 26   a = ________ cm"
+function problemLine(test, index, withAnswer) {
+    const p = test.problems[index];
+    const width = blankWidth(test);
+    const answer = withAnswer ? String(p.answer).padEnd(width) : '_'.repeat(width);
+    const number = String(index + 1).padStart(String(test.problems.length).length);
+    return number + ') ' + question(p) + ' ' + answer + (p.answerUnit ? ' ' + p.answerUnit : '');
+}
+
+// The lines of the page, and how many problems like these one page holds.
+function layOut(test, withAnswers) {
     const cells = [];
-    for (let i = 0; i < problems.length; i++) {
-        const p = problems[i];
-        const answer = withAnswers ? String(p.answer).padEnd(blankWidth) : '_'.repeat(blankWidth);
-        const number = String(i + 1).padStart(numberWidth);
-        cells.push(number + ') ' + question(p) + ' ' + answer);
+    for (let i = 0; i < test.problems.length; i++) {
+        cells.push(problemLine(test, i, withAnswers).trimEnd());
     }
-
     let cellWidth = 0;
     for (const cell of cells) {
         cellWidth = Math.max(cellWidth, cell.length);
@@ -114,12 +156,8 @@ export function buildText(test, withAnswers) {
     }
     const rows = Math.ceil(cells.length / columns);
 
-    const lines = [];
-    lines.push(test.title.toUpperCase() + (withAnswers ? '  -  ANSWERS' : ''));
-    lines.push('Date: ' + test.date + '    Name: ______________');
-    lines.push((test.number ? 'Test ' + test.number + '    ' : '') + 'ID: ' + test.id);
-    lines.push('');
-
+    const lines = headerLines(test, withAnswers ? 'ANSWERS' : '');
+    const capacity = columns * (PAGE_LINES - lines.length);
     // A blank line between rows leaves room to work, but only if it still fits on one page.
     const spaceRows = lines.length + rows * 2 <= PAGE_LINES;
 
@@ -136,5 +174,59 @@ export function buildText(test, withAnswers) {
             lines.push('');
         }
     }
-    return lines.join('\n');
+    return { lines, capacity };
+}
+
+export function buildText(test, withAnswers) {
+    return layOut(test, withAnswers).lines.join('\n');
+}
+
+// Splits a long working line at its "=" signs so it fits `width`.
+function wrapAtEquals(text, width) {
+    if (text.length <= width) {
+        return [text];
+    }
+    const parts = text.split(' = ');
+    const lines = [];
+    let current = parts[0];
+    for (const part of parts.slice(1)) {
+        if ((current + ' = ' + part).length <= width) {
+            current += ' = ' + part;
+        } else {
+            lines.push(current);
+            current = '= ' + part;
+        }
+    }
+    lines.push(current);
+    return lines;
+}
+
+// The answer sheet with the working for every problem. Each problem's working stays
+// on one page; pages are separated by a form feed, the plain-text page break.
+export function buildStepsText(test) {
+    const blocks = [];
+    for (let i = 0; i < test.problems.length; i++) {
+        const first = problemLine(test, i, true).trimEnd();
+        const indent = ' '.repeat(first.indexOf(')') + 2);
+        const block = [first];
+        for (const step of test.problems[i].steps || []) {
+            for (const line of wrapAtEquals(step, PAGE_WIDTH - indent.length)) {
+                block.push(indent + line);
+            }
+        }
+        block.push('');
+        blocks.push(block);
+    }
+
+    const pages = [];
+    let page = headerLines(test, 'ANSWERS WITH WORKING');
+    for (const block of blocks) {
+        if (page.length + block.length > PAGE_LINES) {
+            pages.push(page);
+            page = ['Test ' + (test.number || '') + ' - answers with working, page ' + (pages.length + 1), ''];
+        }
+        page.push(...block);
+    }
+    pages.push(page);
+    return pages.map((lines) => lines.join('\n')).join('\n\f');
 }

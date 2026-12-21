@@ -9,8 +9,9 @@ const OPERATIONS = {
     div: { name: 'Division', sign: ':' },
 };
 
+// One-digit numbers start at 2: x 1, : 1 and + 1 teach nothing.
 function smallest(digits) {
-    return digits === 1 ? 1 : 10 ** (digits - 1);
+    return digits === 1 ? 2 : 10 ** (digits - 1);
 }
 
 function largest(digits) {
@@ -62,9 +63,88 @@ function makeDivision(digitsLeft, digitsRight, difficulty) {
     return null;
 }
 
-function makeNumbers(operation, digitsLeft, digitsRight, difficulty) {
+// The digits of n from the units up, padded with 0 to `length`.
+function digitsOf(n, length) {
+    const digits = [];
+    for (let i = 0; i < length; i++) {
+        digits.push(Math.floor(n / 10 ** i) % 10);
+    }
+    return digits;
+}
+
+// Whether adding (or subtracting) b column by column carries (or borrows) anywhere.
+function carries(operation, a, b) {
+    const length = String(Math.max(a, b)).length;
+    const aDigits = digitsOf(a, length);
+    const bDigits = digitsOf(b, length);
+    for (let i = 0; i < length; i++) {
+        if (operation === 'add' && aDigits[i] + bDigits[i] >= 10) {
+            return true;
+        }
+        if (operation === 'sub' && aDigits[i] < bDigits[i]) {
+            return true;
+        }
+    }
+    return false;
+}
+
+// Whether digit d may stand at position i (0 = units) of a number with `length` digits.
+function digitFits(d, i, length, difficulty) {
+    if (i === length - 1 && d === 0) {
+        return false;
+    }
+    if (difficulty === 'medium' && i === 0 && d === 0) {
+        return false;
+    }
+    if (difficulty === 'hard' && (d <= 1 || (i === 0 && d === 5))) {
+        return false;
+    }
+    return true;
+}
+
+// a + b or a - b with no column carrying or borrowing: b is built digit by digit to fit a.
+function makeWithoutCarrying(operation, digitsLeft, digitsRight, difficulty) {
+    for (let attempt = 0; attempt < 500; attempt++) {
+        const a = randomNumber(digitsLeft, difficulty);
+        const aDigits = digitsOf(a, Math.max(digitsLeft, digitsRight));
+        let b = 0;
+        let possible = true;
+        for (let i = 0; i < digitsRight && possible; i++) {
+            const largestDigit = operation === 'add' ? 9 - aDigits[i] : aDigits[i];
+            const choices = [];
+            for (let d = 0; d <= largestDigit; d++) {
+                if (digitFits(d, i, digitsRight, difficulty)) {
+                    choices.push(d);
+                }
+            }
+            if (choices.length === 0) {
+                possible = false;
+            } else {
+                b += choices[randomInt(0, choices.length - 1)] * 10 ** i;
+            }
+        }
+        if (possible && b >= 2 && a !== b) {
+            return { a, b, result: operation === 'add' ? a + b : a - b };
+        }
+    }
+    return null;
+}
+
+function makeNumbers(operation, digitsLeft, digitsRight, difficulty, carrying) {
     if (operation === 'div') {
         return makeDivision(digitsLeft, digitsRight, difficulty);
+    }
+    if (carrying === 'none') {
+        return makeWithoutCarrying(operation, digitsLeft, digitsRight, difficulty);
+    }
+    if (carrying === 'with') {
+        for (let attempt = 0; attempt < 500; attempt++) {
+            const numbers = makeNumbers(operation, digitsLeft, digitsRight, difficulty, 'any');
+            if (carries(operation, numbers.a, numbers.b)) {
+                return numbers;
+            }
+        }
+        return null;
     }
 
     let a = randomNumber(digitsLeft, difficulty);
@@ -74,6 +154,10 @@ function makeNumbers(operation, digitsLeft, digitsRight, difficulty) {
         return { a: a, b: b, result: a + b };
     }
     if (operation === 'sub') {
+        // a - a = 0 teaches nothing
+        while (a === b) {
+            b = randomNumber(digitsRight, difficulty);
+        }
         if (a < b) {
             const temp = a;
             a = b;
@@ -82,6 +166,34 @@ function makeNumbers(operation, digitsLeft, digitsRight, difficulty) {
         return { a: a, b: b, result: a - b };
     }
     return { a: a, b: b, result: a * b };
+}
+
+// How to check or work out the answer: for x, the product split by the places of
+// the second number; otherwise the reverse operation.
+function checkSteps(operation, { a, b, result }) {
+    if (operation === 'mul') {
+        const parts = [];
+        const products = [];
+        const digits = String(b);
+        for (let i = 0; i < digits.length; i++) {
+            const place = Number(digits[i]) * 10 ** (digits.length - 1 - i);
+            if (place > 0) {
+                parts.push(a + ' x ' + place);
+                products.push(a * place);
+            }
+        }
+        if (parts.length < 2) {
+            return [];
+        }
+        return ['= ' + parts.join(' + '), '= ' + products.join(' + '), '= ' + result];
+    }
+    if (operation === 'add') {
+        return ['check: ' + result + ' - ' + b + ' = ' + a];
+    }
+    if (operation === 'sub') {
+        return ['check: ' + result + ' + ' + b + ' = ' + a];
+    }
+    return ['check: ' + result + ' x ' + b + ' = ' + a];
 }
 
 export const simpleType = {
@@ -99,6 +211,15 @@ export const simpleType = {
         },
         { name: 'digitsLeft', label: 'Digits left', kind: 'number', min: 1, max: 6, default: 2 },
         { name: 'digitsRight', label: 'Digits right', kind: 'number', min: 1, max: 6, default: 3 },
+        {
+            name: 'carrying', label: 'Carrying', kind: 'choice', default: 'any',
+            showWhen: { field: 'operation', values: ['add', 'sub'] },
+            options: [
+                { value: 'any', label: 'Mixed', hint: 'some with, some without' },
+                { value: 'none', label: 'Without', hint: 'no carrying or borrowing' },
+                { value: 'with', label: 'With', hint: 'at least one carry or borrow' },
+            ],
+        },
         {
             name: 'difficulty', label: 'Difficulty', kind: 'choice', default: 'hard',
             options: [
@@ -121,24 +242,39 @@ export const simpleType = {
         if ((operation === 'sub' || operation === 'div') && digitsLeft < digitsRight) {
             return 'For subtraction and division the left side needs at least as many digits as the right side.';
         }
+        if (!['any', 'none', 'with', undefined].includes(settings.carrying)) {
+            return 'Unknown carrying choice.';
+        }
         return '';
     },
 
     title(settings) {
         const op = OPERATIONS[settings.operation];
+        let carrying = '';
+        if (settings.carrying === 'none') {
+            carrying = ', no carrying';
+        } else if (settings.carrying === 'with') {
+            carrying = ', with carrying';
+        }
         return op.name + ' - ' + settings.digitsLeft + ' digits ' + op.sign + ' ' +
-            settings.digitsRight + ' digits (' + settings.difficulty + ')';
+            settings.digitsRight + ' digits (' + settings.difficulty + carrying + ')';
     },
 
     // Returns { text, answer }, or null if no problem fits these settings.
     makeProblem(settings) {
         const { operation, digitsLeft, digitsRight, difficulty } = settings;
-        const numbers = makeNumbers(operation, digitsLeft, digitsRight, difficulty);
+        // Carrying is only asked for + and -; the page leaves it out otherwise.
+        const carrying = operation === 'add' || operation === 'sub' ? settings.carrying || 'any' : 'any';
+        const numbers = makeNumbers(operation, digitsLeft, digitsRight, difficulty, carrying);
         if (numbers === null) {
             return null;
         }
         const sign = OPERATIONS[operation].sign;
-        return { text: numbers.a + ' ' + sign + ' ' + numbers.b, answer: numbers.result };
+        return {
+            text: numbers.a + ' ' + sign + ' ' + numbers.b,
+            answer: numbers.result,
+            steps: checkSteps(operation, numbers),
+        };
     },
 
     signOf(operation) {

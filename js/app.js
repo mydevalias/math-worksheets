@@ -1,7 +1,7 @@
 // Page wiring: builds the settings form, shows tests, checks answers.
 
 import { PROBLEM_TYPES, findType } from './problem-types/index.js';
-import { generateTest, buildText, question } from './worksheet.js';
+import { generateTest, buildText, buildStepsText, question, isCorrect } from './worksheet.js';
 import { loadAllTests, saveTest, saveNewTest, findTest, deleteTest } from './storage.js';
 
 let currentTest = null;
@@ -63,6 +63,7 @@ function showTypeFields() {
     container.innerHTML = '';
     for (const field of type.fields) {
         const wrapper = document.createElement('div');
+        wrapper.id = 'wrapper-' + field.name;
         // Number boxes sit side by side; button rows get a line of their own.
         wrapper.className = field.kind === 'number' ? 'field' : 'field full-row';
         const title = document.createElement('span');
@@ -70,6 +71,23 @@ function showTypeFields() {
         title.textContent = field.label;
         wrapper.append(title, makeFieldControl(field));
         container.appendChild(wrapper);
+    }
+    settingsChanged();
+}
+
+// A field with `showWhen` only shows when another field has one of the listed values,
+// e.g. carrying only for + and -.
+function isShown(field) {
+    if (!field.showWhen) {
+        return true;
+    }
+    return field.showWhen.values.includes(readFieldValue({ name: field.showWhen.field, kind: 'choice' }));
+}
+
+function settingsChanged() {
+    const type = findType(byId('type').value);
+    for (const field of type.fields) {
+        byId('wrapper-' + field.name).hidden = !isShown(field);
     }
     showExamples();
 }
@@ -90,7 +108,9 @@ function readSettings() {
     const type = findType(byId('type').value);
     const settings = { type: type.id, count: Number(byId('count').value) };
     for (const field of type.fields) {
-        settings[field.name] = readFieldValue(field);
+        if (isShown(field)) {
+            settings[field.name] = readFieldValue(field);
+        }
     }
     return settings;
 }
@@ -110,8 +130,9 @@ function showExamples() {
         list.appendChild(item);
         return;
     }
+    const sheet = {};
     for (let i = 0; i < 3; i++) {
-        const problem = type.makeProblem(settings);
+        const problem = type.makeProblem(settings, sheet);
         const item = document.createElement('li');
         if (problem === null) {
             item.className = 'example-error';
@@ -119,7 +140,7 @@ function showExamples() {
             list.appendChild(item);
             return;
         }
-        item.textContent = question(problem) + ' ' + problem.answer;
+        item.textContent = question(problem) + ' ' + answerText(problem);
         list.appendChild(item);
     }
 }
@@ -149,11 +170,17 @@ function showTestHeader(test) {
     byId('score').textContent = test.score === null ? '' : test.score;
 }
 
+// "345 cm", or just "345"
+function answerText(problem) {
+    return problem.answer + (problem.answerUnit ? ' ' + problem.answerUnit : '');
+}
+
 function showTest(test) {
     currentTest = test;
 
     byId('test').hidden = false;
     byId('testTitle').textContent = test.title;
+    byId('answerHint').textContent = test.answerHint || '';
     showTestHeader(test);
 
     const list = byId('problems');
@@ -166,10 +193,15 @@ function showTest(test) {
         const label = document.createElement('span');
         label.textContent = String(i + 1).padStart(2) + ') ' + question(p);
         const input = document.createElement('input');
-        input.inputMode = 'numeric';
+        input.inputMode = typeof p.answer === 'number' ? 'numeric' : 'text';
         input.value = test.typed[i] || '';
         item.appendChild(label);
         item.appendChild(input);
+        if (p.answerUnit) {
+            const unit = document.createElement('span');
+            unit.textContent = p.answerUnit;
+            item.appendChild(unit);
+        }
         list.appendChild(item);
     }
     list.classList.toggle('wide', longestText > 20);
@@ -195,16 +227,19 @@ function checkAnswers() {
         test.typed[i] = typed;
         if (typed === '') {
             blank++;
-        } else if (Number(typed) === test.problems[i].answer) {
+        } else if (isCorrect(test.problems[i], typed)) {
             correct++;
             item.classList.add('right');
         } else {
             wrong++;
             item.classList.add('wrong');
-            const correction = document.createElement('span');
-            correction.className = 'correction';
-            correction.textContent = test.problems[i].answer;
-            item.appendChild(correction);
+            // When the answers are already shown, the red mark is enough.
+            if (!item.querySelector('.shown-answer')) {
+                const correction = document.createElement('span');
+                correction.className = 'correction';
+                correction.textContent = test.problems[i].answer;
+                item.appendChild(correction);
+            }
         }
     }
 
@@ -220,6 +255,10 @@ function showAnswers() {
     const test = currentTest;
     const items = document.querySelectorAll('#problems li');
     for (let i = 0; i < items.length; i++) {
+        const correction = items[i].querySelector('.correction');
+        if (correction) {
+            correction.remove();
+        }
         if (!items[i].querySelector('.shown-answer')) {
             const answer = document.createElement('span');
             answer.className = 'shown-answer';
@@ -280,7 +319,7 @@ function init() {
         typeSelect.appendChild(option);
     }
     typeSelect.onchange = showTypeFields;
-    byId('typeFields').addEventListener('input', showExamples);
+    byId('typeFields').addEventListener('input', settingsChanged);
     byId('moreExamples').onclick = showExamples;
     showTypeFields();
 
@@ -302,6 +341,13 @@ function init() {
         showTestHeader(currentTest);
         showSavedList();
         downloadText('test-' + currentTest.number + '-answers.txt', buildText(currentTest, true));
+    };
+    byId('downloadSteps').onclick = () => {
+        currentTest.timesAnswersDownloaded = (currentTest.timesAnswersDownloaded || 0) + 1;
+        saveTest(currentTest);
+        showTestHeader(currentTest);
+        showSavedList();
+        downloadText('test-' + currentTest.number + '-working.txt', buildStepsText(currentTest));
     };
     byId('check').onclick = checkAnswers;
     byId('showAnswers').onclick = showAnswers;

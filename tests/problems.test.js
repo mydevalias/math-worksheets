@@ -1,26 +1,33 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { generateTest, buildText } from '../js/worksheet.js';
-import { findType } from '../js/problem-types/index.js';
+import { generateTest, buildText, buildStepsText, isCorrect } from '../js/worksheet.js';
+import { findType, PROBLEM_TYPES } from '../js/problem-types/index.js';
 
-// Works the expression out independently of the generator: brackets become
-// parentheses, x and : become * and /. Throws if any step is not a natural number,
-// unless `anyNumber` (then it is plain arithmetic).
-function evaluate(text, anyNumber = false) {
+// ---------- An independent calculator ----------
+
+// Works an expression out: brackets become parentheses, x and : become * and /.
+// Unless `anyNumber`, every step must be a whole number of at least 1, nothing is
+// multiplied or divided by 1, and `onStep(op, left, right)` sees every operation.
+function evaluate(text, { anyNumber = false, onStep = () => {} } = {}) {
     const tokens = text.replace(/[[{]/g, '(').replace(/[\]}]/g, ')').match(/\d+|[()+\-x:²³√]/g);
     let position = 0;
 
-    function checked(n) {
+    function step(op, left, right, value) {
         if (!anyNumber) {
-            assert.ok(Number.isInteger(n) && n >= 0, 'step is not a natural number in ' + text);
+            assert.ok(Number.isInteger(value) && value >= 1, 'step ' + left + ' ' + op + ' ' + right + ' is not a whole number of at least 1 in ' + text);
+            if (op === 'x' || op === ':') {
+                assert.ok(right >= 2 && (op === ':' || left >= 2), 'x 1 or : 1 in ' + text);
+            }
+            onStep(op, left, right, value);
         }
-        return n;
+        return value;
     }
     function factor() {
         const token = tokens[position++];
         let value;
         if (token === '√') {
-            value = checked(Math.sqrt(factor()));
+            value = Math.sqrt(factor());
+            assert.ok(anyNumber || Number.isInteger(value), 'root of a non-square in ' + text);
         } else if (token === '(') {
             value = sum();
             assert.equal(tokens[position++], ')');
@@ -35,18 +42,18 @@ function evaluate(text, anyNumber = false) {
     function product() {
         let value = factor();
         while (tokens[position] === 'x' || tokens[position] === ':') {
-            const operator = tokens[position++];
+            const op = tokens[position++];
             const right = factor();
-            value = checked(operator === 'x' ? value * right : value / right);
+            value = step(op, value, right, op === 'x' ? value * right : value / right);
         }
         return value;
     }
     function sum() {
         let value = product();
         while (tokens[position] === '+' || tokens[position] === '-') {
-            const operator = tokens[position++];
+            const op = tokens[position++];
             const right = product();
-            value = checked(operator === '+' ? value + right : value - right);
+            value = step(op, value, right, op === '+' ? value + right : value - right);
         }
         return value;
     }
@@ -55,88 +62,48 @@ function evaluate(text, anyNumber = false) {
     return result;
 }
 
-const ALL_OPS = ['+', '-', 'x', ':'];
-const OP_SETS = [ALL_OPS, ['+', '-'], ['x', ':'], [':'], ['-'], ['+', 'x']];
-
-for (const difficulty of ['easy', 'medium', 'hard']) {
-    for (const brackets of ['0', '1', '2', '3']) {
-        for (const operations of OP_SETS) {
-            const name = `expressions ${difficulty}, brackets ${brackets}, ops ${operations.join('')}`;
-            if (operations.length === 1 && operations[0] === ':' && Number(brackets) > 1) {
-                continue;
-            }
-            test(name, () => {
-                const settings = { type: 'expressions', count: 40, operations, brackets, difficulty };
-                const outcome = generateTest(settings);
-                assert.equal(outcome.error, undefined);
-                assert.equal(outcome.test.problems.length, 40);
-                for (const p of outcome.test.problems) {
-                    assert.equal(evaluate(p.text), p.answer, p.text);
-                    const used = p.text.match(/[+\-x:]/g);
-                    for (const operator of used) {
-                        assert.ok(operations.includes(operator), 'unexpected ' + operator + ' in ' + p.text);
-                    }
-                    const depth = Number(brackets);
-                    assert.equal(p.text.includes('('), depth >= 1, p.text);
-                    assert.equal(p.text.includes('['), depth >= 2, p.text);
-                    assert.equal(p.text.includes('{'), depth >= 3, p.text);
-                }
-            });
+// What a pupil gets working strictly left to right, still doing brackets first.
+function leftToRight(text) {
+    const tokens = text.replace(/[[{]/g, '(').replace(/[\]}]/g, ')').match(/√\d+|\d+[²³]?|[()+\-x:]/g);
+    let position = 0;
+    function operand() {
+        const token = tokens[position++];
+        if (token === '(') {
+            const value = group();
+            position++;
+            return value;
         }
+        return evaluate(token, { anyNumber: true });
     }
+    function group() {
+        let value = operand();
+        while (position < tokens.length && tokens[position] !== ')') {
+            const op = tokens[position++];
+            const right = operand();
+            value = { '+': value + right, '-': value - right, 'x': value * right, ':': value / right }[op];
+        }
+        return value;
+    }
+    return group();
 }
 
-for (const operation of ['add', 'sub', 'mul', 'div']) {
-    for (const difficulty of ['easy', 'medium', 'hard']) {
-        test(`simple ${operation} ${difficulty}`, () => {
-            const settings = { type: 'simple', count: 30, operation, digitsLeft: 3, digitsRight: 2, difficulty };
-            const outcome = generateTest(settings);
-            assert.equal(outcome.error, undefined);
-            for (const p of outcome.test.problems) {
-                assert.equal(evaluate(p.text), p.answer, p.text);
-            }
-        });
-    }
-}
-
-test('expressions need at least one operation', () => {
-    const outcome = generateTest({ type: 'expressions', count: 5, operations: [], brackets: '1', difficulty: 'easy' });
-    assert.equal(outcome.error, 'Pick at least one operation.');
-});
-
-test('division alone is refused with [ ] or { }', () => {
-    const outcome = generateTest({ type: 'expressions', count: 5, operations: [':'], brackets: '2', difficulty: 'easy' });
-    assert.match(outcome.error, /Division on its own/);
-});
-
-test('text file fits an A4 page across, and on one page when it can', () => {
-    for (const brackets of ['0', '1', '3']) {
-        for (const count of [10, 28, 60]) {
-            const { test: worksheet } = generateTest({ type: 'expressions', count, operations: ALL_OPS, brackets, difficulty: 'hard' });
-            const lines = buildText(worksheet, false).split('\n');
-            for (const line of lines) {
-                assert.ok(line.length <= 80, 'too wide: ' + line);
-            }
-            if (count <= 28) {
-                assert.ok(lines.length <= 60, count + ' problems took ' + lines.length + ' lines');
-            }
+// Every pair of brackets: [openIndex, closeIndex]
+function bracketPairs(text) {
+    const pairs = [];
+    const open = [];
+    for (let i = 0; i < text.length; i++) {
+        if ('([{'.includes(text[i])) {
+            open.push(i);
+        } else if (')]}'.includes(text[i])) {
+            pairs.push([open.pop(), i]);
         }
     }
-});
+    return pairs;
+}
 
-test('text file has every problem and answer', () => {
-    const { test: worksheet } = generateTest({ type: 'expressions', count: 12, operations: ALL_OPS, brackets: '3', difficulty: 'medium' });
-    const text = buildText(worksheet, true);
-    for (const p of worksheet.problems) {
-        assert.ok(text.includes(p.text + ' = ' + p.answer), p.text);
-    }
-});
+const FOUR = ['+', '-', 'x', ':'];
 
-// --- squares, cubes and square roots, and equations ---
-
-const EXTRA_OP_SETS = [[...ALL_OPS, '^', '√'], ['+', '-', '^'], ['x', ':', '√'], ['+', '√']];
-
-// The operations a problem shows: x² and x³ count as ^.
+// The operations a problem shows: n² and n³ count as ^.
 function operationsUsed(text) {
     const used = new Set();
     for (const symbol of text.match(/[+\-x:²³√]/g) || []) {
@@ -145,71 +112,181 @@ function operationsUsed(text) {
     return used;
 }
 
-function assertOnlyChosen(text, operations) {
-    for (const operation of operationsUsed(text)) {
-        assert.ok(operations.includes(operation), 'unexpected ' + operation + ' in ' + text);
+function shapeOf(text) {
+    return text.replace(/√\d+|\d+[²³]|\d+|a/g, 'n');
+}
+
+// ---------- Expressions and equations ----------
+
+const OP_SETS = [
+    FOUR, ['+', '-'], ['x', ':'], [':'], ['-'], ['+', 'x'], ['-', ':'],
+    [...FOUR, '^', '√'], ['+', '-', '^'], ['x', ':', '√'], ['-', 'x', ':', '^'],
+];
+
+// Checks shared by expressions and equations; `expression` is the left side with a filled in.
+function checkExpression(expression, answer, settings) {
+    const { operations, brackets, difficulty } = settings;
+    const easy = difficulty === 'easy';
+    assert.equal(evaluate(expression, {
+        onStep(op, left, right, value) {
+            if (easy && op === 'x') {
+                assert.ok(left <= 10 && right <= 10, 'beyond the times tables: ' + expression);
+            }
+            if (easy && op === ':') {
+                assert.ok(right <= 10 && value <= 10, 'beyond the times tables: ' + expression);
+            }
+        },
+    }), answer, expression);
+
+    for (const op of operationsUsed(expression)) {
+        assert.ok(operations.includes(op), 'unexpected ' + op + ' in ' + expression);
+    }
+    if (operations.includes('^') || operations.includes('√')) {
+        const used = operationsUsed(expression);
+        assert.ok(used.has('^') || used.has('√'), 'no square, cube or root in ' + expression);
+    }
+
+    const depth = Number(brackets);
+    assert.equal(expression.includes('('), depth >= 1, expression);
+    assert.equal(expression.includes('['), depth >= 2, expression);
+    assert.equal(expression.includes('{'), depth >= 3, expression);
+
+    // Every pair of brackets changes the result: without it the answer is different.
+    for (const [open, close] of bracketPairs(expression)) {
+        const without = expression.slice(0, open) + expression.slice(open + 1, close) + expression.slice(close + 1);
+        assert.notEqual(evaluate(without, { anyNumber: true }), answer, 'useless brackets in ' + expression);
+    }
+
+    // The trap: when both kinds of operation are picked, left to right goes wrong.
+    const four = operations.filter((op) => FOUR.includes(op));
+    const bothKinds = four.some((op) => op === '+' || op === '-') && four.some((op) => op === 'x' || op === ':');
+    if (bothKinds) {
+        assert.notEqual(leftToRight(expression), answer, 'no left-to-right trap in ' + expression);
     }
 }
 
-function usesAnExtra(text, operations) {
-    const used = operationsUsed(text);
-    return (operations.includes('^') && used.has('^')) || (operations.includes('√') && used.has('√'));
-}
-
-for (const difficulty of ['easy', 'medium', 'hard']) {
-    for (const brackets of ['0', '1', '3']) {
-        for (const operations of EXTRA_OP_SETS) {
-            test(`expressions ${difficulty}, brackets ${brackets}, ops ${operations.join('')}`, () => {
-                const outcome = generateTest({ type: 'expressions', count: 40, operations, brackets, difficulty });
-                assert.equal(outcome.error, undefined);
-                for (const p of outcome.test.problems) {
-                    assert.equal(evaluate(p.text), p.answer, p.text);
-                    assertOnlyChosen(p.text, operations);
-                    assert.ok(usesAnExtra(p.text, operations), 'no square, cube or root in ' + p.text);
-                }
-            });
+function checkSheet(problems, settings) {
+    // Each picked operation about equally often.
+    const counts = {};
+    for (const p of problems) {
+        for (const op of p.text.split(' = ')[0].match(/[+\-x:]/g)) {
+            counts[op] = (counts[op] || 0) + 1;
         }
     }
+    // (With fewer operations the shape decides: brackets with only + and - always follow a -.)
+    const four = settings.operations.filter((op) => FOUR.includes(op));
+    if (four.length === 4) {
+        const values = four.map((op) => counts[op] || 0);
+        // Easy brackets lean on - and :, as x (...) quickly outgrows the times tables.
+        assert.ok(Math.min(...values) >= 0.4 * Math.max(...values), 'unbalanced operations: ' + JSON.stringify(counts));
+    }
+
+    // Easier first.
+    for (let i = 1; i < problems.length; i++) {
+        assert.ok(problems[i].difficulty >= problems[i - 1].difficulty, 'not ordered by difficulty');
+    }
 }
 
-for (const difficulty of ['easy', 'medium', 'hard']) {
-    for (const brackets of ['0', '1', '2', '3']) {
-        for (const operations of [ALL_OPS, ['+', '-'], ['x', ':'], ['-'], ...EXTRA_OP_SETS]) {
-            // Only additions and roots three brackets deep are too long for one line of the text file.
-            if (difficulty === 'hard' && brackets === '3' && operations.join('') === '+√') {
-                continue;
-            }
-            test(`equations ${difficulty}, brackets ${brackets}, ops ${operations.join('')}`, () => {
-                const outcome = generateTest({ type: 'equations', count: 40, operations, brackets, difficulty });
-                assert.equal(outcome.error, undefined);
-                assert.equal(outcome.test.problems.length, 40);
-                for (const p of outcome.test.problems) {
-                    assert.equal(p.unknown, 'a');
-                    const [left, right] = p.text.split(' = ');
-                    assert.equal(left.split('a').length, 2, 'one unknown in ' + p.text);
-                    assert.doesNotMatch(left, /√a|a[²³]/, p.text);
-                    assert.equal(evaluate(left.replace('a', String(p.answer))), Number(right), p.text);
-                    assert.ok(Number.isInteger(p.answer) && p.answer >= 1, p.text);
-                    for (let other = 0; other <= 2 * p.answer + 50; other++) {
-                        if (other !== p.answer) {
-                            const value = evaluate(left.replace('a', String(other)), true);
-                            assert.ok(Math.abs(value - Number(right)) > 1e-9, p.text + ' also holds for a = ' + other);
+function refusal(settings) {
+    const four = settings.operations.filter((op) => FOUR.includes(op));
+    const depth = Number(settings.brackets);
+    if (depth > 0 && four.length === 1 && (four[0] === '+' || four[0] === 'x')) {
+        return /brackets never change the result/;
+    }
+    if (settings.difficulty === 'easy' && depth === 3 && !four.includes('-') && !four.includes(':')) {
+        return /outgrow the times tables/;
+    }
+    return null;
+}
+
+for (const type of ['expressions', 'equations']) {
+    for (const difficulty of ['easy', 'medium', 'hard']) {
+        for (const brackets of ['0', '1', '2', '3']) {
+            for (const operations of OP_SETS) {
+                const settings = { type, count: 28, operations, brackets, difficulty };
+                test(`${type} ${difficulty}, brackets ${brackets}, ${operations.join('')}`, () => {
+                    const outcome = generateTest(settings);
+                    const refused = refusal(settings);
+                    if (refused) {
+                        assert.match(outcome.error, refused);
+                        return;
+                    }
+                    assert.equal(outcome.error, undefined);
+                    const problems = outcome.test.problems;
+                    assert.equal(problems.length, 28);
+
+                    for (const p of problems) {
+                        if (type === 'expressions') {
+                            checkExpression(p.text, p.answer, settings);
+                            checkExpressionSteps(p);
+                        } else {
+                            checkEquation(p, settings);
                         }
                     }
-                    assertOnlyChosen(left.replace('a', '1'), operations);
-                    const depth = Number(brackets);
-                    assert.equal(p.text.includes('('), depth >= 1, p.text);
-                    assert.equal(p.text.includes('{'), depth >= 3, p.text);
-                }
-            });
+                    checkSheet(problems, settings);
+                    // A new shape for (nearly) every problem, when there are enough shapes to go round.
+                    if (FOUR.every((op) => operations.includes(op))) {
+                        const shapes = new Set(problems.map((p) => shapeOf(p.text.split(' = ')[0])));
+                        assert.ok(shapes.size >= 22, 'only ' + shapes.size + ' different shapes');
+                    }
+                });
+            }
         }
     }
 }
+
+// Each working line is worth the answer, and the last one is just the answer.
+function checkExpressionSteps(p) {
+    assert.ok(p.steps.length >= 1, p.text);
+    for (const line of p.steps) {
+        assert.ok(line.startsWith('= '), line);
+        assert.equal(evaluate(line.slice(2)), p.answer, p.text + ' | ' + line);
+    }
+    assert.equal(p.steps[p.steps.length - 1], '= ' + p.answer);
+}
+
+function checkEquation(p, settings) {
+    assert.equal(p.unknown, 'a');
+    const [left, right] = p.text.split(' = ');
+    assert.equal(left.split('a').length, 2, 'one unknown in ' + p.text);
+    assert.doesNotMatch(left, /√a|a[²³]/, p.text);
+    assert.ok(Number.isInteger(p.answer) && p.answer >= 1, p.text);
+    checkExpression(left.replace('a', String(p.answer)), Number(right), settings);
+
+    // No other a works.
+    for (let other = 0; other <= 2 * p.answer + 50; other++) {
+        if (other !== p.answer) {
+            const value = evaluate(left.replace('a', String(other)), { anyNumber: true });
+            assert.ok(Math.abs(value - Number(right)) > 1e-9, p.text + ' also holds for a = ' + other);
+        }
+    }
+
+    // Each working line "part = ... = value" holds with a filled in, and ends at a = answer.
+    for (const line of p.steps) {
+        const sides = line.split(' = ');
+        const value = Number(sides[sides.length - 1]);
+        assert.equal(evaluate(sides[0].replace('a', String(p.answer))), value, p.text + ' | ' + line);
+        for (const middle of sides.slice(1, -1)) {
+            assert.equal(evaluate(middle, { anyNumber: true }), value, p.text + ' | ' + line);
+        }
+    }
+    const last = p.steps[p.steps.length - 1];
+    assert.ok(last.startsWith('a = ') && last.endsWith(' = ' + p.answer), last);
+}
+
+test('harder equations take more steps to undo', () => {
+    const steps = {};
+    for (const difficulty of ['easy', 'hard']) {
+        const { test: sheet } = generateTest({ type: 'equations', count: 28, operations: FOUR, brackets: '2', difficulty });
+        steps[difficulty] = sheet.problems.reduce((sum, p) => sum + p.steps.length, 0) / sheet.problems.length;
+    }
+    assert.ok(steps.hard > steps.easy + 1, JSON.stringify(steps));
+});
 
 test('the four operations are what both types start with', () => {
     for (const id of ['expressions', 'equations']) {
         const field = findType(id).fields.find((f) => f.name === 'operations');
-        assert.deepEqual(field.default, ['+', '-', 'x', ':']);
+        assert.deepEqual(field.default, FOUR);
     }
 });
 
@@ -220,16 +297,268 @@ test('squares and roots need one of + - x : with them', () => {
     }
 });
 
-test('equations text file fits an A4 page across and asks for a', () => {
-    for (const withAnswers of [false, true]) {
-        const { test: worksheet } = generateTest({ type: 'equations', count: 60,
-            operations: [...ALL_OPS, '^', '√'], brackets: '3', difficulty: 'hard' });
-        const text = buildText(worksheet, withAnswers);
-        for (const line of text.split('\n')) {
-            assert.ok(line.length <= 80, 'too wide: ' + line);
+// ---------- One operation ----------
+
+function carries(op, a, b) {
+    const length = String(Math.max(a, b)).length;
+    for (let i = 0; i < length; i++) {
+        const x = Math.floor(a / 10 ** i) % 10;
+        const y = Math.floor(b / 10 ** i) % 10;
+        if (op === 'add' ? x + y >= 10 : x < y) {
+            return true;
         }
-        for (const p of worksheet.problems) {
-            assert.ok(text.includes(p.text + '   a = ' + (withAnswers ? p.answer : '_')), p.text);
+    }
+    return false;
+}
+
+for (const operation of ['add', 'sub', 'mul', 'div']) {
+    for (const difficulty of ['easy', 'medium', 'hard']) {
+        for (const [left, right] of [[1, 1], [3, 2], [4, 4]]) {
+            test(`simple ${operation} ${difficulty} ${left}x${right} digits`, () => {
+                const settings = { type: 'simple', count: 30, operation, digitsLeft: left, digitsRight: right, difficulty };
+                const outcome = generateTest(settings);
+                assert.equal(outcome.error, undefined);
+                for (const p of outcome.test.problems) {
+                    assert.equal(evaluate(p.text), p.answer, p.text);
+                    const [a, b] = p.text.split(/ [+\-x:] /).map(Number);
+                    assert.ok(a >= 2 && b >= 2, 'a 1 in ' + p.text);
+                    for (const line of p.steps) {
+                        if (line.startsWith('check: ')) {
+                            const [expression, value] = line.slice(7).split(' = ');
+                            assert.equal(evaluate(expression), Number(value), line);
+                        } else {
+                            // The working of x splits by place: 394 x 41 = 394 x 40 + 394 x 1
+                            assert.equal(evaluate(line.slice(2), { anyNumber: true }), p.answer, line);
+                        }
+                    }
+                }
+            });
         }
+    }
+}
+
+for (const operation of ['add', 'sub']) {
+    for (const carrying of ['none', 'with']) {
+        for (const difficulty of ['easy', 'medium', 'hard']) {
+            test(`simple ${operation} ${carrying} carrying, ${difficulty}`, () => {
+                const settings = { type: 'simple', count: 30, operation, digitsLeft: 3, digitsRight: 3, difficulty, carrying };
+                const outcome = generateTest(settings);
+                assert.equal(outcome.error, undefined);
+                for (const p of outcome.test.problems) {
+                    const [a, b] = p.text.split(/ [+-] /).map(Number);
+                    assert.equal(carries(operation, a, b), carrying === 'with', p.text);
+                    assert.equal(evaluate(p.text), p.answer, p.text);
+                }
+            });
+        }
+    }
+}
+
+// ---------- Division with remainder ----------
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    test(`remainder ${difficulty}`, () => {
+        const { test: sheet } = generateTest({ type: 'remainder', count: 40, difficulty });
+        for (const p of sheet.problems) {
+            const [n, d] = p.text.split(' : ').map(Number);
+            const [q, r] = p.answer.split(' r ').map(Number);
+            assert.equal(q * d + r, n, p.text);
+            assert.ok(r >= 1 && r < d && q >= 2 && d >= 2 && d % 10 !== 0, p.text + ' = ' + p.answer);
+        }
+    });
+}
+
+test('a remainder answer can be typed in several ways', () => {
+    const problem = { answer: '9 r 2' };
+    for (const typed of ['9 r 2', '9r2', '9 R 2', ' 9  r 2 ', '9 rest 2']) {
+        assert.ok(isCorrect(problem, typed), typed);
+    }
+    for (const typed of ['9', '9 r 3', '92', '']) {
+        assert.ok(!isCorrect(problem, typed), typed);
+    }
+    assert.ok(isCorrect({ answer: 1000 }, '1 000'));
+    assert.ok(isCorrect({ answer: 'XLVII' }, 'xlvii'));
+});
+
+// ---------- Rounding ----------
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    test(`rounding ${difficulty}`, () => {
+        const ups = [];
+        const halves = [];
+        for (let run = 0; run < 5; run++) {
+            const { test: sheet } = generateTest({ type: 'rounding', count: 40, difficulty });
+            for (const p of sheet.problems) {
+                const [, n, place] = p.text.match(/^(\d+) to the nearest (\d+)$/).map(Number);
+                assert.notEqual(n % place, 0, 'already round: ' + p.text);
+                assert.equal(p.answer, Math.round(n / place) * place, p.text);
+                ups.push(p.answer > n);
+                halves.push(n % place === place / 2);
+            }
+        }
+        const upShare = ups.filter(Boolean).length / ups.length;
+        assert.ok(upShare > 0.3 && upShare < 0.8, 'rounding up ' + upShare);
+        assert.ok(halves.filter(Boolean).length / halves.length > 0.1, 'too few half-way cases');
+    });
+}
+
+// ---------- Roman numerals ----------
+
+function fromRoman(text) {
+    const values = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+    let total = 0;
+    for (let i = 0; i < text.length; i++) {
+        const value = values[text[i]];
+        total += i + 1 < text.length && values[text[i + 1]] > value ? -value : value;
+    }
+    return total;
+}
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    test(`roman ${difficulty}`, () => {
+        const largest = { easy: 39, medium: 399, hard: 3999 }[difficulty];
+        let withPair = 0;
+        let total = 0;
+        for (const direction of ['to', 'from', 'both']) {
+            // Up to 39 only 8 numbers have a pair, so a short sheet.
+            const { test: sheet } = generateTest({ type: 'roman', count: 20, direction, difficulty });
+            for (const p of sheet.problems) {
+                let n;
+                let roman;
+                if (typeof p.answer === 'string') {
+                    n = Number(p.text.split(' ')[0]);
+                    roman = p.answer;
+                } else {
+                    n = p.answer;
+                    roman = p.text;
+                }
+                assert.ok(direction === 'both' || (direction === 'to') === (typeof p.answer === 'string'), p.text);
+                assert.equal(fromRoman(roman), n, p.text);
+                assert.ok(n >= 2 && n <= largest && roman.length >= 2, p.text);
+                assert.doesNotMatch(roman, /IIII|XXXX|CCCC|VV|LL|DD/, roman);
+                withPair += /IV|IX|XL|XC|CD|CM/.test(roman) ? 1 : 0;
+                total++;
+            }
+        }
+        // Up to 39 only 8 numbers have a pair (4, 9, 14, ... 39).
+        const share = difficulty === 'easy' ? 0.3 : 0.6;
+        assert.ok(withPair / total > share, 'subtraction pairs in only ' + withPair + ' of ' + total);
+    });
+}
+
+// ---------- Units ----------
+
+const UNIT_SIZES = {
+    km: 1000000, m: 1000, dm: 100, cm: 10, mm: 1,
+    t: 1000000, kg: 1000, g: 1,
+    l: 1000, dl: 100, cl: 10, ml: 1,
+    h: 3600, min: 60, s: 1,
+};
+
+for (const quantity of ['length', 'mass', 'capacity', 'time', 'mixed']) {
+    for (const difficulty of ['easy', 'medium', 'hard']) {
+        test(`units ${quantity} ${difficulty}`, () => {
+            const { test: sheet } = generateTest({ type: 'units', count: 30, quantity, difficulty });
+            for (const p of sheet.problems) {
+                const parts = p.text.split(' ');
+                let amount = 0;
+                for (let i = 0; i < parts.length; i += 2) {
+                    amount += Number(parts[i]) * UNIT_SIZES[parts[i + 1]];
+                }
+                if (parts.length === 4) {
+                    assert.ok(Number(parts[2]) * UNIT_SIZES[parts[3]] < UNIT_SIZES[parts[1]], 'part too big: ' + p.text);
+                }
+                assert.equal(p.answer * UNIT_SIZES[p.answerUnit], amount, p.text + ' = ' + p.answer + ' ' + p.answerUnit);
+                assert.ok(Number.isInteger(p.answer) && p.answer >= 2, p.text);
+            }
+        });
+    }
+}
+
+// ---------- Fraction of a number ----------
+
+function gcd(a, b) {
+    return b === 0 ? a : gcd(b, a % b);
+}
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    test(`fractions ${difficulty}`, () => {
+        const { test: sheet } = generateTest({ type: 'fractions', count: 40, difficulty });
+        for (const p of sheet.problems) {
+            const [, n, d, whole] = p.text.match(/^(\d+)\/(\d+) of (\d+)$/).map(Number);
+            assert.equal(gcd(n, d), 1, p.text);
+            assert.ok(n < d && whole % d === 0, p.text);
+            assert.equal(p.answer, whole / d * n, p.text);
+            if (difficulty === 'easy') {
+                assert.equal(n, 1, p.text);
+            } else {
+                assert.ok(n >= 2 || d === 2, p.text);
+            }
+        }
+    });
+}
+
+// ---------- One A4 page ----------
+
+function defaultSettings(type) {
+    const settings = { type: type.id, count: 30 };
+    for (const field of type.fields) {
+        settings[field.name] = field.default;
+    }
+    return settings;
+}
+
+function hardest(type) {
+    const settings = defaultSettings(type);
+    if (settings.difficulty) {
+        settings.difficulty = 'hard';
+    }
+    if (settings.brackets) {
+        settings.brackets = '3';
+        settings.operations = [...FOUR, '^', '√'];
+    }
+    return settings;
+}
+
+for (const type of PROBLEM_TYPES) {
+    test(`${type.id}: test and answers fit one A4 page, working fits A4 pages`, () => {
+        for (const settings of [defaultSettings(type), hardest(type)]) {
+            const outcome = generateTest(settings);
+            assert.equal(outcome.error, undefined, JSON.stringify(settings));
+            for (const withAnswers of [false, true]) {
+                const lines = buildText(outcome.test, withAnswers).split('\n');
+                assert.ok(lines.length <= 60, type.id + ' took ' + lines.length + ' lines');
+                for (const line of lines) {
+                    assert.ok(line.length <= 80, 'too wide: ' + line);
+                }
+            }
+            for (const page of buildStepsText(outcome.test).split('\f')) {
+                const lines = page.split('\n');
+                assert.ok(lines.length <= 61, 'working page of ' + lines.length + ' lines');
+                for (const line of lines) {
+                    assert.ok(line.length <= 80, 'too wide: ' + line);
+                }
+            }
+        }
+    });
+}
+
+test('more problems than fit one page are refused, saying how many fit', () => {
+    const outcome = generateTest({ type: 'equations', count: 150, operations: FOUR, brackets: '3', difficulty: 'hard' });
+    assert.match(outcome.error, /^Only \d+ problems like these fit on one A4 page/);
+    const fit = Number(outcome.error.match(/\d+/)[0]);
+    const again = generateTest({ type: 'equations', count: fit, operations: FOUR, brackets: '3', difficulty: 'hard' });
+    assert.equal(again.error, undefined);
+});
+
+test('text file has every problem, its answer and its unit', () => {
+    const { test: sheet } = generateTest({ type: 'units', count: 20, quantity: 'length', difficulty: 'medium' });
+    const text = buildText(sheet, true);
+    for (const p of sheet.problems) {
+        assert.ok(text.includes(p.text + ' = ' + p.answer), p.text);
+    }
+    const working = buildStepsText(sheet);
+    for (const p of sheet.problems) {
+        assert.ok(working.includes(p.steps[0]), p.steps[0]);
     }
 });

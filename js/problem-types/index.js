@@ -1,11 +1,22 @@
 // Every problem type the page offers. To add one, write a file like simple.js
 // (id, name, fields, validate, title, makeProblem) and list it here.
+// makeProblem(settings, sheet) returns { text, answer } and may add: steps (lines of
+// working), difficulty (easier first), unknown, answerUnit; `answerHint` on the type
+// says how to write answers that are not plain numbers.
 
 import { simpleType } from './simple.js';
 import { expressionsType } from './expressions.js';
 import { equationsType } from './equations.js';
+import { remainderType } from './remainder.js';
+import { fractionsType } from './fractions.js';
+import { roundingType } from './rounding.js';
+import { unitsType } from './units.js';
+import { romanType } from './roman.js';
 
-export const PROBLEM_TYPES = [simpleType, expressionsType, equationsType];
+export const PROBLEM_TYPES = [
+    simpleType, expressionsType, equationsType,
+    remainderType, fractionsType, roundingType, unitsType, romanType,
+];
 
 export function findType(id) {
     return PROBLEM_TYPES.find((type) => type.id === id);
