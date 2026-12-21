@@ -186,9 +186,11 @@ function showTest(test) {
     const list = byId('problems');
     list.innerHTML = '';
     let longestText = 0;
+    let longestAnswer = 0;
     for (let i = 0; i < test.problems.length; i++) {
         const p = test.problems[i];
         longestText = Math.max(longestText, question(p).length);
+        longestAnswer = Math.max(longestAnswer, answerText(p).length);
         const item = document.createElement('li');
         const label = document.createElement('span');
         label.textContent = String(i + 1).padStart(2) + ') ' + question(p);
@@ -204,7 +206,9 @@ function showTest(test) {
         }
         list.appendChild(item);
     }
-    list.classList.toggle('wide', longestText > 20);
+    // Columns wide enough for "12) ", the problem, and its unit and correction after the box.
+    list.style.setProperty('--problem-chars', 4 + longestText + longestAnswer);
+    list.classList.toggle('one-column', findType(test.settings.type).oneColumn === true);
 }
 
 function checkAnswers() {

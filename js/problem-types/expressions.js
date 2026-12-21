@@ -53,6 +53,7 @@ export function expressionTitle(settings) {
 export const expressionsType = {
     id: 'expressions',
     name: 'Order of operations with brackets',
+    oneColumn: true,
     fields: EXPRESSION_FIELDS,
 
     validate: validateExpressionSettings,

@@ -2,7 +2,8 @@
 // (id, name, fields, validate, title, makeProblem) and list it here.
 // makeProblem(settings, sheet) returns { text, answer } and may add: steps (lines of
 // working), difficulty (easier first), unknown, answerUnit; `answerHint` on the type
-// says how to write answers that are not plain numbers.
+// says how to write answers that are not plain numbers, and `oneColumn` keeps the page
+// to one problem per line.
 
 import { simpleType } from './simple.js';
 import { missingType } from './missing.js';
