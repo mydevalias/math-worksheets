@@ -446,6 +446,47 @@ for (const difficulty of ['easy', 'medium', 'hard']) {
     });
 }
 
+// ---------- Number patterns ----------
+
+// The next number by every rule the numbers fit, worked out from the numbers alone.
+function nextNumbers(n) {
+    const steps = n.slice(1).map((value, i) => value - n[i]);
+    const next = new Set();
+    if (steps.every((s) => s === steps[0])) {
+        next.add(n[4] + steps[0]);
+    }
+    if (n.slice(1).every((value, i) => value * n[0] === n[i] * n[1])) {
+        next.add(n[4] * n[1] / n[0]);
+    }
+    const growth = steps.slice(1).map((s, i) => s - steps[i]);
+    if (growth.every((g) => g === growth[0])) {
+        next.add(n[4] + steps[3] + growth[0]);
+    }
+    if (steps[0] === steps[2] && steps[1] === steps[3]) {
+        next.add(n[4] + steps[0]);
+    }
+    if (steps.slice(1).every((s, i) => s === 2 * steps[i])) {
+        next.add(n[4] + 2 * steps[3]);
+    }
+    return [...next];
+}
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    test(`patterns ${difficulty}`, () => {
+        const { test: sheet } = generateTest({ type: 'patterns', count: 40, difficulty });
+        for (const p of sheet.problems) {
+            const shown = p.text.replace(', a', '').split(', ').map(Number);
+            assert.equal(shown.length, 5, p.text);
+            assert.deepEqual(nextNumbers(shown), [p.answer], p.text);
+            assert.ok([...shown, p.answer].every((n) => Number.isInteger(n) && n >= 1), p.text);
+            const working = p.steps[0].match(/(\d+(?: [+\-x:] \d+)+) = \d+$/);
+            assert.ok(working, p.steps[0]);
+            assert.equal(evaluate(working[1]), p.answer, p.steps[0]);
+        }
+        assert.equal(new Set(sheet.problems.map((p) => p.text)).size, 40);
+    });
+}
+
 // ---------- Units ----------
 
 const UNIT_SIZES = {
