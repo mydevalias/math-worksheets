@@ -4,5 +4,6 @@ import en from './en.js';
 import zh from './zh.js';
 import es from './es.js';
 import hi from './hi.js';
+import ro from './ro.js';
 
-export const TEXTS = { en, zh, es, hi };
+export const TEXTS = { en, zh, es, hi, ro };
