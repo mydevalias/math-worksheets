@@ -29,6 +29,7 @@ Numbers go up by one for every new test and are never given twice, even after a 
 
 - **One operation (digits):** e.g. `47 x 382`, with the number of digits on each side. For `+` and
   `-` you can ask for problems with or without carrying (borrowing).
+- **Missing number:** `a + 35 = 82`, `48 : a = 6`: one operation, a gentler step before equations.
 - **Order of operations with brackets:** e.g. `{[(12 + 8) : 4 + 3] x 2 - 5} : 3`.
 - **Equations (find a):** e.g. `3 x a + 5 = 26   a = ___` (`x` is the multiplication sign, so the
   unknown is `a`). On harder levels `a` sits deeper, so it takes more steps to undo.

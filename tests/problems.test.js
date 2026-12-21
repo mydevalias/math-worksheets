@@ -446,6 +446,39 @@ for (const difficulty of ['easy', 'medium', 'hard']) {
     });
 }
 
+// ---------- Missing number ----------
+
+for (const operations of ['sums', 'products', 'all']) {
+    for (const difficulty of ['easy', 'medium', 'hard']) {
+        test(`missing number ${operations} ${difficulty}`, () => {
+            const largest = { easy: 20, medium: 100, hard: 1000 }[difficulty];
+            const { test: sheet } = generateTest({ type: 'missing', count: 40, operations, difficulty });
+            const forms = {};
+            for (const p of sheet.problems) {
+                const [left, right] = p.text.split(' = ');
+                assert.equal(evaluate(left.replace('a', p.answer)), Number(right), p.text);
+                const numbers = [...p.text.match(/\d+/g).map(Number), p.answer];
+                assert.ok(numbers.every((n) => n >= 2), p.text + ' a = ' + p.answer);
+                const isSum = /[+-]/.test(p.text);
+                assert.ok(operations === 'all' || isSum === (operations === 'sums'), p.text);
+                const [whole, larger, smaller] = numbers.sort((x, y) => y - x);
+                assert.ok(whole <= (difficulty === 'easy' && !isSum ? 100 : largest), p.text);
+                if (difficulty === 'easy' && !isSum) {
+                    assert.ok(larger <= 10 && smaller <= 10, 'beyond the times tables: ' + p.text);
+                }
+                const [, working, result] = p.steps[0].match(/^a = (.+) = (\d+)$/);
+                assert.equal(evaluate(working), p.answer, p.steps[0]);
+                assert.equal(Number(result), p.answer);
+                const form = left.replace(/\d+/g, 'n');
+                forms[form] = (forms[form] || 0) + 1;
+            }
+            const counts = Object.values(forms);
+            assert.equal(counts.length, operations === 'all' ? 8 : 4);
+            assert.ok(Math.min(...counts) >= 0.4 * Math.max(...counts), JSON.stringify(forms));
+        });
+    }
+}
+
 // ---------- Number patterns ----------
 
 // The next number by every rule the numbers fit, worked out from the numbers alone.

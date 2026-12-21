@@ -5,6 +5,7 @@
 // says how to write answers that are not plain numbers.
 
 import { simpleType } from './simple.js';
+import { missingType } from './missing.js';
 import { expressionsType } from './expressions.js';
 import { equationsType } from './equations.js';
 import { remainderType } from './remainder.js';
@@ -15,7 +16,7 @@ import { unitsType } from './units.js';
 import { romanType } from './roman.js';
 
 export const PROBLEM_TYPES = [
-    simpleType, expressionsType, equationsType,
+    simpleType, missingType, expressionsType, equationsType,
     remainderType, fractionsType, roundingType, patternsType, unitsType, romanType,
 ];
 
