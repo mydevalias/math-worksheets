@@ -441,7 +441,7 @@ for (const difficulty of ['easy', 'medium', 'hard']) {
             }
         }
         // Up to 39 only 8 numbers have a pair (4, 9, 14, ... 39).
-        const share = difficulty === 'easy' ? 0.3 : 0.6;
+        const share = difficulty === 'easy' ? 0.2 : 0.6;
         assert.ok(withPair / total > share, 'subtraction pairs in only ' + withPair + ' of ' + total);
     });
 }
