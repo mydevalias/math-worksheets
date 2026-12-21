@@ -65,12 +65,14 @@ nothing), and `( ) [ ] { }` on easy with only `+` and `x` (the numbers outgrow t
 
 ### Word problems
 
-They are adapted from [GSM8K](https://github.com/openai/grade-school-math) (OpenAI, MIT licence, included
+There are four levels. Extra hard is for ages 12 to 14 (ratios, speed, percent changes, mixtures, area and
+volume) and is written for this page. The other three are adapted from [GSM8K](https://github.com/openai/grade-school-math) (OpenAI, MIT licence, included
 as `js/word-problems/LICENSE-GSM8K.txt`): shorter and simpler wording, metric units, and the solution split
 into small steps. The numbers and the answers are the original ones; the currency and a few things in the
 stories change with the language.
 
-Each problem is one file in `js/word-problems/problems/`, named after its number in GSM8K, with its sums
+Each problem is one file in `js/word-problems/problems/`, named after its number in GSM8K
+(our own start at 10001), with its sums
 (shared by all languages) and its words in every language. `js/word-problems/index.js` says which problems
 each level has; the page loads that list and then only the problems it picks. To add one, write its file and
 put its number in the index. The tests check that every language is there, uses the same numbers, and has a

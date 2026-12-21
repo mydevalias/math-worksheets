@@ -9,27 +9,27 @@ import { WORD_PROBLEMS } from '../word-problems/index.js';
 export const LANGUAGES = {
     en: {
         name: 'English', hint: 'English', title: 'Word problems', colon: ':',
-        levels: { easy: 'easy', medium: 'medium', hard: 'hard' },
+        levels: { easy: 'easy', medium: 'medium', hard: 'hard', extra: 'extra hard' },
         labels: { date: 'Date', name: 'Name', test: 'Test', answer: 'Answer', answers: 'Answers', working: 'Answers with working', page: 'page' },
     },
     zh: {
         name: '中文', hint: 'Chinese', title: '应用题', colon: '：',
-        levels: { easy: '简单', medium: '中等', hard: '较难' },
+        levels: { easy: '简单', medium: '中等', hard: '较难', extra: '很难' },
         labels: { date: '日期', name: '姓名', test: '试卷', answer: '答', answers: '答案', working: '答案和解题过程', page: '页' },
     },
     es: {
         name: 'Español', hint: 'Spanish', title: 'Problemas', colon: ':',
-        levels: { easy: 'fácil', medium: 'medio', hard: 'difícil' },
+        levels: { easy: 'fácil', medium: 'medio', hard: 'difícil', extra: 'muy difícil' },
         labels: { date: 'Fecha', name: 'Nombre', test: 'Hoja', answer: 'Respuesta', answers: 'Respuestas', working: 'Respuestas con solución', page: 'página' },
     },
     hi: {
         name: 'हिन्दी', hint: 'Hindi', title: 'इबारती सवाल', colon: ':',
-        levels: { easy: 'आसान', medium: 'मध्यम', hard: 'कठिन' },
+        levels: { easy: 'आसान', medium: 'मध्यम', hard: 'कठिन', extra: 'बहुत कठिन' },
         labels: { date: 'तारीख', name: 'नाम', test: 'टेस्ट', answer: 'उत्तर', answers: 'उत्तर', working: 'हल के साथ उत्तर', page: 'पेज' },
     },
     ro: {
         name: 'Română', hint: 'Romanian', title: 'Probleme cu text', colon: ':',
-        levels: { easy: 'ușor', medium: 'mediu', hard: 'greu' },
+        levels: { easy: 'ușor', medium: 'mediu', hard: 'greu', extra: 'foarte greu' },
         labels: { date: 'Data', name: 'Nume', test: 'Fișa', answer: 'Răspuns', answers: 'Răspunsuri', working: 'Răspunsuri cu rezolvare', page: 'pagina' },
     },
 };
@@ -55,6 +55,7 @@ export const wordType = {
                 { value: 'easy', label: 'Easy', hint: '2 or 3 steps' },
                 { value: 'medium', label: 'Medium', hint: '3 to 5 steps' },
                 { value: 'hard', label: 'Hard', hint: '4 to 9 steps, fractions and percent' },
+                { value: 'extra', label: 'Extra hard', hint: 'ages 12 to 14: ratios, speed, percent changes, area' },
             ],
         },
     ],
@@ -68,7 +69,7 @@ export const wordType = {
         }
         const available = WORD_PROBLEMS[settings.difficulty].length;
         if (settings.count > available) {
-            return 'There are ' + available + ' ' + settings.difficulty + ' word problems. Pick ' + available + ' or fewer.';
+            return 'There are ' + available + ' ' + LANGUAGES.en.levels[settings.difficulty] + ' word problems. Pick ' + available + ' or fewer.';
         }
         return '';
     },
