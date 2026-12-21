@@ -315,7 +315,7 @@ for (const operation of ['add', 'sub', 'mul', 'div']) {
     for (const difficulty of ['easy', 'medium', 'hard']) {
         for (const [left, right] of [[1, 1], [3, 2], [4, 4]]) {
             test(`simple ${operation} ${difficulty} ${left}x${right} digits`, () => {
-                const settings = { type: 'simple', count: 30, operation, digitsLeft: left, digitsRight: right, difficulty };
+                const settings = { type: 'simple', count: 30, operations: [operation], digitsLeft: left, digitsRight: right, difficulty };
                 const outcome = generateTest(settings);
                 assert.equal(outcome.error, undefined);
                 for (const p of outcome.test.problems) {
@@ -341,7 +341,7 @@ for (const operation of ['add', 'sub']) {
     for (const carrying of ['none', 'with']) {
         for (const difficulty of ['easy', 'medium', 'hard']) {
             test(`simple ${operation} ${carrying} carrying, ${difficulty}`, () => {
-                const settings = { type: 'simple', count: 30, operation, digitsLeft: 3, digitsRight: 3, difficulty, carrying };
+                const settings = { type: 'simple', count: 30, operations: [operation], digitsLeft: 3, digitsRight: 3, difficulty, carrying };
                 const outcome = generateTest(settings);
                 assert.equal(outcome.error, undefined);
                 for (const p of outcome.test.problems) {
@@ -353,6 +353,30 @@ for (const operation of ['add', 'sub']) {
         }
     }
 }
+
+test('one operation: all picked ones are used about equally, the longer number first for - and :', () => {
+    const settings = { type: 'simple', count: 30, operations: ['add', 'sub', 'mul', 'div'], digitsLeft: 2, digitsRight: 3, difficulty: 'easy', carrying: 'with' };
+    const { test: sheet } = generateTest(settings);
+    const counts = {};
+    for (const p of sheet.problems) {
+        assert.equal(evaluate(p.text), p.answer, p.text);
+        const [a, sign, b] = p.text.split(' ');
+        counts[sign] = (counts[sign] || 0) + 1;
+        const longerFirst = sign === '-' || sign === ':';
+        assert.deepEqual([a.length, b.length], longerFirst ? [3, 2] : [2, 3], p.text);
+        if (sign === '+' || sign === '-') {
+            assert.ok(carries(sign === '+' ? 'add' : 'sub', Number(a), Number(b)), p.text);
+        }
+    }
+    assert.equal(Object.keys(counts).length, 4);
+    assert.ok(Object.values(counts).every((n) => n >= 6 && n <= 9), JSON.stringify(counts));
+});
+
+test('at least one operation has to be picked', () => {
+    const simple = { type: 'simple', count: 5, operations: [], digitsLeft: 2, digitsRight: 2, difficulty: 'easy' };
+    assert.equal(generateTest(simple).error, 'Pick at least one operation.');
+    assert.equal(generateTest({ type: 'missing', count: 5, operations: [], difficulty: 'easy' }).error, 'Pick at least one operation.');
+});
 
 // ---------- Division with remainder ----------
 
@@ -448,9 +472,9 @@ for (const difficulty of ['easy', 'medium', 'hard']) {
 
 // ---------- Missing number ----------
 
-for (const operations of ['sums', 'products', 'all']) {
+for (const operations of [['+'], [':'], ['+', '-'], ['x', ':'], ['-', 'x', ':'], ['+', '-', 'x', ':']]) {
     for (const difficulty of ['easy', 'medium', 'hard']) {
-        test(`missing number ${operations} ${difficulty}`, () => {
+        test(`missing number ${operations.join('')} ${difficulty}`, () => {
             const largest = { easy: 20, medium: 100, hard: 1000 }[difficulty];
             const { test: sheet } = generateTest({ type: 'missing', count: 40, operations, difficulty });
             const forms = {};
@@ -460,7 +484,7 @@ for (const operations of ['sums', 'products', 'all']) {
                 const numbers = [...p.text.match(/\d+/g).map(Number), p.answer];
                 assert.ok(numbers.every((n) => n >= 2), p.text + ' a = ' + p.answer);
                 const isSum = /[+-]/.test(p.text);
-                assert.ok(operations === 'all' || isSum === (operations === 'sums'), p.text);
+                assert.ok(operations.includes(p.text.match(/[+\-x:]/)[0]), p.text);
                 const [whole, larger, smaller] = numbers.sort((x, y) => y - x);
                 assert.ok(whole <= (difficulty === 'easy' && !isSum ? 100 : largest), p.text);
                 if (difficulty === 'easy' && !isSum) {
@@ -473,7 +497,8 @@ for (const operations of ['sums', 'products', 'all']) {
                 forms[form] = (forms[form] || 0) + 1;
             }
             const counts = Object.values(forms);
-            assert.equal(counts.length, operations === 'all' ? 8 : 4);
+            // `a` before and after each sign
+            assert.equal(counts.length, 2 * operations.length);
             assert.ok(Math.min(...counts) >= 0.4 * Math.max(...counts), JSON.stringify(forms));
         });
     }
@@ -645,7 +670,7 @@ for (const type of PROBLEM_TYPES.filter((t) => !t.onePerPage)) {
 }
 
 test('the whole page is used: the free lines become room to work', () => {
-    const multiplications = { type: 'simple', operation: 'mul', digitsLeft: 2, digitsRight: 3, difficulty: 'hard' };
+    const multiplications = { type: 'simple', operations: ['mul'], digitsLeft: 2, digitsRight: 3, difficulty: 'hard' };
     const lines = buildText(generateTest({ ...multiplications, count: 30 }).test, false).split('\n');
     const rows = lines.map((line, i) => (/^ *\d+\) /.test(line) ? i : -1)).filter((i) => i >= 0);
     assert.equal(rows.length, 10);

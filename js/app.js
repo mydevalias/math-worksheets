@@ -96,7 +96,8 @@ function isShown(field) {
     if (!field.showWhen) {
         return true;
     }
-    return field.showWhen.values.includes(readFieldValue({ name: field.showWhen.field, kind: 'choice' }));
+    const picked = readFieldValue({ name: field.showWhen.field, kind: 'multi' });
+    return field.showWhen.values.some((value) => picked.includes(value));
 }
 
 function settingsChanged() {

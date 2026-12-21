@@ -12,26 +12,26 @@ const LEVELS = {
     hard: { total: 1000, part: 25, factors: [[3, 25], [11, 99]], largest: 1000 },
 };
 
-// Each form of question, from the two parts p and q and their sum or product `whole`.
+// The forms of question for each sign, from the two parts p and q and their sum or
+// product `whole`; first with `a` in front, then with `a` after the sign.
 // `rank`: how hard it is to undo; a number taken away or divided by is the hardest.
-const SUM_FORMS = [
-    (p, q, whole) => ({ text: 'a + ' + q + ' = ' + whole, answer: p, step: whole + ' - ' + q, rank: 1 }),
-    (p, q, whole) => ({ text: 'a - ' + q + ' = ' + p, answer: whole, step: p + ' + ' + q, rank: 2 }),
-    (p, q, whole) => ({ text: q + ' + a = ' + whole, answer: p, step: whole + ' - ' + q, rank: 1 }),
-    (p, q, whole) => ({ text: whole + ' - a = ' + q, answer: p, step: whole + ' - ' + q, rank: 3 }),
-];
-const PRODUCT_FORMS = [
-    (p, q, whole) => ({ text: 'a x ' + q + ' = ' + whole, answer: p, step: whole + ' : ' + q, rank: 1 }),
-    (p, q, whole) => ({ text: 'a : ' + q + ' = ' + p, answer: whole, step: p + ' x ' + q, rank: 2 }),
-    (p, q, whole) => ({ text: q + ' x a = ' + whole, answer: p, step: whole + ' : ' + q, rank: 1 }),
-    (p, q, whole) => ({ text: whole + ' : a = ' + q, answer: p, step: whole + ' : ' + q, rank: 3 }),
-];
-
 const FORMS = {
-    sums: SUM_FORMS,
-    products: PRODUCT_FORMS,
-    // One of each in turn
-    all: SUM_FORMS.flatMap((form, i) => [form, PRODUCT_FORMS[i]]),
+    '+': [
+        (p, q, whole) => ({ text: 'a + ' + q + ' = ' + whole, answer: p, step: whole + ' - ' + q, rank: 1 }),
+        (p, q, whole) => ({ text: q + ' + a = ' + whole, answer: p, step: whole + ' - ' + q, rank: 1 }),
+    ],
+    '-': [
+        (p, q, whole) => ({ text: 'a - ' + q + ' = ' + p, answer: whole, step: p + ' + ' + q, rank: 2 }),
+        (p, q, whole) => ({ text: whole + ' - a = ' + q, answer: p, step: whole + ' - ' + q, rank: 3 }),
+    ],
+    'x': [
+        (p, q, whole) => ({ text: 'a x ' + q + ' = ' + whole, answer: p, step: whole + ' : ' + q, rank: 1 }),
+        (p, q, whole) => ({ text: q + ' x a = ' + whole, answer: p, step: whole + ' : ' + q, rank: 1 }),
+    ],
+    ':': [
+        (p, q, whole) => ({ text: 'a : ' + q + ' = ' + p, answer: whole, step: p + ' x ' + q, rank: 2 }),
+        (p, q, whole) => ({ text: whole + ' : a = ' + q, answer: p, step: whole + ' : ' + q, rank: 3 }),
+    ],
 };
 
 function makeSum(level) {
@@ -52,11 +52,12 @@ export const missingType = {
     name: 'Missing number',
     fields: [
         {
-            name: 'operations', label: 'Operations', kind: 'choice', default: 'all',
+            name: 'operations', label: 'Operations (pick one or more)', kind: 'multi', default: ['+', '-', 'x', ':'],
             options: [
-                { value: 'sums', label: '+ -', hint: 'a + 35 = 82' },
-                { value: 'products', label: 'x :', hint: '48 : a = 6' },
-                { value: 'all', label: '+ - x :', hint: 'all of them' },
+                { value: '+', label: '+', hint: 'a + 35 = 82' },
+                { value: '-', label: '-', hint: '82 - a = 35' },
+                { value: 'x', label: 'x', hint: 'a x 6 = 48' },
+                { value: ':', label: ':', hint: '48 : a = 6' },
             ],
         },
         {
@@ -70,25 +71,28 @@ export const missingType = {
     ],
 
     validate(settings) {
-        if (!FORMS[settings.operations]) {
-            return 'Unknown operations.';
+        if (settings.operations.length === 0) {
+            return 'Pick at least one operation.';
+        }
+        if (!settings.operations.every((operation) => FORMS[operation])) {
+            return 'Unknown operation.';
         }
         return LEVELS[settings.difficulty] ? '' : 'Unknown difficulty.';
     },
 
     title(settings) {
-        const signs = { sums: '+ and -', products: 'x and :', all: 'all operations' }[settings.operations];
-        return 'Missing number - ' + signs + ' (' + settings.difficulty + ')';
+        return 'Missing number [' + settings.operations.join(' ') + ']' + ' (' + settings.difficulty + ')';
     },
 
     makeProblem(settings, sheet) {
         const level = LEVELS[settings.difficulty];
-        // The forms take turns, so `a` stands in every place about equally often.
-        const forms = FORMS[settings.operations];
+        // The operations take turns, and so do the two places of `a`.
+        const { operations } = settings;
         const turn = sheet.nextMissing || 0;
         sheet.nextMissing = turn + 1;
-        const form = forms[turn % forms.length];
-        const numbers = SUM_FORMS.includes(form) ? makeSum(level) : makeProduct(level);
+        const operation = operations[turn % operations.length];
+        const form = FORMS[operation][Math.floor(turn / operations.length) % 2];
+        const numbers = operation === '+' || operation === '-' ? makeSum(level) : makeProduct(level);
         const { text, answer, step, rank } = form(...numbers);
         return { text, unknown: 'a', answer, steps: ['a = ' + step + ' = ' + answer], difficulty: rank };
     },

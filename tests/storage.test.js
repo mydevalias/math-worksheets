@@ -62,3 +62,15 @@ test('the printed sheet shows the number next to the ID', () => {
     const saved = saveNewTest(newTest());
     assert.ok(buildText(saved, false).includes('Test 1    ID: ' + saved.id));
 });
+
+test('a test saved before problem types existed still opens', () => {
+    const old = {
+        id: 'old-one', date: '2026-01-02 10:00', typed: [], score: null,
+        settings: { operation: 'sub', digitsLeft: 3, digitsRight: 2, difficulty: 'easy', count: 1 },
+        problems: [{ a: 382, b: 47, result: 335 }],
+    };
+    localStorage.setItem('math-worksheets', JSON.stringify({ 'old-one': old }));
+    const opened = findTest('old-one');
+    assert.equal(opened.title, 'Subtraction - 3 digits - 2 digits (easy)');
+    assert.match(buildText(opened, true), /382 - 47 = 335/);
+});

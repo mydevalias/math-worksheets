@@ -11,8 +11,9 @@ function upgradeOldTest(test) {
     if (test.title) {
         return test;
     }
-    const settings = Object.assign({ type: 'simple' }, test.settings);
-    const sign = simpleType.signOf(settings.operation);
+    const { operation } = test.settings;
+    const settings = Object.assign({ type: 'simple', operations: [operation] }, test.settings);
+    const sign = simpleType.signOf(operation);
     const problems = test.problems.map((p) => ({ text: p.a + ' ' + sign + ' ' + p.b, answer: p.result }));
     return Object.assign({}, test, {
         title: simpleType.title(settings),

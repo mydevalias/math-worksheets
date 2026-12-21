@@ -1,6 +1,6 @@
 // One operation between two numbers with a chosen number of digits, e.g. 47 x 382.
 
-import { randomInt } from '../random.js';
+import { randomInt, shuffle } from '../random.js';
 
 const OPERATIONS = {
     mul: { name: 'Multiplication', sign: 'x' },
@@ -196,12 +196,21 @@ function checkSteps(operation, { a, b, result }) {
     return ['check: ' + result + ' x ' + b + ' = ' + a];
 }
 
+// The digits of the left and right number. - and : have the longer number on the left,
+// whichever way round the digits were picked: 2 and 3 digits give 47 x 382 but 382 - 47.
+function digitsFor(operation, { digitsLeft, digitsRight }) {
+    if (operation === 'sub' || operation === 'div') {
+        return [Math.max(digitsLeft, digitsRight), Math.min(digitsLeft, digitsRight)];
+    }
+    return [digitsLeft, digitsRight];
+}
+
 export const simpleType = {
     id: 'simple',
     name: 'One operation (digits)',
     fields: [
         {
-            name: 'operation', label: 'Operation', kind: 'choice', default: 'mul',
+            name: 'operations', label: 'Operations (pick one or more)', kind: 'multi', default: ['mul'],
             options: [
                 { value: 'add', label: '+', hint: 'Addition' },
                 { value: 'sub', label: '-', hint: 'Subtraction' },
@@ -213,7 +222,7 @@ export const simpleType = {
         { name: 'digitsRight', label: 'Digits right', kind: 'number', min: 1, max: 6, default: 3 },
         {
             name: 'carrying', label: 'Carrying', kind: 'choice', default: 'any',
-            showWhen: { field: 'operation', values: ['add', 'sub'] },
+            showWhen: { field: 'operations', values: ['add', 'sub'] },
             options: [
                 { value: 'any', label: 'Mixed', hint: 'some with, some without' },
                 { value: 'none', label: 'Without', hint: 'no carrying or borrowing' },
@@ -232,15 +241,15 @@ export const simpleType = {
 
     // Returns an error message, or '' when the settings are usable.
     validate(settings) {
-        const { operation, digitsLeft, digitsRight } = settings;
-        if (!OPERATIONS[operation]) {
+        const { operations, digitsLeft, digitsRight } = settings;
+        if (operations.length === 0) {
+            return 'Pick at least one operation.';
+        }
+        if (!operations.every((operation) => OPERATIONS[operation])) {
             return 'Unknown operation.';
         }
         if (!(digitsLeft >= 1 && digitsLeft <= 6 && digitsRight >= 1 && digitsRight <= 6)) {
             return 'Digits must be between 1 and 6.';
-        }
-        if ((operation === 'sub' || operation === 'div') && digitsLeft < digitsRight) {
-            return 'For subtraction and division the left side needs at least as many digits as the right side.';
         }
         if (!['any', 'none', 'with', undefined].includes(settings.carrying)) {
             return 'Unknown carrying choice.';
@@ -249,20 +258,31 @@ export const simpleType = {
     },
 
     title(settings) {
-        const op = OPERATIONS[settings.operation];
         let carrying = '';
         if (settings.carrying === 'none') {
             carrying = ', no carrying';
         } else if (settings.carrying === 'with') {
             carrying = ', with carrying';
         }
-        return op.name + ' - ' + settings.digitsLeft + ' digits ' + op.sign + ' ' +
-            settings.digitsRight + ' digits (' + settings.difficulty + carrying + ')';
+        const level = ' (' + settings.difficulty + carrying + ')';
+        if (settings.operations.length > 1) {
+            const signs = settings.operations.map((operation) => OPERATIONS[operation].sign).join(' ');
+            return 'Mixed [' + signs + '] ' + settings.digitsLeft + ' and ' + settings.digitsRight + ' digits' + level;
+        }
+        const op = OPERATIONS[settings.operations[0]];
+        const [left, right] = digitsFor(settings.operations[0], settings);
+        return op.name + ' - ' + left + ' digits ' + op.sign + ' ' + right + ' digits' + level;
     },
 
     // Returns { text, answer }, or null if no problem fits these settings.
-    makeProblem(settings) {
-        const { operation, digitsLeft, digitsRight, difficulty } = settings;
+    makeProblem(settings, sheet) {
+        // The picked operations take turns, each round in a new order.
+        if (!sheet.nextOperations || sheet.nextOperations.length === 0) {
+            sheet.nextOperations = shuffle(settings.operations);
+        }
+        const operation = sheet.nextOperations.pop();
+        const [digitsLeft, digitsRight] = digitsFor(operation, settings);
+        const { difficulty } = settings;
         // Carrying is only asked for + and -; the page leaves it out otherwise.
         const carrying = operation === 'add' || operation === 'sub' ? settings.carrying || 'any' : 'any';
         const numbers = makeNumbers(operation, digitsLeft, digitsRight, difficulty, carrying);
