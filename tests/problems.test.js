@@ -479,6 +479,32 @@ for (const operations of ['sums', 'products', 'all']) {
     }
 }
 
+// ---------- Compare ----------
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    test(`compare ${difficulty}`, () => {
+        const counts = { '<': 0, '>': 0, '=': 0 };
+        for (let run = 0; run < 5; run++) {
+            const { test: sheet } = generateTest({ type: 'compare', count: 40, difficulty });
+            for (const p of sheet.problems) {
+                const [left, right] = p.text.split(' ? ').map((side) => evaluate(side));
+                const sign = left === right ? '=' : left < right ? '<' : '>';
+                assert.equal(p.answer, sign, p.text);
+                assert.ok(isCorrect(p, sign));
+                assert.notEqual(...p.text.split(' ? '), 'the same on both sides: ' + p.text);
+                if (difficulty !== 'easy') {
+                    assert.ok(Math.abs(left - right) <= 3, 'too far apart: ' + p.text);
+                }
+                assert.ok(p.steps[0].endsWith(left + ' ' + sign + ' ' + right), p.steps[0]);
+                counts[sign]++;
+            }
+        }
+        for (const sign of ['<', '>', '=']) {
+            assert.ok(counts[sign] > 0.2 * 200, JSON.stringify(counts));
+        }
+    });
+}
+
 // ---------- Number patterns ----------
 
 // The next number by every rule the numbers fit, worked out from the numbers alone.

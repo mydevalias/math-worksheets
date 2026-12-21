@@ -11,13 +11,14 @@ import { equationsType } from './equations.js';
 import { remainderType } from './remainder.js';
 import { fractionsType } from './fractions.js';
 import { roundingType } from './rounding.js';
+import { compareType } from './compare.js';
 import { patternsType } from './patterns.js';
 import { unitsType } from './units.js';
 import { romanType } from './roman.js';
 
 export const PROBLEM_TYPES = [
     simpleType, missingType, expressionsType, equationsType,
-    remainderType, fractionsType, roundingType, patternsType, unitsType, romanType,
+    remainderType, fractionsType, roundingType, compareType, patternsType, unitsType, romanType,
 ];
 
 export function findType(id) {

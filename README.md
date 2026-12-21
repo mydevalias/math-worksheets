@@ -36,6 +36,8 @@ Numbers go up by one for every new test and are never given twice, even after a 
 - **Division with remainder:** `47 : 5 = 9 r 2` (typed as `9 r 2`, `9r2` or `9 rest 2`).
 - **Fraction of a number:** `3/4 of 20 = 15`.
 - **Rounding:** `4768 to the nearest 100 = 4800`, including the tricky half-way and carry-over cases.
+- **Compare:** `7 x 8 ? 72 - 15`, answered with `<`, `>` or `=`; the two sides are close, or on easy
+  have the same digits in other places.
 - **Number patterns:** `4, 7, 10, 13, 16, a`; harder ones double, halve or change the step.
 - **Converting units:** `3 m 45 cm = ___ cm` for length, mass, capacity and time.
 - **Roman numerals:** `47 = XLVII` and back.
