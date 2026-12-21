@@ -158,8 +158,8 @@ function layOut(test, withAnswers) {
 
     const lines = headerLines(test, withAnswers ? 'ANSWERS' : '');
     const capacity = columns * (PAGE_LINES - lines.length);
-    // A blank line between rows leaves room to work, but only if it still fits on one page.
-    const spaceRows = lines.length + rows * 2 <= PAGE_LINES;
+    // The rest of the page is shared out as blank lines under each row: room to work.
+    const linesPerRow = Math.floor((PAGE_LINES - lines.length) / rows);
 
     for (let row = 0; row < rows; row++) {
         const parts = [];
@@ -170,7 +170,7 @@ function layOut(test, withAnswers) {
             }
         }
         lines.push(parts.join(COLUMN_GAP).trimEnd());
-        if (spaceRows) {
+        for (let blank = 1; blank < linesPerRow; blank++) {
             lines.push('');
         }
     }

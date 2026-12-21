@@ -584,6 +584,21 @@ for (const type of PROBLEM_TYPES) {
     });
 }
 
+test('the whole page is used: the free lines become room to work', () => {
+    const multiplications = { type: 'simple', operation: 'mul', digitsLeft: 2, digitsRight: 3, difficulty: 'hard' };
+    const lines = buildText(generateTest({ ...multiplications, count: 30 }).test, false).split('\n');
+    const rows = lines.map((line, i) => (/^ *\d+\) /.test(line) ? i : -1)).filter((i) => i >= 0);
+    assert.equal(rows.length, 10);
+    assert.equal(rows[1] - rows[0], 5, 'four blank lines under each row');
+
+    for (let count = 1; count <= 160; count++) {
+        const used = buildText(generateTest({ ...multiplications, count }).test, false).split('\n').length;
+        const problemRows = Math.ceil(count / 3);
+        assert.ok(used <= 60, count + ' problems took ' + used + ' lines');
+        assert.ok(60 - used < problemRows, count + ' problems left ' + (60 - used) + ' lines unused');
+    }
+});
+
 test('more problems than fit one page are refused, saying how many fit', () => {
     const outcome = generateTest({ type: 'equations', count: 150, operations: FOUR, brackets: '3', difficulty: 'hard' });
     assert.match(outcome.error, /^Only \d+ problems like these fit on one A4 page/);

@@ -8,6 +8,7 @@ Makes printable arithmetic worksheets, keeps them in the browser, and checks the
    choose how many problems, then press **Generate test**.
 2. **Print it.** Press **Download test (.txt)** and print the file. It always fits one A4 page
    (80 columns, 60 lines); if more problems are asked for than fit, the page says how many do.
+   Free space is shared out as blank lines under each problem, so fewer problems leave more room to work.
    The top shows the test number and its ID: `Test 12    ID: 3f2a...`.
 3. **The child solves it on paper.**
 4. **Open it again.** Type the test number (`12`) under **Saved tests** and press **Open**. Check that
