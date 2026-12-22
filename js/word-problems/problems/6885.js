@@ -26,4 +26,9 @@ export default {
         steps: ['Rochiile cu buzunare', 'Rochiile cu 2 buzunare', 'Rochiile cu 3 buzunare', 'Buzunarele primelor rochii', 'Buzunarele celorlalte', 'Toate buzunarele'],
         unit: 'buzunare',
     },
+    de: {
+        text: 'Ein Laden hat 24 Kleider. Die Hälfte davon hat Taschen. Ein Drittel der Kleider mit Taschen hat je 2 Taschen, und der Rest hat je 3 Taschen. Wie viele Taschen sind es insgesamt?',
+        steps: ['Kleider mit Taschen', 'Kleider mit 2 Taschen', 'Kleider mit 3 Taschen', 'Taschen an den ersten', 'Taschen an den anderen', 'Alle Taschen'],
+        unit: 'Taschen',
+    },
 };

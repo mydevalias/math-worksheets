@@ -26,4 +26,9 @@ export default {
         steps: ['Biletele vândute de Ana', 'Jumătate din biletele lui Ben', 'Biletele vândute de Eva', 'Toate biletele vândute', 'Biletele rămase'],
         unit: 'bilete',
     },
+    de: {
+        text: 'Für ein Spiel gibt es 100 Karten. Ben verkauft 16 Karten. Ana verkauft doppelt so viele wie Ben. Eva verkauft 4 mehr als die Hälfte von Bens Anzahl. Wie viele Karten sind noch zu verkaufen?',
+        steps: ['Karten von Ana', 'Die Hälfte von Bens Karten', 'Karten von Eva', 'Alle verkauften Karten', 'Karten, die übrig sind'],
+        unit: 'Karten',
+    },
 };

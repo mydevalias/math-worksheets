@@ -26,4 +26,9 @@ export default {
         steps: ['Jumătate din câini', 'Labele primei jumătăți', 'Labele celeilalte jumătăți', 'Toate labele'],
         unit: 'labe',
     },
+    de: {
+        text: '12 Hunde sind in einer Show. Die Hälfte steht auf 2 Beinen, die andere Hälfte auf 4 Beinen. Wie viele Pfoten sind auf dem Boden?',
+        steps: ['Die Hälfte der Hunde', 'Pfoten der ersten Hälfte', 'Pfoten der anderen Hälfte', 'Alle Pfoten'],
+        unit: 'Pfoten',
+    },
 };

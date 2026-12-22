@@ -26,4 +26,9 @@ export default {
         steps: ['Caprele', 'Oile vândute', 'Oile rămase', 'Caprele vândute', 'Caprele rămase', 'Toate animalele rămase'],
         unit: 'animale',
     },
+    de: {
+        text: 'Ein Bauernhof hat 184 Schafe. Das sind doppelt so viele wie Ziegen. Der Bauer verkauft 1/4 der Schafe und 3/4 der Ziegen. Wie viele Tiere sind übrig?',
+        steps: ['Ziegen', 'Verkaufte Schafe', 'Schafe, die übrig sind', 'Verkaufte Ziegen', 'Ziegen, die übrig sind', 'Alle Tiere, die übrig sind'],
+        unit: 'Tiere',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Vopseaua pentru ușile mari', 'Vopseaua pentru o ușă mică', 'Vopseaua pentru ușile mici', 'Toată vopseaua'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben streicht 2 große Türen und 3 kleine Türen. Die Farbe für eine große Tür kostet 20 Euro. Die Farbe für eine kleine Tür kostet halb so viel. Wie viel kostet die ganze Farbe?',
+        steps: ['Farbe für die großen Türen', 'Farbe für eine kleine Tür', 'Farbe für die kleinen Türen', 'Die ganze Farbe'],
+        unit: 'Euro',
+    },
 };

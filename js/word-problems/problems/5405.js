@@ -26,4 +26,9 @@ export default {
         steps: ['Marți', 'Miercuri', 'Joi', 'Toate cele patru zile'],
         unit: 'scrisori',
     },
+    de: {
+        text: 'Eine Post verschickt am Montag 65 Briefe. Am Dienstag verschickt sie 10 mehr als am Montag. Am Mittwoch verschickt sie 5 weniger als am Dienstag. Am Donnerstag verschickt sie 15 mehr als am Mittwoch. Wie viele Briefe verschickt sie insgesamt?',
+        steps: ['Dienstag', 'Mittwoch', 'Donnerstag', 'Alle vier Tage zusammen'],
+        unit: 'Briefe',
+    },
 };

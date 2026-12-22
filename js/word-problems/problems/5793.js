@@ -26,4 +26,9 @@ export default {
         steps: ['Cartonașele date', 'Cartonașele rămase'],
         unit: 'cartonașe',
     },
+    de: {
+        text: 'Eva hat 37 Karten. Sie gibt jedem ihrer 5 Freunde 3 Karten. Wie viele Karten bleiben ihr?',
+        steps: ['Karten, die sie verschenkt', 'Karten, die bleiben'],
+        unit: 'Karten',
+    },
 };

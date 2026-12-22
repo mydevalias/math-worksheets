@@ -26,4 +26,9 @@ export default {
         steps: ['Rațele', 'Gâștele și rațele împreună'],
         unit: 'păsări',
     },
+    de: {
+        text: 'Ein Bauer hat 3 Gänse und 6-mal so viele Enten. Wie viele Vögel hat er insgesamt?',
+        steps: ['Enten', 'Gänse und Enten zusammen'],
+        unit: 'Vögel',
+    },
 };

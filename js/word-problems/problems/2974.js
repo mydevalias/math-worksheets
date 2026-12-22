@@ -26,4 +26,9 @@ export default {
         steps: ['Jucăriile păstrate', 'Jucăriile date', 'Jucăriile pentru sora ei'],
         unit: 'jucării',
     },
+    de: {
+        text: 'Nina hat 60 Kuscheltiere. 1/3 davon behält sie, die anderen verschenkt sie. Ihre Schwester bekommt 1/4 der verschenkten Tiere. Wie viele bekommt ihre Schwester?',
+        steps: ['Tiere, die Nina behält', 'Tiere, die Nina verschenkt', 'Tiere für die Schwester'],
+        unit: 'Kuscheltiere',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Stricate la parter', 'Bune la parter', 'Toate lămpile de la etaj', 'Bune la etaj', 'Parterul și etajul împreună'],
         unit: 'lămpi',
     },
+    de: {
+        text: 'Eine Schule hat 35 Lampen im Erdgeschoss, und 3/5 davon sind kaputt. Im ersten Stock sind 10 Lampen kaputt. Das ist 1/3 aller Lampen im ersten Stock. Wie viele Lampen funktionieren in beiden Stockwerken zusammen noch?',
+        steps: ['Kaputte im Erdgeschoss', 'Gute im Erdgeschoss', 'Alle Lampen im ersten Stock', 'Gute im ersten Stock', 'Beide Stockwerke zusammen'],
+        unit: 'Lampen',
+    },
 };

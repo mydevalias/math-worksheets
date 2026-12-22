@@ -26,4 +26,9 @@ export default {
         steps: ['Primele 5 nopți', 'Celelalte 2 nopți', 'Somnul de prânz', 'Orele dintr-o săptămână', 'Orele din 4 săptămâni'],
         unit: 'ore',
     },
+    de: {
+        text: 'Eva schläft in 5 Nächten je 6 Stunden und in den anderen 2 Nächten der Woche je 9 Stunden. An 2 Tagen macht sie auch 1 Stunde Mittagsschlaf. Wie viele Stunden schläft sie in 4 Wochen?',
+        steps: ['Die ersten 5 Nächte', 'Die anderen 2 Nächte', 'Der Mittagsschlaf', 'Stunden in einer Woche', 'Stunden in 4 Wochen'],
+        unit: 'Stunden',
+    },
 };

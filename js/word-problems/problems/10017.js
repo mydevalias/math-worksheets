@@ -26,4 +26,9 @@ export default {
         steps: ['Banii plătiți de magazin', 'Cămășile la preț întreg', 'Banii pe aceste cămăși', 'Cămășile la jumătate de preț', 'Jumătate din preț', 'Banii pe cămășile ieftine', 'Toți banii primiți', 'Câștigul', 'Câștigul în procente'],
         unit: '%',
     },
+    de: {
+        text: 'Ein Laden kauft 80 Hemden für je 15 Euro. 75% davon verkauft er für je 24 Euro, den Rest zum halben Preis. Wie viel Prozent des bezahlten Geldes sind der Gewinn?',
+        steps: ['Geld, das der Laden bezahlt', 'Hemden zum vollen Preis', 'Geld für diese Hemden', 'Hemden zum halben Preis', 'Der halbe Preis', 'Geld für die billigen Hemden', 'Das ganze eingenommene Geld', 'Gewinn', 'Gewinn in Prozent'],
+        unit: '%',
+    },
 };

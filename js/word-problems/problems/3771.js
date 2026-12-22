@@ -26,4 +26,9 @@ export default {
         steps: ['Mingile bune de fotbal', 'Mingile bune de baschet', 'Toate mingile bune'],
         unit: 'mingi',
     },
+    de: {
+        text: 'Eine Schule hat 40 Fußbälle und 15 Basketbälle. 30 Fußbälle und 7 Basketbälle haben ein Loch. Wie viele Bälle haben kein Loch?',
+        steps: ['Gute Fußbälle', 'Gute Basketbälle', 'Alle guten Bälle'],
+        unit: 'Bälle',
+    },
 };

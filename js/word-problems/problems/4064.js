@@ -26,4 +26,9 @@ export default {
         steps: ['Clătitele din porțiile mici', 'Clătitele din porțiile mari', 'Toate clătitele'],
         unit: 'clătite',
     },
+    de: {
+        text: 'Ein kleiner Teller hat 3 Pfannkuchen und ein großer hat 5. 9 Personen bestellen einen kleinen und 6 einen großen Teller. Wie viele Pfannkuchen muss der Koch machen?',
+        steps: ['Pfannkuchen auf den kleinen Tellern', 'Pfannkuchen auf den großen Tellern', 'Alle Pfannkuchen'],
+        unit: 'Pfannkuchen',
+    },
 };

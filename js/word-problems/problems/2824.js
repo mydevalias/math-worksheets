@@ -26,4 +26,9 @@ export default {
         steps: ['Toate lăzile', 'Toate merele', 'Merele rămase', '10 mere într-o ladă'],
         unit: 'lăzi',
     },
+    de: {
+        text: 'Ein Laden bekommt am Samstag 50 Kisten Äpfel und am Sonntag 25. In jeder Kiste sind 10 Äpfel. Er verkauft 720 Äpfel. Wie viele volle Kisten bleiben übrig?',
+        steps: ['Alle Kisten', 'Alle Äpfel', 'Äpfel, die übrig bleiben', '10 Äpfel in einer Kiste'],
+        unit: 'Kisten',
+    },
 };

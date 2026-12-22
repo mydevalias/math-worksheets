@@ -26,4 +26,9 @@ export default {
         steps: ['Banii după pantofi', 'Banii puși în pușculiță', 'Banii de acum'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma hat 230 Euro in ihrer Spardose. Sie nimmt 60 Euro für Schuhe heraus. Eine Woche später steckt sie doppelt so viel hinein, wie sie herausgenommen hat. Wie viel Geld ist jetzt in der Spardose?',
+        steps: ['Geld nach den Schuhen', 'Geld, das sie hineinsteckt', 'Geld, das jetzt in der Spardose ist'],
+        unit: 'Euro',
+    },
 };

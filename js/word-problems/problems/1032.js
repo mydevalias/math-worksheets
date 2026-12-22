@@ -26,4 +26,9 @@ export default {
         steps: ['Băieții', 'Băieții care pleacă', 'Fetele care pleacă', 'Toți cei care pleacă', 'Persoanele care rămân'],
         unit: 'persoane',
     },
+    de: {
+        text: '600 Jungen und Mädchen schauen ein Fußballspiel an. 240 davon sind Mädchen. Ein Viertel der Jungen und ein Achtel (1/8) der Mädchen gehen früher. Wie viele Leute bleiben bis zum Ende?',
+        steps: ['Jungen', 'Jungen, die gehen', 'Mädchen, die gehen', 'Alle, die gehen', 'Leute, die bleiben'],
+        unit: 'Leute',
+    },
 };

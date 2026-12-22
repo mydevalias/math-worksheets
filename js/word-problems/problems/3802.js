@@ -26,4 +26,9 @@ export default {
         steps: ['Șerpii din parcul A', 'Girafele din parcul A', 'Leii din parcul B', 'Șerpii din parcul B', 'Girafele din parcul B', 'Toate animalele din parcul B'],
         unit: 'animale',
     },
+    de: {
+        text: 'Park A hat 100 Löwen, halb so viele Schlangen wie Löwen und 10 Giraffen weniger als Schlangen. Park B hat doppelt so viele Löwen wie Park A, 3-mal so viele Schlangen wie Park A und 20 Giraffen mehr als Park A. Wie viele Tiere hat Park B?',
+        steps: ['Schlangen in Park A', 'Giraffen in Park A', 'Löwen in Park B', 'Schlangen in Park B', 'Giraffen in Park B', 'Alle Tiere in Park B'],
+        unit: 'Tiere',
+    },
 };

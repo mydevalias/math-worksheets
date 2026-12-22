@@ -26,4 +26,9 @@ export default {
         steps: ['Corzile dintr-o săptămână', 'Corzile din 12 săptămâni'],
         unit: 'corzi',
     },
+    de: {
+        text: 'Ben spielt in 6 Konzerten pro Woche Gitarre. In jedem Konzert reißen ihm 2 Saiten. Wie viele Saiten reißen in 12 Wochen?',
+        steps: ['Saiten in einer Woche', 'Saiten in 12 Wochen'],
+        unit: 'Saiten',
+    },
 };

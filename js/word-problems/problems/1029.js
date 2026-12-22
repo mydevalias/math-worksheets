@@ -26,4 +26,9 @@ export default {
         steps: ['O bară de oțel', 'O bară de cositor', 'Câte o bară din fiecare metal', 'Câte 20 de bare din fiecare'],
         unit: 'kg',
     },
+    de: {
+        text: 'Ein Kupferbarren wiegt 90 kg. Ein Stahlbarren wiegt 20 kg mehr als ein Kupferbarren. Ein Stahlbarren wiegt doppelt so viel wie ein Zinnbarren. Wie viel wiegen 20 Barren von jedem Metall insgesamt?',
+        steps: ['Ein Stahlbarren', 'Ein Zinnbarren', 'Ein Barren von jedem Metall', '20 Barren von jedem Metall'],
+        unit: 'kg',
+    },
 };

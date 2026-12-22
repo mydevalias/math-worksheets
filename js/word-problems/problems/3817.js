@@ -26,4 +26,9 @@ export default {
         steps: ['Toate orele', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina passt auf Hunde auf und bekommt 5 Euro pro Stunde. Letzte Woche hat sie 20 Stunden gearbeitet und diese Woche 30 Stunden. Wie viel Geld bekommt sie für beide Wochen?',
+        steps: ['Alle Stunden', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

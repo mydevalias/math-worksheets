@@ -26,4 +26,9 @@ export default {
         steps: ['Numărul de ani', 'Cu cât scade prețul', 'Prețul din 2009'],
         unit: 'lei',
     },
+    de: {
+        text: 'Im Jahr 2001 kostet ein Fernseher 1950 Euro. Jedes Jahr sinkt der Preis um 35 Euro. Wie viel kostet er im Jahr 2009?',
+        steps: ['Anzahl der Jahre', 'So viel sinkt der Preis', 'Preis im Jahr 2009'],
+        unit: 'Euro',
+    },
 };

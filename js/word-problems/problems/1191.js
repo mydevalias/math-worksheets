@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta Miei', 'Vârsta lui Leo', 'Vârsta lui Tom', 'Vârsta lui Sam'],
         unit: 'ani',
     },
+    de: {
+        text: 'Emma ist 30 Jahre alt. Sie ist doppelt so alt wie Mia. Leo ist 3-mal so alt wie Mia. Tom ist 7 Jahre älter als Leo. Sam ist halb so alt wie Tom. Wie alt ist Sam?',
+        steps: ['Mias Alter', 'Leos Alter', 'Toms Alter', 'Sams Alter'],
+        unit: 'Jahre',
+    },
 };

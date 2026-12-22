@@ -26,4 +26,9 @@ export default {
         steps: ['Banii de la copii', 'Prețul pentru un adult', 'Banii de la adulți', 'Banii dintr-o zi', 'Banii din 7 zile'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Schwimmbad kostet 3 Euro für ein Kind und doppelt so viel für einen Erwachsenen. Jeden Tag kommen 8 Kinder und 10 Erwachsene. Wie viel Geld bekommt das Schwimmbad in 7 Tagen?',
+        steps: ['Geld von den Kindern', 'Preis für einen Erwachsenen', 'Geld von den Erwachsenen', 'Geld an einem Tag', 'Geld in 7 Tagen'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Banii în bancnote de 50', 'Numărul acestor bancnote', 'Banii în bancnote de 100', 'Numărul acestor bancnote', 'Toate bancnotele'],
         unit: 'bancnote',
     },
+    de: {
+        text: 'Max wechselt in der Bank 1000 Euro. Er möchte 3/10 vom Geld in Scheinen zu 50 Euro und den Rest in Scheinen zu 100 Euro. Wie viele Scheine bekommt er?',
+        steps: ['Geld in Scheinen zu 50', 'Anzahl dieser Scheine', 'Geld in Scheinen zu 100', 'Anzahl dieser Scheine', 'Alle Scheine'],
+        unit: 'Scheine',
+    },
 };

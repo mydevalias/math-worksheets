@@ -26,4 +26,9 @@ export default {
         steps: ['Banii dintr-o lună', 'Banii economisiți pe lună', 'Numărul de luni'],
         unit: 'luni',
     },
+    de: {
+        text: 'Mia bekommt 20 Euro im Monat fürs Autowaschen und 40 Euro im Monat dafür, dass sie Hunde ausführt. Sie spart die Hälfte von diesem Geld. Wie viele Monate braucht sie, um 150 Euro zu sparen?',
+        steps: ['Geld in einem Monat', 'Geld, das sie im Monat spart', 'Anzahl der Monate'],
+        unit: 'Monate',
+    },
 };

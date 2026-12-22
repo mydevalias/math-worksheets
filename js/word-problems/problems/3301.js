@@ -26,4 +26,9 @@ export default {
         steps: ['Ghicitorile Miei', 'Ghicitorile lui Leo'],
         unit: 'ghicitori',
     },
+    de: {
+        text: 'Ben kennt 8 Rätsel. Mia kennt 4 Rätsel mehr als Ben. Leo kennt doppelt so viele wie Mia. Wie viele Rätsel kennt Leo?',
+        steps: ['Rätsel, die Mia kennt', 'Rätsel, die Leo kennt'],
+        unit: 'Rätsel',
+    },
 };

@@ -1,5 +1,4 @@
 export default {
-    language: 'Română',
     pageTitle: 'Cum se rezolvă',
     back: 'Înapoi la fișele de lucru',
     signs: 'Pe fișele noastre, x înseamnă „ori”, iar : înseamnă „împărțit la”.',

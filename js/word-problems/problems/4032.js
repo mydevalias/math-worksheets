@@ -26,4 +26,9 @@ export default {
         steps: ['Căpșunile dintr-un coș', 'După ce scoate 20'],
         unit: 'căpșuni',
     },
+    de: {
+        text: 'Nina verteilt 300 Erdbeeren gleichmäßig auf 5 Körbe. Dann nimmt sie aus jedem Korb 20 heraus. Wie viele Erdbeeren bleiben in jedem Korb?',
+        steps: ['Erdbeeren in einem Korb', 'Nachdem sie 20 herausnimmt'],
+        unit: 'Erdbeeren',
+    },
 };

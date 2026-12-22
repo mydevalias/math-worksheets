@@ -26,4 +26,9 @@ export default {
         steps: ['Toți elevii', 'Elevii rămași'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Eine Lehrerin bildet 3 Gruppen mit je 8 Kindern. Dann gehen 2 Kinder nach Hause. Wie viele Kinder bleiben übrig?',
+        steps: ['Alle Kinder', 'Kinder, die übrig bleiben'],
+        unit: 'Kinder',
+    },
 };

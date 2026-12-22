@@ -26,4 +26,9 @@ export default {
         steps: ['Filmele dintr-o sală', 'Filmele din toate sălile'],
         unit: 'filme',
     },
+    de: {
+        text: 'Ein Kino hat 6 Säle und ist 8 Stunden offen. Jeder Film dauert 2 Stunden, und der nächste beginnt sofort. Wie viele Filme zeigt das Kino in allen Sälen?',
+        steps: ['Filme in einem Saal', 'Filme in allen Sälen'],
+        unit: 'Filme',
+    },
 };

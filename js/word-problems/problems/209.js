@@ -26,4 +26,9 @@ export default {
         steps: ['Lunile din 2 ani', 'Banii strânși', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam steckt 2 Jahre lang jeden Monat 25 Euro in sein Sparschwein. Ein Jahr hat 12 Monate. Dann nimmt er 400 Euro heraus. Wie viel Geld ist noch im Sparschwein?',
+        steps: ['Monate in 2 Jahren', 'Gespartes Geld', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toți banii lor', 'Prețul biletelor', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma hat 112 Euro und Max hat 139 Euro. Zusammen kaufen sie 6 Karten für je 28 Euro. Wie viel Geld bleibt ihnen zusammen?',
+        steps: ['Ihr ganzes Geld', 'Preis der Karten', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

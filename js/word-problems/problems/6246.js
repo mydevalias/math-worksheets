@@ -26,4 +26,9 @@ export default {
         steps: ['Nucile Evei', 'Nucile lui Ben', 'Toți trei împreună'],
         unit: 'nuci',
     },
+    de: {
+        text: 'Mia findet 7 Nüsse. Eva findet 5-mal so viele Nüsse wie Mia, aber 3 weniger als Ben. Wie viele Nüsse finden die drei insgesamt?',
+        steps: ['Nüsse von Eva', 'Nüsse von Ben', 'Alle drei zusammen'],
+        unit: 'Nüsse',
+    },
 };

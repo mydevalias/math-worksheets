@@ -26,4 +26,9 @@ export default {
         steps: ['Toate florile', '12 flori într-un buchet'],
         unit: 'buchete',
     },
+    de: {
+        text: 'Emma hat 8 Sträuße mit je 9 Blumen. Sie macht neue Sträuße mit je 12 Blumen. Wie viele neue Sträuße bekommt sie?',
+        steps: ['Alle Blumen', '12 Blumen in einem Strauß'],
+        unit: 'Sträuße',
+    },
 };

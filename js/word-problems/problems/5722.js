@@ -26,4 +26,9 @@ export default {
         steps: ['Toate bomboanele', 'Fiecare prieten primește 2'],
         unit: 'prieteni',
     },
+    de: {
+        text: 'Mia hat 10 Bonbons. Sie kauft 4 dazu, damit jeder ihrer Freunde 2 Bonbons bekommt. Wie viele Freunde hat Mia?',
+        steps: ['Alle Bonbons', 'Jeder Freund bekommt 2'],
+        unit: 'Freunde',
+    },
 };

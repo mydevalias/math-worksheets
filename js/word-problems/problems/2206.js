@@ -26,4 +26,9 @@ export default {
         steps: ['Merele culese de Mia', 'Merele rămase Miei', 'Merele vândute de Ben', 'Merele rămase lui Ben', 'Amândoi împreună'],
         unit: 'mere',
     },
+    de: {
+        text: 'Ben pflückt 36 Äpfel. Mia pflückt 3-mal so viele. Mia verschenkt die Hälfte ihrer Äpfel. Ben verkauft ein Drittel von seinen. Wie viele Äpfel haben sie noch zusammen?',
+        steps: ['Äpfel, die Mia pflückt', 'Äpfel, die Mia behält', 'Äpfel, die Ben verkauft', 'Äpfel, die Ben behält', 'Beide zusammen'],
+        unit: 'Äpfel',
+    },
 };

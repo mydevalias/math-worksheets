@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele primilor 10 elevi', 'Punctele fiecăruia dintre cei 15', 'Punctele acestor 15 elevi', 'Ceilalți elevi', 'Punctele celorlalți elevi', 'Toate punctele', 'Împărțite egal la toți elevii'],
         unit: 'puncte',
     },
+    de: {
+        text: '50 Schüler schreiben einen Test. 10 Schüler bekommen je 90 Punkte. 15 Schüler bekommen je 10 Punkte weniger. Alle anderen bekommen je 60 Punkte. Wie ist der Durchschnitt der ganzen Klasse?',
+        steps: ['Punkte der ersten 10 Schüler', 'Punkte für jeden der 15 Schüler', 'Punkte dieser 15 Schüler', 'Die anderen Schüler', 'Punkte der anderen Schüler', 'Alle Punkte', 'Gleichmäßig auf alle Schüler verteilt'],
+        unit: 'Punkte',
+    },
 };

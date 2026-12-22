@@ -26,4 +26,9 @@ export default {
         steps: ['Covoarele din casa 4', 'Toate cele 4 case împreună'],
         unit: 'covoare',
     },
+    de: {
+        text: 'Haus 1 hat 12 Teppiche, Haus 2 hat 20 und Haus 3 hat 10. Haus 4 hat doppelt so viele Teppiche wie Haus 3. Wie viele Teppiche haben die 4 Häuser zusammen?',
+        steps: ['Teppiche in Haus 4', 'Alle 4 Häuser zusammen'],
+        unit: 'Teppiche',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Orezul la început', 'Zahărul la început', 'Orezul pierdut', 'Orezul rămas', 'Zahărul pierdut', 'Zahărul rămas', 'Fasolea, orezul și zahărul împreună'],
         unit: 'kg',
     },
+    de: {
+        text: 'Ein Laden kauft 60 kg Bohnen. Das sind 30 kg mehr als Reis und 10 kg mehr als Zucker. Unterwegs fallen 1/3 vom Reis und 1/5 vom Zucker aus den Säcken. Wie viele kg Bohnen, Reis und Zucker sind insgesamt übrig?',
+        steps: ['Reis am Anfang', 'Zucker am Anfang', 'Verlorener Reis', 'Reis, der übrig ist', 'Verlorener Zucker', 'Zucker, der übrig ist', 'Bohnen, Reis und Zucker zusammen'],
+        unit: 'kg',
+    },
 };

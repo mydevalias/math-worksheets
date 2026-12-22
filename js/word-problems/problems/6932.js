@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele de udat', 'Ambele treburi împreună'],
         unit: 'minute',
     },
+    de: {
+        text: 'Leo mäht den Rasen in 40 Minuten. Dann gießt er den Garten, und das dauert doppelt so lange. Wie viele Minuten arbeitet er insgesamt?',
+        steps: ['Minuten zum Gießen', 'Beide Arbeiten zusammen'],
+        unit: 'Minuten',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele de spălat', 'Spălat și uscat împreună'],
         unit: 'minute',
     },
+    de: {
+        text: 'Max wäscht 2 Ladungen Wäsche nacheinander. Jede Ladung braucht 45 Minuten. Dann trocknet er alles zusammen in 75 Minuten. Wie viele Minuten dauert das insgesamt?',
+        steps: ['Minuten zum Waschen', 'Waschen und Trocknen zusammen'],
+        unit: 'Minuten',
+    },
 };

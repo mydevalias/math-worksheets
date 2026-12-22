@@ -26,4 +26,9 @@ export default {
         steps: ['Degetele unui monstru verde', 'Degetele unui monstru albastru', 'Degetele tuturor celor verzi', 'Degetele tuturor celor albaștri', 'Toate degetele'],
         unit: 'degete',
     },
+    de: {
+        text: 'In einer Geschichte haben grüne Monster 4 Hände mit je 3 Fingern. Blaue Monster haben 5 Hände mit je 2 Fingern. 7 grüne und 8 blaue Monster fahren in einem Bus. Wie viele Finger sind im Bus?',
+        steps: ['Finger eines grünen Monsters', 'Finger eines blauen Monsters', 'Finger aller grünen Monster', 'Finger aller blauen Monster', 'Alle Finger'],
+        unit: 'Finger',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Bomboanele cumpărate de Ana', 'Toate bomboanele Anei', 'Bomboanele cumpărate de Leo', 'Toate bomboanele lui Leo', 'Amândoi împreună', 'Împărțite la doi'],
         unit: 'bomboane',
     },
+    de: {
+        text: 'Ana hat 40 Bonbons und Leo hat 60. Jeder von ihnen kauft 4-mal so viele Bonbons, wie er schon hat. Dann legen sie alle Bonbons zusammen und teilen sie gerecht. Wie viele Bonbons bekommt jeder?',
+        steps: ['Bonbons, die Ana kauft', 'Alle Bonbons von Ana', 'Bonbons, die Leo kauft', 'Alle Bonbons von Leo', 'Beide zusammen', 'Auf zwei verteilt'],
+        unit: 'Bonbons',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Picioarele, dacă toate ar fi găini', 'Picioarele care lipsesc', 'Picioarele în plus ale unui iepure', 'Iepurii', 'Găinile'],
         unit: 'găini',
     },
+    de: {
+        text: 'Ein Bauer hat Hühner und Kaninchen. Zusammen haben sie 35 Köpfe und 94 Beine. Wie viele Hühner sind es?',
+        steps: ['Beine, wenn alle Hühner wären', 'Beine, die fehlen', 'Zusätzliche Beine eines Kaninchens', 'Kaninchen', 'Hühner'],
+        unit: 'Hühner',
+    },
 };

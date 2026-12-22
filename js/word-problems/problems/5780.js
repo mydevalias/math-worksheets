@@ -26,4 +26,9 @@ export default {
         steps: ['Grupele de 3 roșii', '2 albastre la fiecare grupă'],
         unit: 'mărgele',
     },
+    de: {
+        text: 'Emma macht eine Kette. Auf je 3 rote Perlen kommen 2 blaue. Sie nimmt 30 rote Perlen. Wie viele blaue Perlen nimmt sie?',
+        steps: ['Gruppen mit 3 roten Perlen', '2 blaue für jede Gruppe'],
+        unit: 'Perlen',
+    },
 };

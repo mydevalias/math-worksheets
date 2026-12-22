@@ -26,4 +26,9 @@ export default {
         steps: ['Cât a plătit', 'Toate feliile', 'Pungile cu felii', 'Banii pe pungi', 'Diferența'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max kauft 6 Ananas für je 3 Euro. Er schneidet jede Ananas in 12 Ringe. Er verkauft die Ringe in Tüten zu je 4, und jede Tüte kostet 5 Euro. Er verkauft alle. Wie viel Geld bekommt er mehr, als er bezahlt hat?',
+        steps: ['Was er bezahlt hat', 'Alle Ringe', 'Tüten mit Ringen', 'Geld für die Tüten', 'Der Unterschied'],
+        unit: 'Euro',
+    },
 };

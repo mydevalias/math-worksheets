@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele scoase', 'Partea Ninei', 'Bilele rămase în borcan', 'Bilele luate de Nina miercuri', 'Toate bilele Ninei'],
         unit: 'bile',
     },
+    de: {
+        text: 'Nina und Tom haben 30 Murmeln in einem Glas. Am Dienstag nehmen sie 3/5 davon heraus und teilen sie gerecht. Am Mittwoch nimmt Nina 1/2 der Murmeln, die noch im Glas sind. Wie viele Murmeln hat Nina jetzt?',
+        steps: ['Murmeln, die sie herausnehmen', 'Ninas Teil', 'Murmeln, die noch im Glas sind', 'Murmeln, die Nina am Mittwoch nimmt', 'Alle Murmeln von Nina'],
+        unit: 'Murmeln',
+    },
 };

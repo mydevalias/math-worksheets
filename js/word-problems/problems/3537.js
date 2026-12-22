@@ -26,4 +26,9 @@ export default {
         steps: ['Ana și Leo împreună', 'Paharele vândute de Nina', 'Diferența'],
         unit: 'pahare',
     },
+    de: {
+        text: 'Ana verkauft 8 Gläser Saft und Leo verkauft 9. Nina verkauft doppelt so viele wie Ana und Leo zusammen. Wie viele Gläser verkauft Nina mehr als Ana?',
+        steps: ['Ana und Leo zusammen', 'Gläser von Nina', 'Der Unterschied'],
+        unit: 'Gläser',
+    },
 };

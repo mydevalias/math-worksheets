@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe hotel', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma hat 760 Euro für eine Reise. Der Zug kostet 300 Euro und das Hotel halb so viel. Wie viel Geld bleibt ihr?',
+        steps: ['Geld für das Hotel', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

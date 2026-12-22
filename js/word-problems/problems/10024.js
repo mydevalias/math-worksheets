@@ -26,4 +26,9 @@ export default {
         steps: ['Banii, dacă toate ar fi de copil', 'Banii care lipsesc', 'Prețul în plus al unui bilet de adult', 'Biletele de adult', 'Banii din biletele de adult'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Museum verkauft 40 Karten für insgesamt 146 Euro. Eine Kinderkarte kostet 2 Euro und eine Erwachsenenkarte 5 Euro. Wie viel Geld kommt von den Erwachsenenkarten?',
+        steps: ['Geld, wenn alle Kinderkarten wären', 'Geld, das fehlt', 'So viel kostet eine Erwachsenenkarte mehr', 'Erwachsenenkarten', 'Geld von den Erwachsenenkarten'],
+        unit: 'Euro',
+    },
 };

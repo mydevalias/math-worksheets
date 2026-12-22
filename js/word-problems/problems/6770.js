@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii prinși de Ben', 'Peștii aduși acasă de Ben', 'Amândoi împreună'],
         unit: 'pești',
     },
+    de: {
+        text: 'Eva fängt 30 Fische. Ben fängt doppelt so viele, aber er wirft 3 Fische zurück in den See. Wie viele Fische bringen sie zusammen nach Hause?',
+        steps: ['Fische, die Ben fängt', 'Fische, die Ben mitbringt', 'Beide zusammen'],
+        unit: 'Fische',
+    },
 };

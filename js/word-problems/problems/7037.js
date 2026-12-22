@@ -26,4 +26,9 @@ export default {
         steps: ['Mașinuțele lui Ben', 'Mașinuțele lui Tom', 'Toți trei împreună'],
         unit: 'mașinuțe',
     },
+    de: {
+        text: 'Max hat 16 Spielzeugautos. Ben hat halb so viele wie Max. Tom hat 12 mehr als Ben. Wie viele Spielzeugautos haben die drei insgesamt?',
+        steps: ['Autos von Ben', 'Autos von Tom', 'Alle drei zusammen'],
+        unit: 'Spielzeugautos',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate persoanele', 'Persoanele de la o masă'],
         unit: 'persoane',
     },
+    de: {
+        text: '45 Kinder und 123 Erwachsene sind auf einem Fest. Sie sitzen an 14 Tischen, an jedem gleich viele. Wie viele Personen sitzen an einem Tisch?',
+        steps: ['Alle Personen', 'Personen an einem Tisch'],
+        unit: 'Personen',
+    },
 };

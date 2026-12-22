@@ -26,4 +26,9 @@ export default {
         steps: ['Mărgelele albastre', 'Mărgelele roșii', 'Mărgelele verzi', 'Toate mărgelele'],
         unit: 'mărgele',
     },
+    de: {
+        text: 'Nina näht Perlen auf ein Kleid: 6 Reihen mit je 8 blauen, 5 Reihen mit je 12 roten und 9 Reihen mit je 6 grünen Perlen. Wie viele Perlen näht sie insgesamt an?',
+        steps: ['Blaue Perlen', 'Rote Perlen', 'Grüne Perlen', 'Alle Perlen'],
+        unit: 'Perlen',
+    },
 };

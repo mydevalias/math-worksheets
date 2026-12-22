@@ -26,4 +26,9 @@ export default {
         steps: ['Cântecele lui Ben', 'Cântecele Miei', 'Cântecele lui Leo', 'Toți patru împreună'],
         unit: 'cântece',
     },
+    de: {
+        text: 'Ana hat 30 Lieder. Ben hat 15 Lieder weniger als Ana. Mia hat 6-mal so viele Lieder wie Ben. Leo hat 5-mal so viele Lieder wie Mia. Wie viele Lieder haben die vier insgesamt?',
+        steps: ['Bens Lieder', 'Mias Lieder', 'Leos Lieder', 'Alle vier zusammen'],
+        unit: 'Lieder',
+    },
 };

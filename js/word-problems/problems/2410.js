@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele cu cântece', 'Cântecele Ninei', 'Cântecele Miei pe zi', 'Cântecele Miei', 'Amândouă împreună'],
         unit: 'cântece',
     },
+    de: {
+        text: 'Nina hört jeden Tag 10 Lieder, und Mia hört 2 weniger. Der Juni hat 30 Tage, davon sind 8 am Wochenende. Am Wochenende hören sie keine Lieder. Wie viele Lieder hören beide zusammen im Juni?',
+        steps: ['Tage mit Liedern', 'Ninas Lieder', 'Mias Lieder an einem Tag', 'Mias Lieder', 'Beide zusammen'],
+        unit: 'Lieder',
+    },
 };

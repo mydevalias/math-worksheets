@@ -26,4 +26,9 @@ export default {
         steps: ['20% din 45 de lei', 'O carte în oraș', '3 cărți la școală', '3 cărți în oraș', 'Banii economisiți'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Mathebuch kostet im Schulladen 45 Euro. Im Laden in der Stadt ist es 20% billiger. Max braucht 3 Bücher. Wie viel Geld spart er, wenn er sie in der Stadt kauft?',
+        steps: ['20% von 45 Euro', 'Ein Buch in der Stadt', '3 Bücher im Schulladen', '3 Bücher in der Stadt', 'Gespartes Geld'],
+        unit: 'Euro',
+    },
 };

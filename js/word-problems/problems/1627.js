@@ -26,4 +26,9 @@ export default {
         steps: ['Bancnotele de 5 lei', 'Adună bancnota de 10 lei'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom hat 7 Scheine zu 5 Euro und einen Schein zu 10 Euro. Wie viel Geld hat er insgesamt?',
+        steps: ['Scheine zu 5 Euro', 'Den Schein zu 10 Euro dazu'],
+        unit: 'Euro',
+    },
 };

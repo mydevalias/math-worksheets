@@ -26,4 +26,9 @@ export default {
         steps: ['Pantalonii', 'Cămășile', 'Amândouă împreună', 'Reducerea: 10%', 'Cât plătesc'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Opa kauft 3 kurze Hosen für je 15 Euro. Eine Oma kauft 5 Hemden für je 17 Euro. Heute bezahlen ältere Leute 10% weniger. Wie viel bezahlen sie zusammen?',
+        steps: ['Die kurzen Hosen', 'Die Hemden', 'Beides zusammen', 'Der Rabatt: 10%', 'Was sie bezahlen'],
+        unit: 'Euro',
+    },
 };

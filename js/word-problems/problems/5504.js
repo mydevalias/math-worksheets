@@ -26,4 +26,9 @@ export default {
         steps: ['Toate prăjiturile', 'Toate chiflele', 'Diferența'],
         unit: 'chifle',
     },
+    de: {
+        text: 'Am Morgen backt ein Bäcker 20 Kuchen und 40 Brötchen. Am Nachmittag backt er 10 Kuchen und 20 Brötchen. Wie viele Brötchen mehr als Kuchen sind es?',
+        steps: ['Alle Kuchen', 'Alle Brötchen', 'Der Unterschied'],
+        unit: 'Brötchen',
+    },
 };

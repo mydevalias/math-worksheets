@@ -26,4 +26,9 @@ export default {
         steps: ['Caietele', 'Cărțile', 'Totul împreună', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max hat 56 Euro. Er kauft 7 Hefte für je 4 Euro und 2 Bücher für je 7 Euro. Wie viel Geld hat er noch?',
+        steps: ['Die Hefte', 'Die Bücher', 'Alles zusammen', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

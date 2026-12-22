@@ -26,4 +26,9 @@ export default {
         steps: ['Numărul din mijloc', 'Cel mai mic număr', 'Cel mai mare număr', 'Cel mai mic ori cel mai mare'],
         unit: '(produsul)',
     },
+    de: {
+        text: 'Drei gerade Zahlen folgen aufeinander, wie 6, 8 und 10. Ihre Summe ist 78. Multipliziere die kleinste mit der größten. Was kommt heraus?',
+        steps: ['Die mittlere Zahl', 'Die kleinste Zahl', 'Die größte Zahl', 'Kleinste mal größte'],
+        unit: '(das Produkt)',
+    },
 };

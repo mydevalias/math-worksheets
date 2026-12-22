@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile citite', 'Paginile rămase'],
         unit: 'pagini',
     },
+    de: {
+        text: 'Toms Buch hat 400 Seiten. Er hat 20% davon gelesen. Wie viele Seiten muss er noch lesen?',
+        steps: ['Gelesene Seiten', 'Seiten, die übrig sind'],
+        unit: 'Seiten',
+    },
 };

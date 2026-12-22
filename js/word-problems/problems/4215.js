@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile de matematică', 'Numărul celor de științe', 'Cărțile de științe', 'Numărul celor de artă', 'Cărțile de artă', 'Acestea trei împreună', 'Cărțile de muzică'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Lehrerin hat 500 Euro für Bücher. Sie kauft 4 Mathebücher für je 20 Euro. Sie kauft 6 Sachbücher mehr als Mathebücher, für je 10 Euro. Sie kauft doppelt so viele Kunstbücher wie Mathebücher, für je 20 Euro. Für den ganzen Rest kauft sie Musikbücher. Wie viel kosten die Musikbücher?',
+        steps: ['Mathebücher', 'Anzahl der Sachbücher', 'Sachbücher', 'Anzahl der Kunstbücher', 'Kunstbücher', 'Diese drei zusammen', 'Musikbücher'],
+        unit: 'Euro',
+    },
 };

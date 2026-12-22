@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul pentru o jumătate de an', 'Prețul pentru 2 jumătăți'],
         unit: 'lei',
     },
+    de: {
+        text: 'In einem halben Jahr nimmt Max 20 Stunden Unterricht. Jede Stunde kostet 50 Euro. Wie viel bezahlt er für 2 halbe Jahre, wenn er immer 20 Stunden nimmt?',
+        steps: ['Preis für ein halbes Jahr', 'Preis für 2 halbe Jahre'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['30% din 10 lei', 'Biletul unui copil', 'Biletele celor 2 copii', 'Biletele celor 3 adulți', 'Toate biletele', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva geht mit ihrem kleinen Bruder, ihrer Mutter, ihrem Vater und ihrem Opa ins Museum. Eine Karte kostet 10 Euro, aber die 2 Kinder zahlen 30% weniger. Eva hat 70 Euro und zahlt für alle. Wie viel Geld bleibt ihr?',
+        steps: ['30% von 10 Euro', 'Karte für ein Kind', 'Karten für die 2 Kinder', 'Karten für die 3 Erwachsenen', 'Alle Karten', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

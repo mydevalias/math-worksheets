@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe bomboane', 'Rămași după bomboane', 'Banii pe carte', 'Rămași la sfârșit'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben hat 20 Euro. 1/5 davon gibt er für Süßigkeiten aus. Dann gibt er 3/4 vom Rest für ein Buch aus. Wie viel Geld bleibt ihm?',
+        steps: ['Geld für Süßigkeiten', 'Rest nach den Süßigkeiten', 'Geld für das Buch', 'Rest am Ende'],
+        unit: 'Euro',
+    },
 };

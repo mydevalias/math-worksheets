@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul floricelelor', 'Prețul unei băuturi', 'Biletele', 'Floricelele', 'Băuturile', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Kinokarte kostet 5 Euro. Popcorn kostet 80% vom Preis einer Karte. Ein Getränk kostet 50% vom Preis des Popcorns. Eine Familie kauft 4 Karten, 2 Tüten Popcorn und 4 Getränke. Wie viel bezahlt sie?',
+        steps: ['Preis für Popcorn', 'Preis für ein Getränk', 'Die Karten', 'Das Popcorn', 'Die Getränke', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

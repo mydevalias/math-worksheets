@@ -26,4 +26,9 @@ export default {
         steps: ['Farfuriile', 'Masa și farfuriile împreună', 'Cât costă totul', 'Cât costă scaunele', 'Un scaun'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben kauft 3 Stühle, die alle gleich viel kosten, einen Tisch für 50 Euro und 2 Tellersets für je 20 Euro. Er bezahlt mit 130 Euro und bekommt 4 Euro zurück. Wie viel kostet ein Stuhl?',
+        steps: ['Die Teller', 'Tisch und Teller zusammen', 'Was alles kostet', 'Was die Stühle kosten', 'Ein Stuhl'],
+        unit: 'Euro',
+    },
 };

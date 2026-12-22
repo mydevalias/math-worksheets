@@ -26,4 +26,9 @@ export default {
         steps: ['Inelele de la început', 'După ce cumpără 200', 'Inelele vândute prima dată', 'Inelele rămase', 'După ce mai cumpără 300', 'Inelele de acum'],
         unit: 'inele',
     },
+    de: {
+        text: 'Ein Laden kauft 200 Ringe. Das sind doppelt so viele, wie er schon hat. Er verkauft 3/4 aller Ringe. Dann kauft er noch 300 Ringe und verkauft 150. Wie viele Ringe hat er jetzt?',
+        steps: ['Ringe am Anfang', 'Nachdem er 200 gekauft hat', 'Ringe, die er zuerst verkauft', 'Ringe, die übrig sind', 'Nachdem er 300 gekauft hat', 'Ringe, die er jetzt hat'],
+        unit: 'Ringe',
+    },
 };

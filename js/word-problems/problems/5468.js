@@ -26,4 +26,9 @@ export default {
         steps: ['Toate feliile mâncate', '9 felii fac o pizza'],
         unit: 'pizza',
     },
+    de: {
+        text: '18 Leute bestellen Pizza. Jeder isst 3 Stücke. Eine Pizza hat 9 Stücke. Wie viele Pizzen brauchen sie?',
+        steps: ['Alle Stücke, die sie essen', '9 Stücke sind eine Pizza'],
+        unit: 'Pizzen',
+    },
 };

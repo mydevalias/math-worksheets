@@ -26,4 +26,9 @@ export default {
         steps: ['Toți puii', 'Puii obișnuiți', 'Banii pe puii obișnuiți', 'Banii pe puiul rar', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Bauer hat 3 Papageien. Jeder Papagei hat 2 Küken. Der Bauer verkauft alle Küken. Ein normales kostet 250 Euro, aber 1 sehr seltenes kostet 4-mal so viel. Wie viel Geld bekommt der Bauer?',
+        steps: ['Alle Küken', 'Normale Küken', 'Geld für die normalen Küken', 'Geld für das seltene Küken', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

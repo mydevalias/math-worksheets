@@ -26,4 +26,9 @@ export default {
         steps: ['Fructele de ieri', 'Merele de azi', 'Bananele de azi', 'Portocalele de azi', 'Fructele de azi', 'Cele două zile împreună'],
         unit: 'fructe',
     },
+    de: {
+        text: 'Gestern hat ein Affe im Zoo 3 Äpfel, 1 Banane und 4 Orangen gefressen. Heute frisst er 4 Äpfel mehr als gestern, 10-mal so viele Bananen wie gestern und doppelt so viele Orangen, wie er heute Äpfel frisst. Wie viele Früchte frisst er an den beiden Tagen?',
+        steps: ['Früchte gestern', 'Äpfel heute', 'Bananen heute', 'Orangen heute', 'Früchte heute', 'Beide Tage zusammen'],
+        unit: 'Früchte',
+    },
 };

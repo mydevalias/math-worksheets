@@ -26,4 +26,9 @@ export default {
         steps: ['Casele albe', 'Casele care nu sunt albe', 'Cele cu șemineu', 'Cele fără șemineu'],
         unit: 'case',
     },
+    de: {
+        text: 'Eine Stadt hat 400 Häuser. Ein Viertel davon ist weiß. Von den Häusern, die nicht weiß sind, hat ein Fünftel einen Kamin. Wie viele der Häuser, die nicht weiß sind, haben keinen Kamin?',
+        steps: ['Weiße Häuser', 'Häuser, die nicht weiß sind', 'Davon mit Kamin', 'Davon ohne Kamin'],
+        unit: 'Häuser',
+    },
 };

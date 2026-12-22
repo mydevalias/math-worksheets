@@ -26,4 +26,9 @@ export default {
         steps: ['Toți biscuiții', 'Biscuiții învățătoarei', 'Biscuiții Miei', 'Biscuiții vânduți', 'Biscuiții rămași'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Ana backt 5 Schachteln mit je 12 Keksen. Ihre Lehrerin kauft 2 Schachteln. Ben kauft 7 Kekse und Mia kauft doppelt so viele wie Ben. Wie viele Kekse hat Ana noch?',
+        steps: ['Alle Kekse', 'Kekse für die Lehrerin', 'Kekse für Mia', 'Verkaufte Kekse', 'Kekse, die übrig sind'],
+        unit: 'Kekse',
+    },
 };

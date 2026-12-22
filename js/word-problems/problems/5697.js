@@ -26,4 +26,9 @@ export default {
         steps: ['Cuvintele învățate la Nina', 'Numărul de săptămâni', 'Același timp în zile'],
         unit: 'zile',
     },
+    de: {
+        text: 'Ninas Papagei kennt 17 Wörter. Als sie ihn bekam, kannte er 3 Wörter. Jede Woche lernt er 2 neue Wörter. Eine Woche hat 7 Tage. Wie viele Tage hat Nina den Papagei schon?',
+        steps: ['Wörter, die er bei Nina gelernt hat', 'Anzahl der Wochen', 'Das Gleiche in Tagen'],
+        unit: 'Tage',
+    },
 };

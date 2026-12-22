@@ -6,8 +6,7 @@
 // to one problem per line.
 // Word problems also use: onePerPage (a printed page for each problem), defaultCount,
 // loadSheet(settings, count) (loads the problems first, and gives the `sheet` for
-// makeProblem), labels(settings) (the sheet's words in another language), and
-// answerLabel on a problem ("Answer:", as a question in words does not end in "=").
+// makeProblem), and answerLabel on a problem ("Answer:", as a question in words does not end in "=").
 
 import { simpleType } from './simple.js';
 import { missingType } from './missing.js';

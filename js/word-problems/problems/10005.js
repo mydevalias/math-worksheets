@@ -26,4 +26,9 @@ export default {
         steps: ['Litri pe minut de la primul robinet', 'Litri pe minut de la al doilea robinet', 'Litri pe minut prin scurgere', 'Litri câștigați pe minut', 'Minutele până se umple'],
         unit: 'minute',
     },
+    de: {
+        text: 'In einen Tank passen 1200 Liter. Ein Hahn füllt ihn in 20 Minuten, ein anderer in 30 Minuten. Voll läuft er durch den Abfluss in 60 Minuten leer. Der Tank ist leer, beide Hähne laufen und der Abfluss ist offen. Nach wie vielen Minuten ist er voll?',
+        steps: ['Liter pro Minute aus dem ersten Hahn', 'Liter pro Minute aus dem zweiten Hahn', 'Liter pro Minute durch den Abfluss', 'Liter, die pro Minute dazukommen', 'Minuten, bis er voll ist'],
+        unit: 'Minuten',
+    },
 };

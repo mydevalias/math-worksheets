@@ -26,4 +26,9 @@ export default {
         steps: ['Cele 5 minute în secunde', 'Secundele rămase'],
         unit: 'secunde',
     },
+    de: {
+        text: 'Pommes müssen 5 Minuten im Ofen bleiben. Sie sind schon 45 Sekunden drin. Wie viele Sekunden fehlen noch?',
+        steps: ['Die 5 Minuten in Sekunden', 'Sekunden, die fehlen'],
+        unit: 'Sekunden',
+    },
 };

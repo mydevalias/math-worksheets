@@ -26,4 +26,9 @@ export default {
         steps: ['Merele verzi', 'Verzi și roșii împreună'],
         unit: 'mere',
     },
+    de: {
+        text: 'In einem Korb sind 16 rote Äpfel. Es gibt 12 grüne Äpfel mehr als rote. Wie viele Äpfel sind es insgesamt?',
+        steps: ['Grüne Äpfel', 'Grüne und rote zusammen'],
+        unit: 'Äpfel',
+    },
 };

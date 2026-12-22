@@ -26,4 +26,9 @@ export default {
         steps: ['După ce pleacă 13', 'Mașinile care vin', 'Mașinile de acum'],
         unit: 'mașini',
     },
+    de: {
+        text: '80 Autos stehen auf einem Parkplatz. 13 fahren weg. Dann kommen neue Autos: 5 mehr, als weggefahren sind. Wie viele Autos stehen jetzt dort?',
+        steps: ['Nachdem 13 wegfahren', 'Autos, die kommen', 'Autos, die jetzt da sind'],
+        unit: 'Autos',
+    },
 };

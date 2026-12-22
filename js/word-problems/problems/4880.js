@@ -26,4 +26,9 @@ export default {
         steps: ['Picioarele unuia albastru', 'Brațele unuia albastru', 'Un robot verde în total', 'Un robot albastru în total', '5 roboți verzi', '5 roboți albaștri', 'Diferența'],
         unit: 'brațe și picioare',
     },
+    de: {
+        text: 'In einer Geschichte hat ein grüner Roboter 3 Arme und 8 Beine. Ein blauer Roboter hat halb so viele Beine und doppelt so viele Arme. Wie viele Arme und Beine haben 5 grüne Roboter mehr als 5 blaue Roboter?',
+        steps: ['Beine eines blauen Roboters', 'Arme eines blauen Roboters', 'Ein grüner Roboter insgesamt', 'Ein blauer Roboter insgesamt', '5 grüne Roboter', '5 blaue Roboter', 'Der Unterschied'],
+        unit: 'Arme und Beine',
+    },
 };

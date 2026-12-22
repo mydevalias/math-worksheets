@@ -26,4 +26,9 @@ export default {
         steps: ['Femeile', 'Bărbații și femeile împreună', 'Copiii de la început', 'Copiii de acum'],
         unit: 'copii',
     },
+    de: {
+        text: 'Auf einem Fest sind 80 Gäste. 40 davon sind Männer. Es gibt halb so viele Frauen wie Männer. Die anderen sind Kinder. Dann kommen noch 10 Kinder. Wie viele Kinder sind jetzt auf dem Fest?',
+        steps: ['Frauen', 'Männer und Frauen zusammen', 'Kinder am Anfang', 'Kinder jetzt'],
+        unit: 'Kinder',
+    },
 };

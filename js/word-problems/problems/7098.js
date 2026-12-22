@@ -26,4 +26,9 @@ export default {
         steps: ['Biscuiții surorii lui', 'Amândoi împreună'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Tom kauft 45 Kekse. Seine Schwester kauft 3 Kekse weniger als Tom. Wie viele Kekse haben sie zusammen?',
+        steps: ['Kekse der Schwester', 'Beide zusammen'],
+        unit: 'Kekse',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate feliile', 'După ce mănâncă Emma', 'Feliile mâncate de familie', 'După ce mănâncă familia', 'Feliile rămase'],
         unit: 'felii',
     },
+    de: {
+        text: 'Emma kauft 2 Kuchen und schneidet jeden in 8 Stücke. Sie isst von jedem Kuchen 1 Stück, also 2 Stücke. Ihre Familie isst 50% vom Rest. Am Abend essen 2 Leute noch je ein Stück. Wie viele Stücke sind übrig?',
+        steps: ['Alle Stücke', 'Nachdem Emma gegessen hat', 'Stücke, die die Familie isst', 'Nachdem die Familie gegessen hat', 'Stücke, die übrig sind'],
+        unit: 'Stücke',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Brioșele pentru cele 3 clase', 'Toate brioșele'],
         unit: 'brioșe',
     },
+    de: {
+        text: 'Nina backt für jedes Kind einen Muffin: für 3 Klassen mit je 30 Kindern und für eine Klasse mit 50 Kindern. Wie viele Muffins braucht sie?',
+        steps: ['Muffins für die 3 Klassen', 'Alle Muffins'],
+        unit: 'Muffins',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Merele dintr-o pungă mare', 'Numărul de pungi mari'],
         unit: 'pungi',
     },
+    de: {
+        text: 'Ein kleiner Sack hat 40 Äpfel. Ein großer Sack hat so viele Äpfel wie 3 kleine. Ein Bauer hat 1200 Äpfel in großen Säcken. Wie viele große Säcke hat er?',
+        steps: ['Äpfel in einem großen Sack', 'Anzahl der großen Säcke'],
+        unit: 'Säcke',
+    },
 };

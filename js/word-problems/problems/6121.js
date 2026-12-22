@@ -26,4 +26,9 @@ export default {
         steps: ['Cei care preferă albastrul', 'Toți ceilalți', 'Cei care preferă roșul', 'Cei care preferă galbenul', 'Albastru și galben împreună'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Eine Schule hat 200 Schüler. 30% davon mögen Blau am liebsten. Von den anderen mögen 40% Rot am liebsten und der Rest mag Gelb am liebsten. Wie viele Schüler mögen Blau oder Gelb am liebsten?',
+        steps: ['Schüler, die Blau mögen', 'Alle anderen', 'Schüler, die Rot mögen', 'Schüler, die Gelb mögen', 'Blau und Gelb zusammen'],
+        unit: 'Schüler',
+    },
 };

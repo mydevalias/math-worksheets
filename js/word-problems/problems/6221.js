@@ -26,4 +26,9 @@ export default {
         steps: ['A doua păpușă', 'A treia păpușă', 'A patra păpușă', 'A cincea păpușă', 'A șasea păpușă'],
         unit: 'cm',
     },
+    de: {
+        text: 'Ein Set hat 6 Puppen. Die größte Puppe ist 243 cm groß. Jede nächste Puppe ist 2/3 so groß wie die davor. Wie groß ist die kleinste Puppe?',
+        steps: ['Zweite Puppe', 'Dritte Puppe', 'Vierte Puppe', 'Fünfte Puppe', 'Sechste Puppe'],
+        unit: 'cm',
+    },
 };

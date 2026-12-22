@@ -26,4 +26,9 @@ export default {
         steps: ['Bomboanele pentru surori', 'Bomboanele rămase', 'Bomboanele pentru prieten', 'Bomboanele rămase acum', 'Bomboanele pentru clasă'],
         unit: 'bomboane',
     },
+    de: {
+        text: 'Sam hat 100 Bonbons. Er gibt jeder seiner 3 Schwestern 10 Bonbons. Die Hälfte vom Rest gibt er seinem besten Freund. Er behält 16 Bonbons und teilt die anderen mit seiner Klasse. Wie viele Bonbons bekommt die Klasse?',
+        steps: ['Bonbons für die Schwestern', 'Bonbons, die übrig sind', 'Bonbons für den Freund', 'Bonbons, die jetzt übrig sind', 'Bonbons für die Klasse'],
+        unit: 'Bonbons',
+    },
 };

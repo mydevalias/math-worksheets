@@ -26,4 +26,9 @@ export default {
         steps: ['Banii găsiți', 'Toți banii lui'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben hat 75 Euro. In einem alten Mantel findet er 3 Scheine zu 20 Euro. Wie viel Geld hat er jetzt?',
+        steps: ['Geld, das er findet', 'Sein ganzes Geld'],
+        unit: 'Euro',
+    },
 };

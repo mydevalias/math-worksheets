@@ -26,4 +26,9 @@ export default {
         steps: ['Jumătate din musafiri', 'Burgerii pentru prima jumătate', 'Toți burgerii', 'De câte ori umple grătarul', 'Minutele pentru o dată', 'Minutele pentru toți burgerii'],
         unit: 'minute',
     },
+    de: {
+        text: 'Sam grillt Burger für 30 Gäste. Die Hälfte der Gäste möchte je 2 Burger, und die andere Hälfte möchte je 1. Auf den Grill passen 5 Burger auf einmal. Ein Burger braucht 4 Minuten auf jeder seiner 2 Seiten. Wie viele Minuten braucht Sam für alle Burger?',
+        steps: ['Die Hälfte der Gäste', 'Burger für die erste Hälfte', 'Alle Burger', 'Wie oft er den Grill füllt', 'Minuten für ein Mal', 'Minuten für alle Burger'],
+        unit: 'Minuten',
+    },
 };

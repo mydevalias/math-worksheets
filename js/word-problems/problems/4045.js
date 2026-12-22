@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe primele 40 de ore', 'Orele în plus', 'Banii pe orele în plus', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva bekommt für die ersten 40 Arbeitsstunden in der Woche 10 Euro pro Stunde. Für jede weitere Stunde bekommt sie 15 Euro. Diese Woche arbeitet sie 60 Stunden. Wie viel Geld bekommt sie?',
+        steps: ['Geld für die ersten 40 Stunden', 'Zusätzliche Stunden', 'Geld für die zusätzlichen Stunden', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

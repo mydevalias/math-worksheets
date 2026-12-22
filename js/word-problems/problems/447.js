@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile copiilor', 'Cu cărțile învățătoarei'],
         unit: 'cărți',
     },
+    de: {
+        text: 'In einer Klasse haben 10 Kinder je 7 Bücher. Die Lehrerin bringt noch 8 Bücher. Wie viele Bücher sind es jetzt?',
+        steps: ['Bücher der Kinder', 'Mit den Büchern der Lehrerin'],
+        unit: 'Bücher',
+    },
 };

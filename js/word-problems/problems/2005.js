@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele de la toate 4', 'Punctele de la al doilea', 'Primele două teste', 'Ultimele două teste', 'Punctele de la al treilea'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Tom schreibt 4 Tests. Sein Durchschnitt ist 75 Punkte. Im ersten Test bekommt er 80 Punkte und im zweiten Test 10 mehr. Im dritten und vierten Test bekommt er gleich viele Punkte. Wie viele Punkte bekommt er im dritten Test?',
+        steps: ['Punkte in allen 4 Tests', 'Punkte im zweiten Test', 'Die ersten beiden Tests', 'Die letzten beiden Tests', 'Punkte im dritten Test'],
+        unit: 'Punkte',
+    },
 };

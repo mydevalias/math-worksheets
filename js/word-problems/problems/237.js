@@ -26,4 +26,9 @@ export default {
         steps: ['După motocicletă', 'După excursie', 'Banii pentru sora lui', 'Banii pe care îi are acum'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max hat 5000 Euro. Er kauft ein Motorrad für 2800 Euro. Die Hälfte vom Rest gibt er für eine Reise aus. Dann gibt er ein Viertel von dem, was übrig ist, seiner Schwester. Wie viel Geld hat er jetzt?',
+        steps: ['Nach dem Motorrad', 'Nach der Reise', 'Geld für die Schwester', 'Geld, das er jetzt hat'],
+        unit: 'Euro',
+    },
 };

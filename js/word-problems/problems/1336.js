@@ -26,4 +26,9 @@ export default {
         steps: ['Merele lui Tom', 'Amândoi împreună'],
         unit: 'mere',
     },
+    de: {
+        text: 'Eva pflückt 12 Äpfel, und Tom pflückt doppelt so viele. Wie viele Äpfel pflücken sie zusammen?',
+        steps: ['Toms Äpfel', 'Beide zusammen'],
+        unit: 'Äpfel',
+    },
 };

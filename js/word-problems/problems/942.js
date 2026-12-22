@@ -26,4 +26,9 @@ export default {
         steps: ['Toate felicitările', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Oma hat 3 Enkel. Sie schickt jedem 2 Karten im Jahr und legt in jede Karte 80 Euro. Wie viel Geld verschenkt sie in einem Jahr?',
+        steps: ['Alle Karten', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

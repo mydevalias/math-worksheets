@@ -26,4 +26,9 @@ export default {
         steps: ['Prăjiturile dintr-o săptămână obișnuită', 'Cu brânză săptămâna aceasta', 'Cu fructe săptămâna aceasta', 'Cu ciocolată săptămâna aceasta', 'Toate din săptămâna aceasta', 'Diferența'],
         unit: 'prăjituri',
     },
+    de: {
+        text: 'In einer normalen Woche backt Leo 6 Käsekuchen, 5 Obstkuchen und 8 Schokoladenkuchen. Diese Woche backt er von jeder Sorte 3-mal so viele. Wie viele Kuchen backt er mehr als in einer normalen Woche?',
+        steps: ['Kuchen in einer normalen Woche', 'Käsekuchen diese Woche', 'Obstkuchen diese Woche', 'Schokoladenkuchen diese Woche', 'Alle Kuchen diese Woche', 'Der Unterschied'],
+        unit: 'Kuchen',
+    },
 };

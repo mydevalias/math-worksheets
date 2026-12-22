@@ -26,4 +26,9 @@ export default {
         steps: ['Ambii saci înainte', 'Ambii saci acum'],
         unit: 'kilograme',
     },
+    de: {
+        text: 'Ein Sack Zucker wiegt 16 Kilogramm und ein Sack Salz 30 Kilogramm. Jemand nimmt 4 Kilogramm aus den Säcken. Wie viel wiegen beide Säcke jetzt?',
+        steps: ['Beide Säcke vorher', 'Beide Säcke jetzt'],
+        unit: 'Kilogramm',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Portocalele', 'Piersicile', 'Merele'],
         unit: 'mere',
     },
+    de: {
+        text: 'In einer Kiste sind 56 Früchte. Ein Viertel davon sind Orangen. Es gibt halb so viele Pfirsiche wie Orangen und 5-mal so viele Äpfel wie Pfirsiche. Wie viele Äpfel sind es?',
+        steps: ['Orangen', 'Pfirsiche', 'Äpfel'],
+        unit: 'Äpfel',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Orele din 10 zile', '5 ore pentru un scaun'],
         unit: 'scaune',
     },
+    de: {
+        text: 'Max arbeitet 8 Stunden am Tag. Für einen Stuhl braucht er 5 Stunden. Wie viele Stühle baut er in 10 Tagen?',
+        steps: ['Stunden in 10 Tagen', '5 Stunden für einen Stuhl'],
+        unit: 'Stühle',
+    },
 };

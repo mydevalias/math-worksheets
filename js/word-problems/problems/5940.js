@@ -26,4 +26,9 @@ export default {
         steps: ['A doua zi', 'A treia zi', 'A patra zi', 'A cincea zi', 'Toate cele 5 zile împreună'],
         unit: 'sticle',
     },
+    de: {
+        text: 'Eine Klasse sammelt 5 Tage lang leere Flaschen. Am ersten Tag sammelt sie 20 Flaschen. An jedem nächsten Tag sammelt sie 5 Flaschen mehr als am Tag davor. Wie viele Flaschen sammelt sie insgesamt?',
+        steps: ['Zweiter Tag', 'Dritter Tag', 'Vierter Tag', 'Fünfter Tag', 'Alle 5 Tage zusammen'],
+        unit: 'Flaschen',
+    },
 };

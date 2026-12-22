@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele verzi', 'Roșii și verzi împreună', 'Restul sunt albastre'],
         unit: 'bile',
     },
+    de: {
+        text: 'Sam hat 63 Murmeln. 38 sind rot, halb so viele sind grün, und der Rest ist blau. Wie viele Murmeln sind blau?',
+        steps: ['Grüne Murmeln', 'Rote und grüne zusammen', 'Der Rest ist blau'],
+        unit: 'Murmeln',
+    },
 };

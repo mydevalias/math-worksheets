@@ -26,4 +26,9 @@ export default {
         steps: ['Timbrele din primele 4 albume', 'Timbrele din celelalte 6 albume', 'Toate timbrele'],
         unit: 'timbre',
     },
+    de: {
+        text: 'Ben hat 4 Alben mit je 10 Briefmarken und 6 Alben mit je 15 Briefmarken. Wie viele Briefmarken hat Ben?',
+        steps: ['Briefmarken in den ersten 4 Alben', 'Briefmarken in den anderen 6 Alben', 'Alle Briefmarken'],
+        unit: 'Briefmarken',
+    },
 };

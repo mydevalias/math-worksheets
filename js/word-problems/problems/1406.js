@@ -26,4 +26,9 @@ export default {
         steps: ['Băieții cu cadou', 'Băieții fără cadou', 'Fetele cu cadou', 'Fetele fără cadou', 'Toți împreună'],
         unit: 'copii',
     },
+    de: {
+        text: '16 Jungen und 14 Mädchen kommen zu einem Fest. 3/4 der Jungen und 6/7 der Mädchen bringen ein Geschenk mit. Wie viele Kinder bringen kein Geschenk mit?',
+        steps: ['Jungen mit Geschenk', 'Jungen ohne Geschenk', 'Mädchen mit Geschenk', 'Mädchen ohne Geschenk', 'Beide zusammen'],
+        unit: 'Kinder',
+    },
 };

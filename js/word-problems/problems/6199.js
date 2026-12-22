@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele lui Leo', 'Punctele lui Ben', 'Toți trei împreună'],
         unit: 'puncte',
     },
+    de: {
+        text: 'In einem Spiel bekommt Mia 3 Punkte. Leo bekommt 3-mal so viele Punkte wie Mia. Ben bekommt 5 Punkte mehr als Leo. Wie viele Punkte bekommen die drei insgesamt?',
+        steps: ['Punkte von Leo', 'Punkte von Ben', 'Alle drei zusammen'],
+        unit: 'Punkte',
+    },
 };

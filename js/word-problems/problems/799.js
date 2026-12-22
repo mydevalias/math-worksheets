@@ -26,4 +26,9 @@ export default {
         steps: ['Gustările pentru toți musafirii', 'Tăvile pe care le are', 'Gustările pe care le are', 'Gustările care lipsesc', '12 gustări umplu o tavă'],
         unit: 'tăvi',
     },
+    de: {
+        text: 'Emma lädt 30 Gäste ein und möchte 6 Häppchen für jeden Gast. Auf ein Tablett passen 12 Häppchen. Sie hat schon 3 Tabletts mit Eiern, 2 Tabletts mit Brötchen und 2 Tabletts mit Käsehäppchen. Wie viele Tabletts braucht sie noch?',
+        steps: ['Häppchen für alle Gäste', 'Tabletts, die sie hat', 'Häppchen, die sie hat', 'Häppchen, die fehlen', '12 Häppchen füllen ein Tablett'],
+        unit: 'Tabletts',
+    },
 };

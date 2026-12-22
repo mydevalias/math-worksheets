@@ -26,4 +26,9 @@ export default {
         steps: ['Casele din a doua zi', 'Casele care cumpără a doua zi', 'Toate casele care cumpără', 'Hărțile vândute'],
         unit: 'hărți',
     },
+    de: {
+        text: 'Sam besucht 20 Häuser und verkauft in jedem Haus Landkarten. Am nächsten Tag besucht er doppelt so viele Häuser, aber nur 80% davon kaufen Landkarten. Jedes Haus, das kauft, nimmt 2 Landkarten. Wie viele Landkarten verkauft er an den beiden Tagen?',
+        steps: ['Häuser am zweiten Tag', 'Häuser, die am zweiten Tag kaufen', 'Alle Häuser, die kaufen', 'Verkaufte Landkarten'],
+        unit: 'Landkarten',
+    },
 };

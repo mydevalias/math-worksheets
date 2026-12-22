@@ -26,4 +26,9 @@ export default {
         steps: ['Șosetele albe la început', 'Șosetele albe rămase', 'Diferența'],
         unit: 'șosete',
     },
+    de: {
+        text: 'Ben hat 6 schwarze Socken und 4-mal so viele weiße Socken. Er verliert die Hälfte der weißen Socken. Wie viele weiße Socken hat er jetzt mehr als schwarze?',
+        steps: ['Weiße Socken am Anfang', 'Weiße Socken, die übrig sind', 'Der Unterschied'],
+        unit: 'Socken',
+    },
 };

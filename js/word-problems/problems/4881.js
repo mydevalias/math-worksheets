@@ -26,4 +26,9 @@ export default {
         steps: ['Mâncarea unui băiat', 'Mâncarea amândurora', 'Adună cartofii', 'Toți banii lor: 100%', 'Banii lui Leo'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom und Leo gehen essen. Jeder von ihnen nimmt einen Burger für 3 Euro und einen Milchshake für 5 Euro. Sie teilen sich Pommes für 8 Euro. Das sind 80% von dem Geld, das sie zusammen haben. Tom hat 20 Euro. Wie viel hat Leo?',
+        steps: ['Essen für einen Jungen', 'Essen für beide Jungen', 'Mit den Pommes', 'Ihr ganzes Geld: 100%', 'Geld von Leo'],
+        unit: 'Euro',
+    },
 };

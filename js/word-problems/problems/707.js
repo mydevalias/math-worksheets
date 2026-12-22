@@ -26,4 +26,9 @@ export default {
         steps: ['Plăcile puse deja', 'Plăcile care lipsesc'],
         unit: 'plăci',
     },
+    de: {
+        text: 'Ein Becken braucht 100 Fliesen. Es hat schon 48 blaue und 32 rote Fliesen. Wie viele Fliesen fehlen noch?',
+        steps: ['Fliesen, die schon da sind', 'Fliesen, die fehlen'],
+        unit: 'Fliesen',
+    },
 };

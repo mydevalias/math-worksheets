@@ -26,4 +26,9 @@ export default {
         steps: ['Casele albe', 'Casele galbene', 'Casele albastre'],
         unit: 'case',
     },
+    de: {
+        text: 'Ein Dorf hat 72 Häuser. Die Hälfte ist weiß. Ein Drittel der 72 Häuser ist gelb. Die anderen sind blau. Wie viele Häuser sind blau?',
+        steps: ['Weiße Häuser', 'Gelbe Häuser', 'Blaue Häuser'],
+        unit: 'Häuser',
+    },
 };

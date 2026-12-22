@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele necesare la toate 4', 'Punctele pe care le are deja', 'Punctele pentru ultimul test'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Mia bekommt in 3 Tests 80, 70 und 90 Punkte. Nach 4 Tests möchte sie einen Durchschnitt von 85 Punkten haben. Wie viele Punkte braucht sie im letzten Test?',
+        steps: ['Punkte, die sie in allen 4 Tests braucht', 'Punkte, die sie schon hat', 'Punkte für den letzten Test'],
+        unit: 'Punkte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Găinile maro ale Evei', 'Găinile albe ale Evei', 'Toate găinile Evei', 'Toate găinile Anei', 'Diferența'],
         unit: 'găini',
     },
+    de: {
+        text: 'Ana hat 11 braune Hennen und 6 weiße Hennen. Eva hat doppelt so viele braune Hennen wie Ana, aber nur halb so viele weiße. Wie viele Hennen hat Eva mehr als Ana?',
+        steps: ['Evas braune Hennen', 'Evas weiße Hennen', 'Alle Hennen von Eva', 'Alle Hennen von Ana', 'Der Unterschied'],
+        unit: 'Hennen',
+    },
 };

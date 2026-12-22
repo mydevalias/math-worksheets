@@ -26,4 +26,9 @@ export default {
         steps: ['Cele 2 ore în minute', 'Florile culese', 'Florile pe care le mai are', 'Florile care lipsesc', 'Minutele pentru aceste flori'],
         unit: 'minute',
     },
+    de: {
+        text: 'Leo möchte für jeden seiner 30 Mitschüler eine Blume pflücken. Er braucht 10 Minuten, um eine schöne Blume zu finden. Er hat 2 Stunden lang Blumen gepflückt, aber dann hat er 3 davon verloren. Wie viele Minuten braucht er noch?',
+        steps: ['Die 2 Stunden in Minuten', 'Gepflückte Blumen', 'Blumen, die er noch hat', 'Blumen, die fehlen', 'Minuten für diese Blumen'],
+        unit: 'Minuten',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele pierdute', 'Bilele rămase', 'Bilele de la prieten', 'Bilele de la sfârșit'],
         unit: 'bile',
     },
+    de: {
+        text: 'Leo hat 25 Murmeln und verliert 20% davon. Dann schenkt ihm ein Freund doppelt so viele, wie er noch hat. Wie viele Murmeln hat Leo am Ende?',
+        steps: ['Verlorene Murmeln', 'Murmeln, die er noch hat', 'Murmeln vom Freund', 'Murmeln am Ende'],
+        unit: 'Murmeln',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toți biscuiții', 'Biscuiții rămași', 'Bucățelele din ei'],
         unit: 'bucățele de ciocolată',
     },
+    de: {
+        text: 'Leo backt 4 Bleche mit je 12 Keksen. Jeder Keks hat 7 Schokostückchen. Seine Klasse isst die Hälfte der Kekse. Wie viele Schokostückchen sind in den übrigen Keksen?',
+        steps: ['Alle Kekse', 'Kekse, die übrig sind', 'Schokostückchen darin'],
+        unit: 'Schokostückchen',
+    },
 };

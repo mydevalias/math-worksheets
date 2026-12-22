@@ -26,4 +26,9 @@ export default {
         steps: ['Pe primele 10 pagini', 'Pe următoarele 10 pagini', 'Fotografiile rămase', 'Paginile rămase', 'Fotografiile de pe o pagină'],
         unit: 'fotografii',
     },
+    de: {
+        text: 'Mia klebt 100 Fotos in ein Album mit 30 Seiten. Sie klebt auf jede der ersten 10 Seiten 3 Fotos und auf jede der nächsten 10 Seiten 4 Fotos. Auf jede der anderen Seiten klebt sie gleich viele. Wie viele Fotos sind auf jeder von diesen?',
+        steps: ['Auf den ersten 10 Seiten', 'Auf den nächsten 10 Seiten', 'Fotos, die übrig sind', 'Seiten, die übrig sind', 'Fotos auf einer Seite'],
+        unit: 'Fotos',
+    },
 };

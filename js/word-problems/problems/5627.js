@@ -26,4 +26,9 @@ export default {
         steps: ['Elevii care votează', 'Voturile Anei', 'Voturile lui Leo', 'Diferența'],
         unit: 'voturi',
     },
+    de: {
+        text: 'Eine Schule hat 2000 Schüler, aber nur 25% davon wählen den Schulsprecher. Ana bekommt 55% der Stimmen und Leo bekommt den Rest. Wie viele Stimmen bekommt Ana mehr als Leo?',
+        steps: ['Schüler, die wählen', 'Stimmen für Ana', 'Stimmen für Leo', 'Der Unterschied'],
+        unit: 'Stimmen',
+    },
 };

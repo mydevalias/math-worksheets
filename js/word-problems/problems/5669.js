@@ -26,4 +26,9 @@ export default {
         steps: ['Toate foile', '80 de foi pe zi'],
         unit: 'zile',
     },
+    de: {
+        text: 'Eine Schule kauft 2 Packungen Papier mit je 240 Blatt. Sie braucht 80 Blatt am Tag. Wie viele Tage reicht das Papier?',
+        steps: ['Alle Blätter', '80 Blatt sind ein Tag'],
+        unit: 'Tage',
+    },
 };

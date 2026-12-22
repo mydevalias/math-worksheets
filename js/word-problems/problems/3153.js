@@ -26,4 +26,9 @@ export default {
         steps: ['Sandvișurile cu brânză', 'Sandvișurile cu ou', 'Toate sandvișurile', 'Feliile de pâine'],
         unit: 'felii de pâine',
     },
+    de: {
+        text: 'Mia schneidet jedes Käsebrot in 4 Dreiecke und jedes Eierbrot in 2 Rechtecke. Ihre Gäste essen 28 Dreiecke und 12 Rechtecke. Jedes belegte Brot besteht aus 2 Scheiben Brot. Wie viele Scheiben Brot essen die Gäste?',
+        steps: ['Käsebrote', 'Eierbrote', 'Alle belegten Brote', 'Scheiben Brot'],
+        unit: 'Scheiben Brot',
+    },
 };

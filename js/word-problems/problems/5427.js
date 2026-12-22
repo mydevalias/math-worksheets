@@ -26,4 +26,9 @@ export default {
         steps: ['Găinile noi din 9 ani', 'Toate găinile'],
         unit: 'găini',
     },
+    de: {
+        text: 'Ein Bauernhof hat 550 Hühner. Jedes Jahr kommen 150 dazu. Wie viele Hühner hat er nach 9 Jahren?',
+        steps: ['Neue Hühner in 9 Jahren', 'Alle Hühner'],
+        unit: 'Hühner',
+    },
 };

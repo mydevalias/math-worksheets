@@ -26,4 +26,9 @@ export default {
         steps: ['Numărul de pachete', 'Prețul acestor pachete'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Packung Papier hat 500 Blatt und kostet 27 Euro. Eine Schule braucht 5000 Blatt. Wie viel bezahlt die Schule?',
+        steps: ['Anzahl der Packungen', 'Preis dieser Packungen'],
+        unit: 'Euro',
+    },
 };

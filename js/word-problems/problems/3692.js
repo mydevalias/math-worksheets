@@ -26,4 +26,9 @@ export default {
         steps: ['Toate căpșunile', 'Toate roșiile', 'Coșurile de căpșuni', 'Coșurile de roșii', 'Banii pe căpșuni', 'Banii pe roșii', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo hat 5 Erdbeerpflanzen und 7 Tomatenpflanzen. Jede Erdbeerpflanze gibt 14 Erdbeeren. Jede Tomatenpflanze gibt 16 Tomaten. Er füllt Körbe mit 7 Erdbeeren oder 7 Tomaten. Ein Korb Erdbeeren kostet 9 Euro und ein Korb Tomaten kostet 6 Euro. Wie viel Geld bekommt er?',
+        steps: ['Alle Erdbeeren', 'Alle Tomaten', 'Körbe mit Erdbeeren', 'Körbe mit Tomaten', 'Geld für Erdbeeren', 'Geld für Tomaten', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

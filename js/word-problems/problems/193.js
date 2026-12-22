@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe telefoane', 'Banii pe tablete', 'Banii pe radiouri', 'Toți banii', 'Toate obiectele', 'Prețul mediu'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden verkauft 100 Handys für je 1000 Euro, 20 Tablets für je 900 Euro und 80 Radios für je 200 Euro. Wie viel kostet ein verkauftes Gerät im Durchschnitt?',
+        steps: ['Geld für die Handys', 'Geld für die Tablets', 'Geld für die Radios', 'Das ganze Geld', 'Alle Geräte', 'Durchschnittlicher Preis'],
+        unit: 'Euro',
+    },
 };

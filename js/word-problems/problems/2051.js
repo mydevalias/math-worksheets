@@ -26,4 +26,9 @@ export default {
         steps: ['25% din 4 zile', 'A doua vacanță', 'Ambele vacanțe împreună'],
         unit: 'zile',
     },
+    de: {
+        text: 'Emmas erster Urlaub dauert 4 Tage. Ihr zweiter Urlaub ist 25% länger. Wie viele Urlaubstage hat sie insgesamt?',
+        steps: ['25% von 4 Tagen', 'Der zweite Urlaub', 'Beide Urlaube zusammen'],
+        unit: 'Tage',
+    },
 };

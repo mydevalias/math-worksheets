@@ -26,4 +26,9 @@ export default {
         steps: ['Biscuiții dintr-o tavă', 'Biscuiții din 4 tăvi'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Emma backt Kekse auf 4 Blechen. Auf jedem Blech liegen 5 Reihen mit je 6 Keksen. Wie viele Kekse backt sie?',
+        steps: ['Kekse auf einem Blech', 'Kekse auf 4 Blechen'],
+        unit: 'Kekse',
+    },
 };

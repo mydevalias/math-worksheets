@@ -26,4 +26,9 @@ export default {
         steps: ['Toți membrii', 'Banii dintr-o lună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Sportverein hat 150 Mitglieder. 50 neue kommen dazu. Jedes Mitglied zahlt 9 Euro im Monat. Wie viel Geld bekommt der Verein in einem Monat?',
+        steps: ['Alle Mitglieder', 'Geld in einem Monat'],
+        unit: 'Euro',
+    },
 };

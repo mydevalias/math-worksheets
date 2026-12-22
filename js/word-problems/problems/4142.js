@@ -26,4 +26,9 @@ export default {
         steps: ['Ciocolatele vândute', 'Ciocolatele de vândut'],
         unit: 'ciocolate',
     },
+    de: {
+        text: 'Leo soll für seine Mannschaft 18 Tafeln Schokolade verkaufen. Letzte Woche hat er 5 verkauft und diese Woche 7. Wie viele Tafeln muss er noch verkaufen?',
+        steps: ['Verkaufte Tafeln', 'Tafeln, die noch fehlen'],
+        unit: 'Tafeln',
+    },
 };

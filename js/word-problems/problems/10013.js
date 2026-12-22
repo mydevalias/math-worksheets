@@ -26,4 +26,9 @@ export default {
         steps: ['Cât costă B în plus pe lună', 'Cât economisește B la fiecare gigabyte', 'Gigabytes când costă la fel', 'Prețul lor la abonamentul A', 'Prețul egal'],
         unit: 'lei',
     },
+    de: {
+        text: 'Handytarif A kostet 10 Euro im Monat und 3 Euro für jedes Gigabyte. Tarif B kostet 26 Euro im Monat und 1 Euro für jedes Gigabyte. Bei einer bestimmten Zahl von Gigabyte kosten beide gleich viel. Wie hoch ist dieser Preis?',
+        steps: ['So viel kostet Tarif B im Monat mehr', 'So viel spart Tarif B pro Gigabyte', 'Gigabyte, wenn beide gleich viel kosten', 'Preis dieser Gigabyte in Tarif A', 'Der gleiche Preis'],
+        unit: 'Euro',
+    },
 };

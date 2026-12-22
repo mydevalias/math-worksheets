@@ -26,4 +26,9 @@ export default {
         steps: ['Toți banii lui Tom', 'Banii pentru Eva', 'Banii pe care îi dă', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Die Hälfte von Toms Geld sind 43 Euro. Er gibt Mia 8 Euro und Eva 3-mal so viel. Wie viel Geld hat Tom noch?',
+        steps: ['Toms ganzes Geld', 'Geld für Eva', 'Geld, das er verschenkt', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

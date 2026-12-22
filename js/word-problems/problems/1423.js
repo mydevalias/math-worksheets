@@ -26,4 +26,9 @@ export default {
         steps: ['Cele 4 minute în secunde', 'Clopoțelul', 'Clopotul mare', 'Ambele împreună'],
         unit: 'ori',
     },
+    de: {
+        text: 'Eine kleine Glocke läutet alle 10 Sekunden, eine große alle 20 Sekunden. Wie oft läuten beide zusammen in 4 Minuten?',
+        steps: ['Die 4 Minuten in Sekunden', 'Die kleine Glocke', 'Die große Glocke', 'Beide Glocken zusammen'],
+        unit: 'Mal',
+    },
 };

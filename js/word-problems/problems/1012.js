@@ -26,4 +26,9 @@ export default {
         steps: ['Bucățile din buștenii lui', 'Bucățile care lipsesc', '5 bucăți dintr-un buștean'],
         unit: 'bușteni',
     },
+    de: {
+        text: 'Ben braucht 80 Holzklötze für ein Baumhaus. Aus einem Baumstamm macht er 5 Klötze. Er hat schon 8 Baumstämme. Wie viele Baumstämme braucht er noch?',
+        steps: ['Klötze aus seinen Baumstämmen', 'Klötze, die fehlen', '5 Klötze aus einem Baumstamm'],
+        unit: 'Baumstämme',
+    },
 };

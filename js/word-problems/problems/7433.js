@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele de spălat', 'Minutele pentru ulei', 'Minutele pentru roți', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Ein Auto zu waschen dauert 10 Minuten, das Öl zu wechseln 15 Minuten und einen Satz Reifen zu wechseln 30 Minuten. Max wäscht 9 Autos, wechselt bei 6 Autos das Öl und wechselt 2 Sätze Reifen. Wie viele Stunden arbeitet er?',
+        steps: ['Minuten zum Waschen', 'Minuten für das Öl', 'Minuten für die Reifen', 'Alle Minuten', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

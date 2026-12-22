@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile noi', '9 pixuri într-o cutie'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Ein Lehrer hat 32 Stifte. Er kauft neue Schachteln mit je 9 Stiften. Jetzt sind es 86 Stifte. Wie viele Schachteln hat der Lehrer gekauft?',
+        steps: ['Neue Stifte', '9 Stifte in einer Schachtel'],
+        unit: 'Schachteln',
+    },
 };

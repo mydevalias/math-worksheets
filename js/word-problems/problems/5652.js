@@ -26,4 +26,9 @@ export default {
         steps: ['Bananele din ciorchinii mari', 'Bananele din ciorchinii mici', 'Toate bananele'],
         unit: 'banane',
     },
+    de: {
+        text: 'In einer Kiste sind 6 Bündel mit je 8 Bananen und 5 Bündel mit je 7 Bananen. Wie viele Bananen sind in der Kiste?',
+        steps: ['Bananen in den großen Bündeln', 'Bananen in den kleinen Bündeln', 'Alle Bananen'],
+        unit: 'Bananen',
+    },
 };

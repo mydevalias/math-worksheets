@@ -26,4 +26,9 @@ export default {
         steps: ['Mâncate de cerbi', 'Mâncate de veverițe', 'Rămase după animale', 'Luate de oameni', 'Rămase în pădure'],
         unit: 'conuri',
     },
+    de: {
+        text: 'In einem Wald liegen 2000 Tannenzapfen. Rehe fressen 20% davon. Eichhörnchen fressen doppelt so viele wie die Rehe. Leute nehmen 25% vom Rest mit nach Hause. Wie viele Tannenzapfen bleiben im Wald?',
+        steps: ['Von Rehen gefressen', 'Von Eichhörnchen gefressen', 'Nach den Tieren übrig', 'Von Leuten mitgenommen', 'Im Wald übrig'],
+        unit: 'Tannenzapfen',
+    },
 };

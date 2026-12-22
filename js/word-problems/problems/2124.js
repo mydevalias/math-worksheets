@@ -26,4 +26,9 @@ export default {
         steps: ['Creioanele colorate', 'Cărțile', 'Calculatoarele', 'Acestea trei împreună', 'Banii rămași', '10 lei pentru un ghiozdan'],
         unit: 'ghiozdane',
     },
+    de: {
+        text: 'Eine Lehrerin hat 200 Euro. Sie kauft 5 Packungen Wachsstifte, 10 Bücher und 3 Taschenrechner. Jedes davon kostet 5 Euro. Für den Rest kauft sie Taschen für je 10 Euro. Wie viele Taschen kann sie kaufen?',
+        steps: ['Die Wachsstifte', 'Die Bücher', 'Die Taschenrechner', 'Diese drei zusammen', 'Geld, das übrig ist', '10 Euro für eine Tasche'],
+        unit: 'Taschen',
+    },
 };

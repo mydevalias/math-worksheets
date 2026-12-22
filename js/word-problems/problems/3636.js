@@ -26,4 +26,9 @@ export default {
         steps: ['Caietele albastre', 'Banii pe cele roșii', 'Banii pe cele verzi', 'Banii pe cele albastre', 'Un caiet albastru'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max bezahlt 37 Euro für 12 Hefte. 3 sind rot und kosten je 4 Euro. 2 sind grün und kosten je 2 Euro. Alle anderen sind blau. Wie viel kostet ein blaues Heft?',
+        steps: ['Blaue Hefte', 'Geld für die roten', 'Geld für die grünen', 'Geld für die blauen', 'Ein blaues Heft'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul celor două lucruri', 'Banii pe care îi are', 'Banii care îi lipsesc'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo möchte ein Radio für 120 Euro und ein Spiel für 19 Euro. Er hat 55 Euro und sein Vater gibt ihm 20 Euro. Wie viel Geld fehlt ihm noch?',
+        steps: ['Preis von beiden Dingen', 'Geld, das er hat', 'Geld, das noch fehlt'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Șosetele', 'Totul împreună', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam hat 50 Euro. Er kauft 5 Paar Socken für je 2 Euro, einen Ball für 18 Euro und eine kurze Hose für 8 Euro. Wie viel Geld hat er noch?',
+        steps: ['Die Socken', 'Alles zusammen', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

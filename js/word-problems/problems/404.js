@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta lui Tom', 'Vârsta Evei', 'Cele trei vârste împreună', 'Împărțite la 3'],
         unit: 'ani',
     },
+    de: {
+        text: 'Ana ist 28 Jahre alt. Tom ist doppelt so alt wie Ana. Evas Alter ist 3/4 von Anas Alter. Wie alt sind die 3 im Durchschnitt?',
+        steps: ['Toms Alter', 'Evas Alter', 'Alle drei Alter zusammen', 'Durch 3 geteilt'],
+        unit: 'Jahre',
+    },
 };

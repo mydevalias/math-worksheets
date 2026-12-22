@@ -26,4 +26,9 @@ export default {
         steps: ['Greșelile Evei', 'Răspunsurile corecte ale Evei', 'Răspunsurile corecte ale lui Sam', 'Diferența'],
         unit: 'răspunsuri',
     },
+    de: {
+        text: 'Ein Test hat 50 Fragen. Eva macht bei einem Fünftel davon Fehler. Sam macht nur 4 Fehler. Wie viele richtige Antworten hat Sam mehr als Eva?',
+        steps: ['Evas Fehler', 'Evas richtige Antworten', 'Sams richtige Antworten', 'Der Unterschied'],
+        unit: 'Antworten',
+    },
 };

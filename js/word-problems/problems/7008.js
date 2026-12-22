@@ -26,4 +26,9 @@ export default {
         steps: ['Piesele din turn', '7 piese la un etaj'],
         unit: 'etaje',
     },
+    de: {
+        text: 'Mia hat 100 Steine für einen Turm. Jedes Stockwerk braucht 7 Steine. Am Ende bleiben 23 Steine übrig. Wie viele Stockwerke hat der Turm?',
+        steps: ['Steine im Turm', '7 Steine in einem Stockwerk'],
+        unit: 'Stockwerke',
+    },
 };

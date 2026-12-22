@@ -19,8 +19,9 @@ Makes printable arithmetic worksheets, keeps them in the browser, and checks the
    an answer sheet to print, and **Download answers with working (.txt)** one that explains each
    answer step by step (A4 pages, separated by page breaks; a problem's working is never split).
 
-Each test remembers how often its answers were seen (checked, shown, downloaded), so you can tell
-whether the answers were looked at before the child finished.
+The flags in the top right change the language of the whole page, the sheets and the help: English,
+Chinese, Spanish, Hindi, Romanian or German. The choice is remembered in this browser. A test keeps the
+language it was made in.
 
 Tests are kept in this browser only (localStorage): another browser or computer will not find them.
 Numbers go up by one for every new test and are never given twice, even after a test is deleted.
@@ -42,8 +43,8 @@ Numbers go up by one for every new test and are never given twice, even after a 
 - **Number patterns:** `4, 7, 10, 13, 16, a`; harder ones double, halve or change the step.
 - **Converting units:** `3 m 45 cm = ___ cm` for length, mass, capacity and time.
 - **Roman numerals:** `47 = XLVII` and back.
-- **Word problems:** a random problem from a growing set, in English, Chinese, Spanish, Hindi or
-  Romanian. Each one is printed on its own A4 page, with room to work and a line for the answer.
+- **Word problems:** a random problem from a growing set, in English, Chinese, Spanish, Hindi,
+  Romanian or German. Each one is printed on its own A4 page, with room to work and a line for the answer.
 
 ### How the order-of-operations problems are made
 
@@ -81,7 +82,7 @@ step for each sum.
 ## Help for children
 
 `help/` explains the harder types (order of operations, equations, division with remainder, fractions,
-rounding, Roman numerals) in very simple words, in English, Chinese, Spanish, Hindi and Romanian. The page links to
+rounding, Roman numerals) in very simple words, in English, Chinese, Spanish, Hindi, Romanian and German. The page links to
 the right section with **How do I solve these?**. The maths is in `help/topics.js`, shared by all
 languages; the words are in `help/texts/`, one file per language. To add a language, copy `en.js`,
 translate it and list it in `help/texts/index.js`; the tests check that no sentence is missing.
@@ -104,7 +105,8 @@ sheet fits one A4 page, and how tests are numbered, saved and found.
 - `index.html`, `css/style.css`, `js/app.js`: the page.
 - `js/worksheet.js`: makes a test from the settings and turns it into the text file.
 - `js/storage.js`: saves, numbers and finds tests in the browser.
-- `js/language.js`: remembers the language picked for word problems and help.
+- `js/language.js`, `flags/`: the flags, and the language that was picked.
+- `js/texts/`: the words of the page in every language except English, which is in the code itself.
 - `js/word-problems/`: the word problems, one file each, and their index.
 - `js/problem-types/`: one file per problem type, listed in `index.js`;
   `expression-builder.js` builds the order-of-operations problems and equations.

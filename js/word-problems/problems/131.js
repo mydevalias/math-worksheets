@@ -26,4 +26,9 @@ export default {
         steps: ['Scoicile pe care le dă', 'Scoicile rămase', 'Scoicile vândute', 'Scoicile pe care le are acum'],
         unit: 'scoici',
     },
+    de: {
+        text: 'Leo hat 180 Muscheln. Er gibt seinen Freunden 40 Muscheln und seinen Brüdern 30. Dann verkauft er die Hälfte der Muscheln, die übrig sind. Wie viele Muscheln hat er jetzt?',
+        steps: ['Verschenkte Muscheln', 'Muscheln, die übrig sind', 'Verkaufte Muscheln', 'Muscheln, die er jetzt hat'],
+        unit: 'Muscheln',
+    },
 };

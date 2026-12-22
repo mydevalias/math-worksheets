@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe un an acum', 'Banii care lipsesc pe an', 'Împarte-i la 12 luni'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden verkauft jeden Monat Schuhe für 4000 Euro. Er möchte in einem Jahr mit 12 Monaten 60000 Euro erreichen. Für wie viel Euro muss er jeden Monat mehr verkaufen?',
+        steps: ['Geld in einem Jahr jetzt', 'Geld, das für das Jahr fehlt', 'Auf 12 Monate verteilen'],
+        unit: 'Euro',
+    },
 };

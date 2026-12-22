@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele pentru un singur muncitor', 'Munca din primele 5 zile', 'Munca rămasă', 'Muncitorii care rămân', 'Zilele pentru rest', 'Zilele pentru tot zidul'],
         unit: 'zile',
     },
+    de: {
+        text: '6 Arbeiter können eine Mauer in 15 Tagen bauen. Nach 5 Tagen gehen 2 Arbeiter weg. Alle arbeiten gleich schnell. Wie viele Tage dauert die ganze Mauer?',
+        steps: ['Arbeitstage für einen Arbeiter allein', 'Arbeit in den ersten 5 Tagen', 'Arbeit, die übrig ist', 'Arbeiter, die bleiben', 'Tage für den Rest', 'Tage für die ganze Mauer'],
+        unit: 'Tage',
+    },
 };

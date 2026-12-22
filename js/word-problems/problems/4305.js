@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta bunicului', 'Vârsta mamei', 'Vârsta tatălui', 'Anii până când Ana are 25', 'Vârsta tatălui atunci'],
         unit: 'ani',
     },
+    de: {
+        text: 'Ana ist 12 Jahre alt. Ihr Opa ist 7-mal so alt wie Ana. Ihre Mutter ist halb so alt wie ihr Opa. Ihr Vater ist 5 Jahre älter als ihre Mutter. Wie alt ist ihr Vater, wenn Ana 25 ist?',
+        steps: ['Alter des Opas', 'Alter der Mutter', 'Alter des Vaters', 'Jahre, bis Ana 25 ist', 'Alter des Vaters dann'],
+        unit: 'Jahre',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Cartonașele aurii dintr-un pachet', 'Cartonașele aurii din 10 pachete'],
         unit: 'cartonașe',
     },
+    de: {
+        text: 'Max kauft 10 Packungen mit je 20 Karten. In jeder Packung ist ein Viertel der Karten golden. Wie viele goldene Karten bekommt er?',
+        steps: ['Goldene Karten in einer Packung', 'Goldene Karten in 10 Packungen'],
+        unit: 'Karten',
+    },
 };

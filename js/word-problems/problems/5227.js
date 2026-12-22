@@ -26,4 +26,9 @@ export default {
         steps: ['Mesele de 6', 'Mesele de 4', 'Mesele rotunde', 'Toate persoanele'],
         unit: 'persoane',
     },
+    de: {
+        text: 'Ein Festsaal hat 4 Tische für je 6 Leute, 16 Tische für je 4 Leute und 8 runde Tische für je 10 Leute. Wie viele Leute können im Saal sitzen?',
+        steps: ['Tische für 6', 'Tische für 4', 'Runde Tische', 'Alle Leute'],
+        unit: 'Leute',
+    },
 };

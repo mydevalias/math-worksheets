@@ -26,4 +26,9 @@ export default {
         steps: ['Cele din prima zi', 'Cele din a doua zi', 'Cele două zile împreună', 'Sandvișurile rămase'],
         unit: 'sandvișuri',
     },
+    de: {
+        text: 'Ben macht 12 belegte Brote für einen Ausflug. Am ersten Tag isst er die Hälfte davon. Am zweiten Tag isst er 2 weniger als am ersten Tag. Wie viele Brote sind übrig?',
+        steps: ['Am ersten Tag gegessen', 'Am zweiten Tag gegessen', 'Beide Tage zusammen', 'Brote, die übrig sind'],
+        unit: 'Brote',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele Miei', 'Bilele lui Max', 'Diferența'],
         unit: 'bile',
     },
+    de: {
+        text: 'Mia hat 12 Beutel mit je 2 Murmeln. Max hat 2 Beutel mit je 13 Murmeln. Wie viele Murmeln hat Max mehr als Mia?',
+        steps: ['Murmeln von Mia', 'Murmeln von Max', 'Der Unterschied'],
+        unit: 'Murmeln',
+    },
 };

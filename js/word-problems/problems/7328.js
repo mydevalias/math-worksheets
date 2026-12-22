@@ -26,4 +26,9 @@ export default {
         steps: ['Biscuiții mâncați', 'Negresele mâncate', 'Biscuiții rămași', 'Negresele rămase', 'Diferența'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Eva hat 60 Kekse und 10 Brownies. Sie isst 3 Kekse und 1 Brownie am Tag. Wie viele Kekse hat sie nach 7 Tagen mehr als Brownies?',
+        steps: ['Kekse, die sie isst', 'Brownies, die sie isst', 'Kekse, die übrig sind', 'Brownies, die übrig sind', 'Der Unterschied'],
+        unit: 'Kekse',
+    },
 };

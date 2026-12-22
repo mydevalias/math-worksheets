@@ -26,4 +26,9 @@ export default {
         steps: ['Banii strânși de Nina', 'Amândoi împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam spart 1000 Euro für den Urlaub. Nina spart 100 Euro weniger als Sam. Wie viel sparen sie zusammen?',
+        steps: ['Geld, das Nina spart', 'Beide zusammen'],
+        unit: 'Euro',
+    },
 };

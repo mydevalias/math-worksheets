@@ -26,4 +26,9 @@ export default {
         steps: ['Fotografiile șterse prima dată', 'Cele păstrate din primele 800', 'Fotografiile șterse apoi', 'Cele păstrate din următoarele 400', 'Toate fotografiile păstrate'],
         unit: 'fotografii',
     },
+    de: {
+        text: 'Leo macht auf einer Reise 800 Fotos und löscht 70% davon. Dann macht er noch 400 Fotos und löscht 3/5 von diesen. Wie viele Fotos behält er insgesamt?',
+        steps: ['Fotos, die er zuerst löscht', 'Fotos, die er von den ersten 800 behält', 'Fotos, die er später löscht', 'Fotos, die er von den nächsten 400 behält', 'Alle Fotos, die er behält'],
+        unit: 'Fotos',
+    },
 };

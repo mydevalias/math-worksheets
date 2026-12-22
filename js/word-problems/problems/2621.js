@@ -26,4 +26,9 @@ export default {
         steps: ['Jetoanele pentru primul joc', 'Jetoanele pentru al doilea joc', 'Jetoanele folosite în total', 'Jetoanele rămase', 'Jetoanele de la mama', 'Jetoanele de acum'],
         unit: 'jetoane',
     },
+    de: {
+        text: 'Leo hat 36 Spielmünzen. Er nimmt ein Drittel der 36 Münzen für das erste Spiel, ein Viertel der 36 Münzen für das zweite Spiel und 7 Münzen für das dritte Spiel. Dann gibt ihm seine Mutter doppelt so viele Münzen, wie er für das dritte Spiel genommen hat. Wie viele Münzen hat er jetzt?',
+        steps: ['Münzen für das erste Spiel', 'Münzen für das zweite Spiel', 'Münzen, die er insgesamt nimmt', 'Münzen, die übrig sind', 'Münzen von der Mutter', 'Münzen, die er jetzt hat'],
+        unit: 'Münzen',
+    },
 };

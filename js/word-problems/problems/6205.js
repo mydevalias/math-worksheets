@@ -26,4 +26,9 @@ export default {
         steps: ['Meciurile egale', 'Meciurile pe care nu le-a câștigat', 'Scade-le din toate meciurile'],
         unit: 'meciuri',
     },
+    de: {
+        text: 'Eine Mannschaft hat 56 Spiele gespielt. Sie hat 12 Spiele verloren und halb so viele unentschieden gespielt. Alle anderen hat sie gewonnen. Wie viele Spiele hat sie gewonnen?',
+        steps: ['Unentschiedene Spiele', 'Spiele, die sie nicht gewonnen hat', 'Von allen Spielen abziehen'],
+        unit: 'Spiele',
+    },
 };

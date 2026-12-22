@@ -26,4 +26,9 @@ export default {
         steps: ['Jumătate din preț', 'Banii de la cei 4 elevi', 'Toți ceilalți elevi', 'Banii de la ceilalți', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'In einer Klasse sind 25 Schüler. Sie sammeln Geld für einen Ausflug. 4 Schüler bezahlen nur den halben Preis. Alle anderen bezahlen den vollen Preis, je 50 Euro. Wie viel Geld sammelt die Klasse?',
+        steps: ['Der halbe Preis', 'Geld von den 4 Schülern', 'Alle anderen Schüler', 'Geld von den anderen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

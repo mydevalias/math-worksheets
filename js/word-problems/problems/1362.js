@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe hamburgeri', 'Banii pe milkshake-uri', 'Toți banii cheltuiți', 'Adună banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma kauft 8 Hamburger für je 4 Euro und 6 Milchshakes für je 5 Euro. Dann hat sie noch 70 Euro. Wie viel Geld hatte sie am Anfang?',
+        steps: ['Geld für die Hamburger', 'Geld für die Milchshakes', 'Das ganze ausgegebene Geld', 'Das übrige Geld dazu'],
+        unit: 'Euro',
+    },
 };

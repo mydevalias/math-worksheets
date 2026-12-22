@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele de lucru pe săptămână', 'Kilometrii dintr-o săptămână', 'Kilometrii din 4 săptămâni'],
         unit: 'km',
     },
+    de: {
+        text: 'Ein Fahrer fährt an jedem Arbeitstag 140 km. Eine Woche hat 7 Tage, und an 3 davon hat der Fahrer frei. Wie viele Kilometer fährt er in 4 Wochen?',
+        steps: ['Arbeitstage in einer Woche', 'Kilometer in einer Woche', 'Kilometer in 4 Wochen'],
+        unit: 'km',
+    },
 };

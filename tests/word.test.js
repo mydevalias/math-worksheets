@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
-import { generateTest, buildText, buildStepsText, wrapText } from '../js/worksheet.js';
+import { generateTest, buildText, buildStepsText, wrapText, MAX_PROBLEMS } from '../js/worksheet.js';
 import { wordType, loadWordProblem, LANGUAGES } from '../js/problem-types/word.js';
 import { WORD_PROBLEMS } from '../js/word-problems/index.js';
 
@@ -61,31 +61,44 @@ test('the index lists every problem file, once', () => {
     assert.deepEqual(Object.values(WORD_PROBLEMS).flat().sort(byNumber), files.sort(byNumber));
 });
 
+// Every problem of a level, on as many sheets as that takes.
+async function allSheets(settings) {
+    const ids = WORD_PROBLEMS[settings.difficulty];
+    const sheets = [];
+    for (let i = 0; i < ids.length; i += MAX_PROBLEMS) {
+        const waiting = await Promise.all(ids.slice(i, i + MAX_PROBLEMS).map(loadWordProblem));
+        const { test: sheet, error } = generateTest({ ...settings, count: waiting.length }, { waiting });
+        assert.equal(error, undefined);
+        sheets.push(sheet);
+    }
+    return sheets;
+}
+
 for (const code of CODES) {
     test(`word problems in ${code}: one A4 page each, and working that fits`, async () => {
         for (const difficulty of LEVELS) {
-            const count = WORD_PROBLEMS[difficulty].length;
-            const { test: sheet, error } = await makeTest({ type: 'word', count, language: code, difficulty });
-            assert.equal(error, undefined);
-            assert.equal(new Set(sheet.problems.map((p) => p.text)).size, count);
-
-            const pages = buildText(sheet, false).split('\f');
-            assert.equal(pages.length, sheet.problems.length);
-            const plain = (text) => text.replace(/\s+/g, '');
-            pages.forEach((page, i) => {
-                const p = sheet.problems[i];
-                assert.ok(plain(page).includes(plain(p.text)), p.text);
-                assert.ok(page.trimEnd().endsWith('____ ' + p.answerUnit));
-                assert.ok(!plain(page).includes(plain(p.steps[1])), 'the working is on the test');
-            });
-            const working = buildStepsText(sheet).split('\f');
-            for (const p of sheet.problems) {
-                assert.ok(working.some((page) => page.includes(p.steps.at(-1).trim()) && page.includes(p.answerLabel + ' ' + p.answer + ' ' + p.answerUnit)));
-            }
-            for (const page of [...pages, ...working, ...buildText(sheet, true).split('\f')]) {
-                assert.ok(page.trimEnd().split('\n').length <= 60);
-                // Marks on Hindi letters (Mn) take no room of their own.
-                assert.ok(page.split('\n').every((line) => line.replace(/\p{Mn}/gu, '').length <= 80));
+            const sheets = await allSheets({ type: 'word', language: code, difficulty });
+            const texts = sheets.flatMap((sheet) => sheet.problems.map((p) => p.text));
+            assert.equal(new Set(texts).size, WORD_PROBLEMS[difficulty].length, 'a problem is there twice');
+            for (const sheet of sheets) {
+                const pages = buildText(sheet, false).split('\f');
+                assert.equal(pages.length, sheet.problems.length);
+                const plain = (text) => text.replace(/\s+/g, '');
+                pages.forEach((page, i) => {
+                    const p = sheet.problems[i];
+                    assert.ok(plain(page).includes(plain(p.text)), p.text);
+                    assert.ok(page.trimEnd().endsWith('____ ' + p.answerUnit));
+                    assert.ok(!plain(page).includes(plain(p.steps[1])), 'the working is on the test');
+                });
+                const working = buildStepsText(sheet).split('\f');
+                for (const p of sheet.problems) {
+                    assert.ok(working.some((page) => page.includes(p.steps.at(-1).trim()) && page.includes(p.answerLabel + ' ' + p.answer + ' ' + p.answerUnit)));
+                }
+                for (const page of [...pages, ...working, ...buildText(sheet, true).split('\f')]) {
+                    assert.ok(page.trimEnd().split('\n').length <= 60);
+                    // Marks on Hindi letters (Mn) take no room of their own.
+                    assert.ok(page.split('\n').every((line) => line.replace(/\p{Mn}/gu, '').length <= 80));
+                }
             }
         }
     });
@@ -98,7 +111,7 @@ test('word problems are picked at random, and too many are refused', async () =>
         picked.add((await makeTest(settings)).test.problems[0].text);
     }
     assert.ok(picked.size > 10, 'only ' + picked.size + ' different');
-    // Asked directly: a sheet takes at most 200 problems anyway, as many as a level has now.
+    // Asked directly, as a sheet takes at most 200 problems anyway.
     assert.match(wordType.validate({ ...settings, count: WORD_PROBLEMS.easy.length + 1 }), /^There are \d+ easy word problems/);
 });
 

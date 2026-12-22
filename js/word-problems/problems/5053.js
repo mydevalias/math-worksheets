@@ -26,4 +26,9 @@ export default {
         steps: ['Toți elevii', 'Toate răspunsurile'],
         unit: 'răspunsuri',
     },
+    de: {
+        text: 'Ein Lehrer hat 5 Klassen mit je 35 Kindern. Jedes Kind schreibt einen Test mit 10 Antworten. Wie viele Antworten muss der Lehrer lesen?',
+        steps: ['Alle Kinder', 'Alle Antworten'],
+        unit: 'Antworten',
+    },
 };

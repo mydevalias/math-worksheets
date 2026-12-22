@@ -26,4 +26,9 @@ export default {
         steps: ['Gumele Anei', 'Diferența'],
         unit: 'gume',
     },
+    de: {
+        text: 'Sam hat 4 Radiergummis. Ana hat 4-mal so viele wie Sam. Wie viele Radiergummis hat Ana mehr als Sam?',
+        steps: ['Radiergummis von Ana', 'Der Unterschied'],
+        unit: 'Radiergummis',
+    },
 };

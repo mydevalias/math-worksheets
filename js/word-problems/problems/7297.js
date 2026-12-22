@@ -26,4 +26,9 @@ export default {
         steps: ['Toate cărțile', 'Cărțile dintr-o lună'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Eva möchte 120 Sterne sammeln. Für jedes gelesene Buch bekommt sie 3 Sterne. Sie liest 8 Monate lang jeden Monat gleich viele Bücher. Wie viele Bücher liest sie jeden Monat?',
+        steps: ['Alle Bücher', 'Bücher in einem Monat'],
+        unit: 'Bücher',
+    },
 };

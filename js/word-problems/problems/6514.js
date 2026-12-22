@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii prinși', 'Fără peștii care au scăpat'],
         unit: 'pești',
     },
+    de: {
+        text: 'Tom fängt jede Stunde 7 Fische. Er angelt 9 Stunden, aber 15 Fische entkommen. Wie viele Fische hat er am Ende?',
+        steps: ['Gefangene Fische', 'Ohne die entkommenen Fische'],
+        unit: 'Fische',
+    },
 };

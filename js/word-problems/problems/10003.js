@@ -26,4 +26,9 @@ export default {
         steps: ['Cât merge singur primul tren', 'Distanța rămasă între ele', 'Cu cât se apropie într-o oră', 'Orele până la întâlnire', 'Orele de mers ale primului tren', 'Distanța față de primul oraș'],
         unit: 'kilometri',
     },
+    de: {
+        text: 'Zwei Städte sind 500 Kilometer voneinander entfernt. Ein Zug fährt in der ersten Stadt mit 90 Kilometern pro Stunde los. 2 Stunden später fährt ihm aus der zweiten Stadt ein anderer Zug mit 70 Kilometern pro Stunde entgegen. Wie weit von der ersten Stadt treffen sie sich?',
+        steps: ['Strecke, die der erste Zug allein fährt', 'Abstand, der noch bleibt', 'So viel nähern sie sich in einer Stunde', 'Stunden bis zum Treffen', 'Fahrzeit des ersten Zuges in Stunden', 'Entfernung von der ersten Stadt'],
+        unit: 'Kilometer',
+    },
 };

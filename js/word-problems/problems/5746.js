@@ -26,4 +26,9 @@ export default {
         steps: ['O dată, cu odihnă', 'Cele 2 ore în minute', 'De câte ori patinează'],
         unit: 'ori',
     },
+    de: {
+        text: 'Max fährt 10 Minuten Schlittschuh und ruht sich dann 5 Minuten aus. Das wiederholt er 2 Stunden lang. Wie oft fährt er Schlittschuh?',
+        steps: ['Ein Mal mit Pause', 'Die 2 Stunden in Minuten', 'Wie oft er fährt'],
+        unit: 'Mal',
+    },
 };

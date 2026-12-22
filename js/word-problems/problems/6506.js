@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele lui Tom', 'Punctele lui Leo', 'Toate punctele', 'Împărțite la 3'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Ana, Tom und Leo spielen ein Quiz. Ana bekommt 90 Punkte. Tom bekommt 3/5 so viele Punkte wie Ana. Leo bekommt doppelt so viele wie Tom. Wie viele Punkte haben die 3 Kinder im Durchschnitt?',
+        steps: ['Punkte von Tom', 'Punkte von Leo', 'Alle Punkte', 'Durch 3 geteilt'],
+        unit: 'Punkte',
+    },
 };

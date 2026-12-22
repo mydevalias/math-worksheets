@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele pentru primii 60 de litri', 'Litrii rămași', 'Minutele pentru acești litri', 'Toate minutele'],
         unit: 'minute',
     },
+    de: {
+        text: 'In einen Tank passen 90 Liter. Die ersten 60 Liter fließen mit 5 Litern pro Minute hinein, der Rest mit 10 Litern pro Minute. Wie viele Minuten dauert es, bis der Tank voll ist?',
+        steps: ['Minuten für die ersten 60 Liter', 'Liter, die fehlen', 'Minuten für diese Liter', 'Alle Minuten'],
+        unit: 'Minuten',
+    },
 };

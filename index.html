@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Math Worksheet Generator</title>
+    <title>Math worksheet generator</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="css/style.css">
@@ -11,21 +11,22 @@
 </head>
 <body>
 <main>
-    <h1>Math worksheet generator</h1>
+    <div id="languages" class="languages"></div>
+    <h1 data-translate>Math worksheet generator</h1>
 
     <section class="settings">
-        <label class="field"><span class="field-label">Problem type</span> <select id="type"></select></label>
-        <a id="typeHelp" target="_blank">How do I solve these?</a>
+        <label class="field"><span class="field-label" data-translate>Problem type</span> <select id="type"></select></label>
+        <a id="typeHelp" target="_blank" data-translate>How do I solve these?</a>
         <div id="typeFields"></div>
         <div class="examples">
-            <span class="field-label">Examples</span>
+            <span class="field-label" data-translate>Examples</span>
             <ul id="examples"></ul>
-            <button id="moreExamples" type="button">Show other examples</button>
+            <button id="moreExamples" type="button" data-translate>Show other examples</button>
         </div>
         <div class="generate-row">
-            <label class="field"><span class="field-label">Problems</span>
+            <label class="field"><span class="field-label" data-translate>Problems</span>
                 <input id="count" type="number" min="1" max="200" value="30"></label>
-            <button id="generate" class="primary">Generate test</button>
+            <button id="generate" class="primary" data-translate>Generate test</button>
         </div>
     </section>
     <p id="error"></p>
@@ -35,16 +36,15 @@
             <div>
                 <strong id="testTitle"></strong><br>
                 <small id="testMeta"></small><br>
-                <small id="answersSeen" class="answers-seen"></small><br>
                 <small id="answerHint"></small>
-                <a id="testHelp" target="_blank">How do I solve these?</a>
+                <a id="testHelp" target="_blank" data-translate>How do I solve these?</a>
             </div>
             <div class="buttons">
-                <button id="downloadQuestions">Download test (.txt)</button>
-                <button id="downloadAnswers">Download answers (.txt)</button>
-                <button id="downloadSteps">Download answers with working (.txt)</button>
-                <button id="showAnswers">Show answers</button>
-                <button id="check" class="primary">Check answers</button>
+                <button id="downloadQuestions" data-translate>Download test (.txt)</button>
+                <button id="downloadAnswers" data-translate>Download answers (.txt)</button>
+                <button id="downloadSteps" data-translate>Download answers with working (.txt)</button>
+                <button id="showAnswers" data-translate>Show answers</button>
+                <button id="check" class="primary" data-translate>Check answers</button>
             </div>
         </div>
         <p id="score"></p>
@@ -52,10 +52,10 @@
     </section>
 
     <section>
-        <h2>Saved tests</h2>
+        <h2 data-translate>Saved tests</h2>
         <p>
             <input id="findId" placeholder="Test number (e.g. 12) or ID" size="30">
-            <button id="findButton">Open</button>
+            <button id="findButton" data-translate>Open</button>
         </p>
         <ul id="savedList"></ul>
     </section>

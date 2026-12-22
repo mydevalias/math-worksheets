@@ -26,4 +26,9 @@ export default {
         steps: ['Jumătate din banii lui Tom', 'Banii lui Ben', 'Banii lui Leo', 'Ben și Leo împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom hat 40 Euro. Ben hat 4 Euro mehr als die Hälfte von Toms Geld. Leo hat 3-mal so viel wie Ben. Wie viel Geld haben Ben und Leo zusammen?',
+        steps: ['Die Hälfte von Toms Geld', 'Geld von Ben', 'Geld von Leo', 'Ben und Leo zusammen'],
+        unit: 'Euro',
+    },
 };

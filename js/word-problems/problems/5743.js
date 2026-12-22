@@ -26,4 +26,9 @@ export default {
         steps: ['Al doilea băț', 'Al treilea băț', 'Toate bețele împreună'],
         unit: 'centimetri',
     },
+    de: {
+        text: 'Eva hat 3 Stöcke. Der erste ist 3 Zentimeter lang. Der zweite ist doppelt so lang wie der erste. Der dritte ist 1 Zentimeter kürzer als der zweite. Wie lang sind die Stöcke zusammen?',
+        steps: ['Der zweite Stock', 'Der dritte Stock', 'Alle Stöcke zusammen'],
+        unit: 'Zentimeter',
+    },
 };

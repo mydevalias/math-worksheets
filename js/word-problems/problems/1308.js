@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta Anei acum', 'Vârsta lui Ben', 'Vârsta lui Leo', 'De 3 ori vârsta lui Leo', 'Vârsta Evei'],
         unit: 'ani',
     },
+    de: {
+        text: 'In 3 Jahren wird Ana 15 Jahre alt sein. Ben ist halb so alt, wie Ana jetzt ist. Leo ist 4 Jahre älter als Ben. Nimm Leos Alter mal 3 und zieh 4 ab: Das ist Evas Alter. Wie alt ist Eva?',
+        steps: ['Anas Alter jetzt', 'Bens Alter', 'Leos Alter', 'Leos Alter mal 3', 'Evas Alter'],
+        unit: 'Jahre',
+    },
 };

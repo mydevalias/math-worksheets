@@ -26,4 +26,9 @@ export default {
         steps: ['Orele dintr-o săptămână', 'Banii dintr-o săptămână'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom vermietet sein Boot für 20 Euro pro Stunde. Es ist 8 Stunden am Tag vermietet, an 4 Tagen in der Woche. Wie viel Geld bekommt er in einer Woche?',
+        steps: ['Stunden in einer Woche', 'Geld in einer Woche'],
+        unit: 'Euro',
+    },
 };

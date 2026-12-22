@@ -26,4 +26,9 @@ export default {
         steps: ['Bomboanele Ninei', 'Bomboanele lui Ben'],
         unit: 'bomboane',
     },
+    de: {
+        text: 'Emma kauft 6 Bonbons. Nina kauft doppelt so viele wie Emma. Das sind 3-mal so viele, wie Ben kauft. Wie viele Bonbons kauft Ben?',
+        steps: ['Ninas Bonbons', 'Bens Bonbons'],
+        unit: 'Bonbons',
+    },
 };

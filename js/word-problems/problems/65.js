@@ -26,4 +26,9 @@ export default {
         steps: ['20% din 20 de lei', 'Al doilea loc: banii pe oră', 'Primul loc: banii pe săptămână', 'Al doilea loc: orele', 'Al doilea loc: banii pe săptămână', 'Ambele împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam hat zwei Jobs. Im ersten Job verdient er 20 Euro pro Stunde und arbeitet 30 Stunden in der Woche. Im zweiten Job verdient er 20% weniger pro Stunde und arbeitet halb so viele Stunden. Wie viel verdient er in einer Woche?',
+        steps: ['20% von 20 Euro', 'Zweiter Job: Geld für eine Stunde', 'Erster Job: Geld für eine Woche', 'Zweiter Job: Stunden', 'Zweiter Job: Geld für eine Woche', 'Beide Jobs zusammen'],
+        unit: 'Euro',
+    },
 };

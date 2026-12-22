@@ -26,4 +26,9 @@ export default {
         steps: ['Toți metrii', '10 metri într-o bucată'],
         unit: 'bucăți',
     },
+    de: {
+        text: 'Ben hat 3 Rollen Seil mit je 100 Metern. Er schneidet alles in Stücke von 10 Metern. Wie viele Stücke bekommt er?',
+        steps: ['Alle Meter', '10 Meter in einem Stück'],
+        unit: 'Stücke',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Portocalele pentru frate', 'Portocalele rămase', 'Un sfert din ele pentru prieten'],
         unit: 'portocale',
     },
+    de: {
+        text: 'Max hat 12 Orangen. Er gibt ein Drittel davon seinem Bruder. Dann gibt er ein Viertel vom Rest einem Freund. Wie viele Orangen bekommt der Freund?',
+        steps: ['Orangen für den Bruder', 'Orangen, die übrig sind', 'Ein Viertel davon für den Freund'],
+        unit: 'Orangen',
+    },
 };

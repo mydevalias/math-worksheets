@@ -26,4 +26,9 @@ export default {
         steps: ['Metrii pătrați ai celor doi pereți egali', 'Peretele de 5 m', 'Peretele de 4 m', 'Toți pereții', '2 metri pătrați la o cutie'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Mia streicht 4 Wände. Alle Wände sind 2 m hoch. Zwei davon sind 3 m breit, eine ist 5 m breit und eine ist 4 m breit. Eine Dose Farbe reicht für 2 Quadratmeter. Wie viele Dosen braucht sie?',
+        steps: ['Quadratmeter der zwei gleichen Wände', 'Die Wand mit 5 m', 'Die Wand mit 4 m', 'Alle Wände', '2 Quadratmeter für eine Dose'],
+        unit: 'Dosen',
+    },
 };

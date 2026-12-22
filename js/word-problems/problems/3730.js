@@ -26,4 +26,9 @@ export default {
         steps: ['Cântecele de 3 minute', 'Cântecele de 2 minute', 'Toată muzica lui', 'Minutele care lipsesc'],
         unit: 'minute',
     },
+    de: {
+        text: 'Leo möchte Musik für einen Lauf von 100 Minuten. Er hat 10 Lieder zu je 3 Minuten und 15 Lieder zu je 2 Minuten. Wie viele Minuten Musik braucht er noch?',
+        steps: ['Die Lieder zu 3 Minuten', 'Die Lieder zu 2 Minuten', 'Seine ganze Musik', 'Minuten, die fehlen'],
+        unit: 'Minuten',
+    },
 };

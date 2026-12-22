@@ -26,4 +26,9 @@ export default {
         steps: ['Cel mare într-o săptămână', 'Cel mic într-o săptămână', 'Amândoi într-o săptămână', 'Amândoi în 4 săptămâni', '30 de bastonașe într-un pachet'],
         unit: 'pachete',
     },
+    de: {
+        text: 'Zwei Kinder nehmen an 5 Tagen in der Woche Käsestangen mit in die Schule. Das ältere Kind nimmt 2 Stangen am Tag und das jüngere nimmt 1. Eine Packung hat 30 Stangen. Wie viele Packungen brauchen sie für 4 Wochen?',
+        steps: ['Älteres Kind in einer Woche', 'Jüngeres Kind in einer Woche', 'Beide in einer Woche', 'Beide in 4 Wochen', '30 Stangen in einer Packung'],
+        unit: 'Packungen',
+    },
 };

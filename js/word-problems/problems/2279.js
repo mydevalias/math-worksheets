@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele dintr-o zi', 'Banii pe plimbările lungi', 'Minutele plimbărilor lungi', 'Minutele rămase', 'Câinii cu plimbare scurtă', 'Banii pe plimbările scurte', 'Banii dintr-o zi', 'Banii din 5 zile'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo führt 4 Stunden am Tag Hunde aus, immer 3 Hunde auf einmal. Ein Spaziergang von 30 Minuten kostet 15 Euro für jeden Hund. Ein Spaziergang von 60 Minuten kostet 20 Euro für jeden Hund. Jeden Tag machen 6 Hunde den langen Spaziergang und alle anderen den kurzen. Wie viel Geld bekommt er in 5 Tagen?',
+        steps: ['Minuten am Tag', 'Geld für die langen Spaziergänge', 'Minuten für die langen Spaziergänge', 'Minuten, die übrig sind', 'Hunde auf kurzen Spaziergängen', 'Geld für die kurzen Spaziergänge', 'Geld an einem Tag', 'Geld in 5 Tagen'],
+        unit: 'Euro',
+    },
 };

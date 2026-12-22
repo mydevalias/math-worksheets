@@ -26,4 +26,9 @@ export default {
         steps: ['Peștele din săptămâna următoare', 'Ambele săptămâni împreună'],
         unit: 'kilograme',
     },
+    de: {
+        text: 'Ein Laden verkauft diese Woche 50 Kilogramm Fisch. Nächste Woche verkauft er 3-mal so viel. Wie viele Kilogramm sind das in beiden Wochen?',
+        steps: ['Fisch in der nächsten Woche', 'Beide Wochen zusammen'],
+        unit: 'Kilogramm',
+    },
 };

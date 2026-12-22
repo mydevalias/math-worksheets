@@ -26,4 +26,9 @@ export default {
         steps: ['Baloanele negre', 'Toate baloanele', 'Împarte-le la 10 școli'],
         unit: 'baloane',
     },
+    de: {
+        text: 'Es gibt 3414 gelbe Luftballons. Es gibt 1762 mehr schwarze als gelbe Luftballons. Alle Luftballons werden gerecht auf 10 Schulen verteilt. Wie viele Luftballons bekommt jede Schule?',
+        steps: ['Schwarze Luftballons', 'Alle Luftballons', 'Auf 10 Schulen verteilen'],
+        unit: 'Luftballons',
+    },
 };

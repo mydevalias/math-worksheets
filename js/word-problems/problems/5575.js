@@ -26,4 +26,9 @@ export default {
         steps: ['Orele de luni până vineri', 'Orele dintr-o săptămână', 'Orele din 3 săptămâni'],
         unit: 'ore',
     },
+    de: {
+        text: 'Mia trainiert von Montag bis Freitag 3 Stunden am Tag Fußball und am Samstag 5 Stunden. Am Sonntag macht sie Pause. Wie viele Stunden trainiert sie in 3 Wochen?',
+        steps: ['Stunden von Montag bis Freitag', 'Stunden in einer Woche', 'Stunden in 3 Wochen'],
+        unit: 'Stunden',
+    },
 };

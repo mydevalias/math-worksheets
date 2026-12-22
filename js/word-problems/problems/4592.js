@@ -26,4 +26,9 @@ export default {
         steps: ['Toate dozele', 'Jumătate din persoane', 'Dozele acestei jumătăți', 'Dozele celor 2 persoane', 'Dozele băute în total', 'Dozele rămase'],
         unit: 'doze',
     },
+    de: {
+        text: 'Mia kauft 3 Kisten mit je 12 Dosen Saft. Zu ihrem Fest kommen 6 Leute. Die Hälfte davon trinkt je 3 Dosen, 2 Leute trinken je 4 Dosen und einer trinkt 5 Dosen. Wie viele Dosen sind übrig?',
+        steps: ['Alle Dosen', 'Die Hälfte der Leute', 'Dosen für diese Hälfte', 'Dosen für die 2 Leute', 'Dosen, die sie insgesamt trinken', 'Dosen, die übrig sind'],
+        unit: 'Dosen',
+    },
 };

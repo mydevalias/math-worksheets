@@ -26,4 +26,9 @@ export default {
         steps: ['Biletele de dimineață', 'Biletele de seară', 'Biletele speciale', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Kino verkauft 200 Morgenkarten für je 5 Euro, 300 Abendkarten für je 12 Euro und 100 Sonderkarten für je 20 Euro. Wie viel Geld bekommt es?',
+        steps: ['Morgenkarten', 'Abendkarten', 'Sonderkarten', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

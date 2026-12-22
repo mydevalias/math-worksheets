@@ -26,4 +26,9 @@ export default {
         steps: ['Sălile cu 30 de bănci', 'Sălile cu 25 de bănci', 'Elevii din primele săli', 'Elevii din celelalte săli', 'Toți elevii'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Eine Schule hat 15 Klassenzimmer. Ein Drittel der Zimmer hat je 30 Tische. Die anderen Zimmer haben je 25 Tische. An jedem Tisch sitzt ein Schüler. Wie viele Schüler kann die Schule aufnehmen?',
+        steps: ['Zimmer mit 30 Tischen', 'Zimmer mit 25 Tischen', 'Schüler in den ersten Zimmern', 'Schüler in den anderen Zimmern', 'Alle Schüler'],
+        unit: 'Schüler',
+    },
 };

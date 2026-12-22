@@ -26,4 +26,9 @@ export default {
         steps: ['Alergătorii care cad', 'Alergătorii rămași în cursă', 'Alergătorii însetați', 'Cei însetați care se opresc', 'Alergătorii care termină'],
         unit: 'alergători',
     },
+    de: {
+        text: '80 Läufer starten bei einem Rennen. Ein Viertel davon stürzt und hört auf. Von den anderen bekommen zwei Drittel großen Durst, und ein Fünftel dieser durstigen Läufer hört auch auf. Wie viele Läufer kommen ins Ziel?',
+        steps: ['Läufer, die stürzen', 'Läufer, die noch im Rennen sind', 'Durstige Läufer', 'Durstige Läufer, die aufhören', 'Läufer im Ziel'],
+        unit: 'Läufer',
+    },
 };

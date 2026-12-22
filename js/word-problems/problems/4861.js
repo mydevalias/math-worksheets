@@ -26,4 +26,9 @@ export default {
         steps: ['Orele celor 3 mașini', 'Orele tuturor mașinilor', 'Kilogramele de sârmă', 'Banii pe sârmă'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Fabrik hat 3 Maschinen, die 23 Stunden am Tag laufen, und eine vierte Maschine, die 12 Stunden am Tag läuft. Jede Maschine macht 2 kg Draht pro Stunde. Die Fabrik verkauft 1 kg für 50 Euro. Wie viel Geld bekommt sie an einem Tag?',
+        steps: ['Stunden der 3 Maschinen', 'Stunden aller Maschinen', 'Kilogramm Draht', 'Geld für den Draht'],
+        unit: 'Euro',
+    },
 };

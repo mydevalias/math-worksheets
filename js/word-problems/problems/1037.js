@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile lui Ben', 'Pixurile Anei'],
         unit: 'pixuri',
     },
+    de: {
+        text: 'Max hat 60 Stifte. Ben hat ein Drittel so viele wie Max. Ana hat doppelt so viele wie Ben. Wie viele Stifte hat Ana?',
+        steps: ['Bens Stifte', 'Anas Stifte'],
+        unit: 'Stifte',
+    },
 };

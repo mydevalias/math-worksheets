@@ -26,4 +26,9 @@ export default {
         steps: ['Toate biletele', 'Biletele primei clase', 'Biletele rămase atunci', 'Biletele clasei a doua', 'Biletele rămase la sfârșit'],
         unit: 'bilete',
     },
+    de: {
+        text: 'Eine Schule hat 30 Rollen mit je 100 Losen. Die erste Klasse kauft 30% der Lose. Die zweite Klasse kauft 50% vom Rest. Die dritte Klasse kauft 100 Lose. Wie viele Lose sind übrig?',
+        steps: ['Alle Lose', 'Lose für die erste Klasse', 'Lose, die dann übrig sind', 'Lose für die zweite Klasse', 'Lose, die am Ende übrig sind'],
+        unit: 'Lose',
+    },
 };

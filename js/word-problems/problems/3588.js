@@ -26,4 +26,9 @@ export default {
         steps: ['Copiii care dansează', 'Cei fără pălărie'],
         unit: 'copii',
     },
+    de: {
+        text: 'Auf einem Schulfest sind 140 Kinder. Ein Viertel davon tanzt. 25 der tanzenden Kinder tragen einen Hut. Wie viele tanzende Kinder tragen keinen Hut?',
+        steps: ['Kinder, die tanzen', 'Tanzende Kinder ohne Hut'],
+        unit: 'Kinder',
+    },
 };

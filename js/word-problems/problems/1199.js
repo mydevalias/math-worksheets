@@ -26,4 +26,9 @@ export default {
         steps: ['Banii cheltuiți', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom hat 200 Euro und gibt 4/5 davon aus. Wie viel Geld bleibt ihm?',
+        steps: ['Geld, das er ausgibt', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

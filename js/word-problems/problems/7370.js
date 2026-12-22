@@ -26,4 +26,9 @@ export default {
         steps: ['Marți și miercuri', 'Morcovii de joi'],
         unit: 'morcovi',
     },
+    de: {
+        text: 'Ein Hase frisst am Dienstag 4 Möhren und am Mittwoch 6. Von Dienstag bis Donnerstag frisst er insgesamt 15. Wie viele frisst er am Donnerstag?',
+        steps: ['Dienstag und Mittwoch', 'Möhren am Donnerstag'],
+        unit: 'Möhren',
+    },
 };

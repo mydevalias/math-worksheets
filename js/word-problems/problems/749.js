@@ -26,4 +26,9 @@ export default {
         steps: ['Șapca și geanta', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva hat 80 Euro. Sie kauft eine Mütze für 23 Euro und eine Tasche für 48 Euro. Wie viel Geld bleibt ihr?',
+        steps: ['Mütze und Tasche', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Primele 3 ore', 'Următoarele 2 ore', 'Ultimele 4 ore', 'Banii dintr-o zi', 'Banii din 5 zile'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo arbeitet jeden Tag 3 Stunden für 7 Euro pro Stunde, dann 2 Stunden für 10 Euro pro Stunde und dann 4 Stunden für 12 Euro pro Stunde. Wie viel Geld verdient er in 5 Tagen?',
+        steps: ['Die ersten 3 Stunden', 'Die nächsten 2 Stunden', 'Die letzten 4 Stunden', 'Geld an einem Tag', 'Geld in 5 Tagen'],
+        unit: 'Euro',
+    },
 };

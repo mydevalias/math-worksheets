@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile și creioanele împreună', 'Pixurile sunt 2 părți, creioanele 1 parte', 'O parte sunt creioanele'],
         unit: 'creioane',
     },
+    de: {
+        text: 'Tom hat 13 Dinge in seinem Mäppchen: 1 Radiergummi, einige Bleistifte und doppelt so viele Kugelschreiber wie Bleistifte. Wie viele Bleistifte sind es?',
+        steps: ['Kugelschreiber und Bleistifte zusammen', 'Kugelschreiber sind 2 Teile, Bleistifte 1 Teil', 'Ein Teil sind die Bleistifte'],
+        unit: 'Bleistifte',
+    },
 };

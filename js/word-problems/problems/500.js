@@ -26,4 +26,9 @@ export default {
         steps: ['Banii magazinului mic', 'Ambele magazine împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein großer Laden nimmt an einem Tag 1956 Euro ein. Ein kleiner Laden nimmt halb so viel ein. Wie viel nehmen beide Läden zusammen ein?',
+        steps: ['Geld des kleinen Ladens', 'Beide Läden zusammen'],
+        unit: 'Euro',
+    },
 };

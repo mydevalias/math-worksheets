@@ -26,4 +26,9 @@ export default {
         steps: ['Elevii din următorii 9 ani', 'Toți elevii'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Im ersten Jahr hat ein Lehrer 40 Kinder. In jedem der nächsten 9 Jahre hat er 50 neue Kinder. Wie viele Kinder sind das insgesamt?',
+        steps: ['Kinder in den nächsten 9 Jahren', 'Alle Kinder'],
+        unit: 'Kinder',
+    },
 };

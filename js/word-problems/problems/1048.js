@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta Anei', 'Vârsta mamei'],
         unit: 'ani',
     },
+    de: {
+        text: 'Ein Opa ist 92 Jahre alt. Er ist 4-mal so alt wie Ana. Anas Mutter ist doppelt so alt wie Ana. Wie alt ist die Mutter?',
+        steps: ['Anas Alter', 'Alter der Mutter'],
+        unit: 'Jahre',
+    },
 };

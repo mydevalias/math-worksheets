@@ -26,4 +26,9 @@ export default {
         steps: ['Partidele câștigate de Mia cu Tom', 'Partidele jucate cu Eva', '75% din ele: câștigate de Eva', 'Partidele câștigate de Mia cu Eva', 'Toate partidele câștigate de Mia'],
         unit: 'partide',
     },
+    de: {
+        text: 'Mia spielt Brettspiele. Sie hat 10 Spiele gegen Tom gespielt, und Tom hat nur 1 davon gewonnen. Gegen Eva hat sie doppelt so viele Spiele gespielt, und Eva hat 75% davon gewonnen. Kein Spiel ging unentschieden aus. Wie viele Spiele hat Mia insgesamt gewonnen?',
+        steps: ['Spiele, die Mia gegen Tom gewonnen hat', 'Spiele gegen Eva', '75% davon: Spiele, die Eva gewonnen hat', 'Spiele, die Mia gegen Eva gewonnen hat', 'Alle Spiele, die Mia gewonnen hat'],
+        unit: 'Spiele',
+    },
 };

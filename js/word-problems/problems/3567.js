@@ -26,4 +26,9 @@ export default {
         steps: ['Elevii care aduc prânzul', 'Elevii care mănâncă', 'Elevii care nu mănâncă'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Bei einem Klassenausflug sind 60 Schüler. 10 Schüler kaufen ihr Mittagessen. 3-mal so viele bringen ihr Essen von zu Hause mit. Die anderen essen kein Mittagessen. Wie viele Schüler essen kein Mittagessen?',
+        steps: ['Schüler, die Essen mitbringen', 'Schüler, die essen', 'Schüler, die nicht essen'],
+        unit: 'Schüler',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Monedele lui Tom', 'Monedele lui Ben', 'Toți trei împreună'],
         unit: 'monede',
     },
+    de: {
+        text: 'Eva hat 56 Münzen. Tom hat 16 Münzen mehr als Eva. Ben hat 5 Münzen mehr als Tom. Wie viele Münzen haben die drei insgesamt?',
+        steps: ['Münzen von Tom', 'Münzen von Ben', 'Alle drei zusammen'],
+        unit: 'Münzen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['50% din 20 de minute', 'Minutele ca să facă un film', 'Filmele din 4 săptămâni', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Leo macht kurze Filme. Jeder Film dauert 20 Minuten, aber ihn zu machen dauert 50% länger. Er macht 5 Filme in der Woche. Wie viele Stunden Arbeit braucht er für 4 Wochen?',
+        steps: ['50% von 20 Minuten', 'Minuten, um einen Film zu machen', 'Filme in 4 Wochen', 'Alle Minuten', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

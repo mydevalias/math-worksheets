@@ -1,5 +1,4 @@
 export default {
-    language: 'English',
     pageTitle: 'How to solve it',
     back: 'Back to the worksheets',
     signs: 'On our sheets, x means "times" and : means "divided by".',

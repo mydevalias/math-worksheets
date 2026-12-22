@@ -26,4 +26,9 @@ export default {
         steps: ['Biletele', 'Bacșișul: 30%', 'Cina cu bacșiș', 'Mașina', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam bezahlt einen Abend in der Stadt. Er kauft 2 Karten für je 100 Euro. Das Essen kostet 120 Euro, und er gibt 30% Trinkgeld dazu. Er mietet auch ein Auto für 6 Stunden zu 80 Euro pro Stunde. Wie viel bezahlt er insgesamt?',
+        steps: ['Die Karten', 'Das Trinkgeld: 30%', 'Essen mit Trinkgeld', 'Das Auto', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

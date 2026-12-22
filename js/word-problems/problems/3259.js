@@ -26,4 +26,9 @@ export default {
         steps: ['Vândute luni', 'Rămase după luni', 'Vândute marți; tot atâtea rămân', 'Vândute miercuri', 'Rămase la sfârșit'],
         unit: 'chifle',
     },
+    de: {
+        text: 'Ein Bäcker backt 600 Brötchen. Am Montag verkauft der Laden 2/5 davon. Am Dienstag verkauft er die Hälfte vom Rest. Am Mittwoch verkauft er 3/4 von dem, was noch da ist. Wie viele Brötchen sind am Ende übrig?',
+        steps: ['Am Montag verkauft', 'Nach dem Montag übrig', 'Am Dienstag verkauft; genauso viele bleiben', 'Am Mittwoch verkauft', 'Am Ende übrig'],
+        unit: 'Brötchen',
+    },
 };

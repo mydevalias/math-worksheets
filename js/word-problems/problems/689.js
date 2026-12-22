@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii eliberați', 'Peștii păstrați'],
         unit: 'pești',
     },
+    de: {
+        text: 'Ben fängt 180 kleine Fische. 75% davon lässt er wieder frei. Wie viele Fische behält er?',
+        steps: ['Fische, die er freilässt', 'Fische, die er behält'],
+        unit: 'Fische',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Notele din 8 minute', 'Grupele de 40 de note', '3 greșeli la fiecare grupă'],
         unit: 'greșeli',
     },
+    de: {
+        text: 'Nina lernt Klavier. Sie spielt 60 Töne pro Minute und macht bei je 40 Tönen 3 Fehler. Wie viele Fehler macht sie in 8 Minuten?',
+        steps: ['Töne in 8 Minuten', 'Gruppen mit 40 Tönen', '3 Fehler in jeder Gruppe'],
+        unit: 'Fehler',
+    },
 };

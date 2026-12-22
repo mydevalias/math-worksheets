@@ -26,4 +26,9 @@ export default {
         steps: ['Baloanele Anei', 'Baloanele lui Tom la început', 'Baloanele rămase lui Tom', 'Amândoi împreună'],
         unit: 'baloane',
     },
+    de: {
+        text: 'Ana hat 12 Luftballons und bekommt noch 8. Tom hat 6 Luftballons und bekommt noch 24, aber dann platzt die Hälfte seiner Luftballons. Wie viele Luftballons haben sie zusammen?',
+        steps: ['Luftballons von Ana', 'Luftballons von Tom am Anfang', 'Toms Luftballons, die übrig sind', 'Beide zusammen'],
+        unit: 'Luftballons',
+    },
 };

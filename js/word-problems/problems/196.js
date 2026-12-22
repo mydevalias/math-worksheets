@@ -26,4 +26,9 @@ export default {
         steps: ['Băuturile', 'Pizzele', 'Totul împreună', 'Restul primit'],
         unit: 'lei',
     },
+    de: {
+        text: 'Mia kauft 5 Kisten Getränke für je 6 Euro und 10 Pizzen für je 14 Euro. Sie bezahlt mit 200 Euro. Wie viel Geld bekommt sie zurück?',
+        steps: ['Die Getränke', 'Die Pizzen', 'Alles zusammen', 'Geld, das sie zurückbekommt'],
+        unit: 'Euro',
+    },
 };

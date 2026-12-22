@@ -26,4 +26,9 @@ export default {
         steps: ['O săptămână bună', '5 săptămâni bune', '3 săptămâni slabe', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'In einer schlechten Woche verkauft ein Laden Waren für 800 Euro. Das ist die Hälfte von dem, was er in einer guten Woche verkauft. Wie viel Geld bekommt er in 5 guten und 3 schlechten Wochen?',
+        steps: ['Eine gute Woche', '5 gute Wochen', '3 schlechte Wochen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

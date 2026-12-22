@@ -26,4 +26,9 @@ export default {
         steps: ['Elevii care fac cel puțin un sport', 'Cele două grupe adunate', 'Elevii care le fac pe amândouă', 'Elevii care joacă doar fotbal'],
         unit: 'elevi',
     },
+    de: {
+        text: 'In einer Klasse sind 40 Kinder. 24 spielen Fußball, 19 schwimmen und 5 machen keins von beiden. Einige machen beides. Wie viele Kinder spielen Fußball, aber schwimmen nicht?',
+        steps: ['Kinder, die mindestens einen Sport machen', 'Beide Gruppen zusammengezählt', 'Kinder, die beides machen', 'Kinder, die nur Fußball spielen'],
+        unit: 'Kinder',
+    },
 };

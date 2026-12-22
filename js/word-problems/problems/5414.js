@@ -26,4 +26,9 @@ export default {
         steps: ['Cireșele dintr-un minut', 'Minutele pentru 72 de cireșe'],
         unit: 'minute',
     },
+    de: {
+        text: 'Ben pflückt 56 Kirschen in 7 Minuten. Wie viele Minuten braucht er für 72 Kirschen, wenn er gleich schnell pflückt?',
+        steps: ['Kirschen in einer Minute', 'Minuten für 72 Kirschen'],
+        unit: 'Minuten',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toți elevii', 'Adulții pentru o clasă', 'Toți adulții', 'Toate persoanele', '72 de persoane într-un autobuz'],
         unit: 'autobuze',
     },
+    de: {
+        text: '3 Jahrgänge fahren in den Zoo: 109, 115 und 118 Schüler. Mit jedem Jahrgang fahren 4 Lehrer und 2 Eltern mit. Ein Bus hat 72 Plätze. Wie viele Busse brauchen sie?',
+        steps: ['Alle Schüler', 'Erwachsene für einen Jahrgang', 'Alle Erwachsenen', 'Alle Leute', '72 Leute in einem Bus'],
+        unit: 'Busse',
+    },
 };

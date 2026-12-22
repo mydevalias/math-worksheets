@@ -26,4 +26,9 @@ export default {
         steps: ['Pietrele lui Max', 'Pietrele lui Tom', 'Diferența'],
         unit: 'pietre',
     },
+    de: {
+        text: 'Leo findet 80 Steine. Max findet 14 weniger als Leo. Tom findet 20 mehr als Max. Wie viele Steine findet Tom mehr als Leo?',
+        steps: ['Steine von Max', 'Steine von Tom', 'Der Unterschied'],
+        unit: 'Steine',
+    },
 };

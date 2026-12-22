@@ -26,4 +26,9 @@ export default {
         steps: ['Cuvintele Evei', 'Amândouă împreună', 'După ce au șters 20', 'Cuvintele noi', 'Cuvintele pe care le au acum', 'Cuvintele care lipsesc'],
         unit: 'cuvinte',
     },
+    de: {
+        text: 'Ana und Eva schreiben zusammen eine Geschichte mit 1000 Wörtern. Ana schreibt 400 Wörter. Eva schreibt 150 Wörter mehr als Ana. Dann streichen sie 20 Wörter und schreiben doppelt so viele neue dazu, wie sie gestrichen haben. Wie viele Wörter fehlen noch?',
+        steps: ['Wörter von Eva', 'Beide zusammen', 'Nachdem sie 20 Wörter gestrichen haben', 'Neue Wörter', 'Wörter, die sie jetzt haben', 'Wörter, die fehlen'],
+        unit: 'Wörter',
+    },
 };

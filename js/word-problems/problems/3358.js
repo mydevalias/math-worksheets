@@ -26,4 +26,9 @@ export default {
         steps: ['Mingile rămase', 'Împărțite în 5 cutii'],
         unit: 'mingi',
     },
+    de: {
+        text: 'Leo hat 100 Tennisbälle. Er verschenkt die Hälfte. Die anderen legt er in 5 Kisten, in jede gleich viele. Wie viele Bälle sind in einer Kiste?',
+        steps: ['Bälle, die er noch hat', 'Auf 5 Kisten verteilt'],
+        unit: 'Bälle',
+    },
 };

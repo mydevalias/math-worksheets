@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pentru o plăcintă', 'Banii pentru 9 plăcinte'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden verkauft Kuchen für 5 Euro pro Stück. Jeder Kuchen wird in 4 Stücke geschnitten. Wie viel Geld bekommt der Laden für 9 ganze Kuchen?',
+        steps: ['Geld für einen Kuchen', 'Geld für 9 Kuchen'],
+        unit: 'Euro',
+    },
 };

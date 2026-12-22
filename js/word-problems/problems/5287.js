@@ -26,4 +26,9 @@ export default {
         steps: ['Buchetele albe', 'Buchetele roșii', 'Toate buchetele'],
         unit: 'buchete',
     },
+    de: {
+        text: 'Ein Laden hat 75 weiße und 90 rote Blumen. Er macht Sträuße mit je 5 weißen Blumen und Sträuße mit je 5 roten. Wie viele Sträuße macht er insgesamt?',
+        steps: ['Weiße Sträuße', 'Rote Sträuße', 'Alle Sträuße'],
+        unit: 'Sträuße',
+    },
 };

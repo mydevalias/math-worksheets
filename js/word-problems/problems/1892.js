@@ -26,4 +26,9 @@ export default {
         steps: ['Câte mai are', 'Câte avea la început'],
         unit: 'abțibilduri',
     },
+    de: {
+        text: 'Nina schenkt ihren Freunden 100 Sticker. Sie hat noch 5 Bögen mit je 10 Stickern. Wie viele Sticker hatte sie am Anfang?',
+        steps: ['Sticker, die sie noch hat', 'Sticker am Anfang'],
+        unit: 'Sticker',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile Anei', 'Cărțile lui Leo', 'Toți trei împreună'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Ben hat 20 Bücher. Ana hat doppelt so viele Bücher wie Ben. Leo fehlen 3 Bücher, um so viele wie Ana zu haben. Wie viele Bücher haben die drei insgesamt?',
+        steps: ['Bücher von Ana', 'Bücher von Leo', 'Alle drei zusammen'],
+        unit: 'Bücher',
+    },
 };

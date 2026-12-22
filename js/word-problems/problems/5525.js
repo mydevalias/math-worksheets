@@ -26,4 +26,9 @@ export default {
         steps: ['Toate telefoanele', 'Banii pe telefoane', 'Toate calculatoarele', 'Banii pe calculatoare', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam bekommt 10 Euro, wenn er ein Handy repariert, und 20 Euro, wenn er einen Computer repariert. Er repariert am Montag 3 Handys, am Dienstag 5 Handys, am Mittwoch 2 Computer und am Donnerstag 4 Computer. Wie viel Geld bekommt er insgesamt?',
+        steps: ['Alle Handys', 'Geld für die Handys', 'Alle Computer', 'Geld für die Computer', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

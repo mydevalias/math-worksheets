@@ -26,4 +26,9 @@ export default {
         steps: ['Pungile pentru o dată', 'De câte ori pe zi', 'Pungile pe zi', 'Zilele din 2 săptămâni', 'Pungile din 2 săptămâni'],
         unit: 'pungi',
     },
+    de: {
+        text: 'Eine Maschine im Zoo gibt einem Nilpferd Tag und Nacht alle 6 Stunden 1000 Gramm Futter. Ein Tag hat 24 Stunden und eine Woche 7 Tage. Ein Sack hat 500 Gramm. Wie viele Säcke braucht man für 2 Wochen?',
+        steps: ['Säcke für ein Mal', 'Wie oft am Tag', 'Säcke am Tag', 'Tage in 2 Wochen', 'Säcke in 2 Wochen'],
+        unit: 'Säcke',
+    },
 };

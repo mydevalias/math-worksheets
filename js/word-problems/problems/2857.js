@@ -26,4 +26,9 @@ export default {
         steps: ['Drumul', 'Controlul bagajelor', 'Timpul în avion', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Eva wartet 10 Minuten auf ein Taxi. Die Fahrt zum Flughafen dauert 5-mal so lange. Dann wartet sie 15 Minuten am Schalter und 3-mal so lange an der Taschenkontrolle. Sie wartet 20 Minuten auf das Flugzeug und sitzt doppelt so lange darin, bevor es fliegt. Wie viele Stunden sind das insgesamt?',
+        steps: ['Die Fahrt', 'Die Taschenkontrolle', 'Zeit im Flugzeug', 'Alle Minuten', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

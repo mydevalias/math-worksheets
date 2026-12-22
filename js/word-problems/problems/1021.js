@@ -26,4 +26,9 @@ export default {
         steps: ['Diferența într-un minut', 'Diferența în 5 minute'],
         unit: 'cuvinte',
     },
+    de: {
+        text: 'Leo schreibt mit der rechten Hand 10 Wörter pro Minute und mit der linken 7. Wie viele Wörter schreibt er in 5 Minuten mit der rechten Hand mehr?',
+        steps: ['Unterschied in einer Minute', 'Unterschied in 5 Minuten'],
+        unit: 'Wörter',
+    },
 };

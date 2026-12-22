@@ -3,8 +3,9 @@
 import { TOPICS } from './topics.js';
 import { TEXTS } from './texts/index.js';
 import { findType } from '../js/problem-types/index.js';
-import { question } from '../js/worksheet.js';
-import { firstLanguage, rememberLanguage } from '../js/language.js';
+import { question, translateProblem } from '../js/worksheet.js';
+import { translate } from '../js/texts/index.js';
+import { firstLanguage, showFlags } from '../js/language.js';
 
 function element(tag, className, text) {
     const el = document.createElement(tag);
@@ -19,7 +20,7 @@ function element(tag, className, text) {
 
 function makeExample(example, sentences) {
     const box = element('div', 'example');
-    box.appendChild(element('div', 'math', example.problem));
+    box.appendChild(element('div', 'math', translate(example.problem, document.documentElement.lang)));
     const list = element('ol');
     example.lines.forEach((line, i) => {
         const item = element('li');
@@ -40,9 +41,10 @@ function makeTryIt(topic, text) {
 
     function newProblem() {
         const problem = findType(topic.id).makeProblem(topic.tryIt, {});
-        const working = topic.working ? topic.working(problem) : problem.steps;
-        problemLine.textContent = question(problem) + ' ?';
-        solution.textContent = [...working, question(problem) + ' ' + problem.answer].join('\n');
+        const translated = translateProblem(problem, document.documentElement.lang);
+        const working = topic.working ? topic.working(problem) : translated.steps;
+        problemLine.textContent = question(translated) + ' ?';
+        solution.textContent = [...working, question(translated) + ' ' + problem.answer].join('\n');
         solution.hidden = true;
     }
     showButton.onclick = () => {
@@ -77,17 +79,7 @@ function show(code) {
     document.getElementById('back').textContent = '← ' + text.back;
     document.getElementById('signs').textContent = text.signs;
 
-    const languages = Object.entries(TEXTS).map(([other, { language }]) => {
-        const button = element('button', '', language);
-        button.lang = other;
-        button.setAttribute('aria-pressed', String(other === code));
-        button.onclick = () => {
-            rememberLanguage(other);
-            show(other);
-        };
-        return button;
-    });
-    document.getElementById('languages').replaceChildren(...languages);
+    showFlags(document.getElementById('languages'), code, show);
 
     const links = TOPICS.map((topic) => {
         const link = element('a', '', text.topics[topic.id].title);
@@ -98,7 +90,7 @@ function show(code) {
     document.getElementById('topics').replaceChildren(...TOPICS.map((topic) => makeTopic(topic, text)));
 }
 
-show(firstLanguage(Object.keys(TEXTS)));
+show(firstLanguage());
 // The sections did not exist yet when the browser looked for the linked one.
 const linked = document.getElementById(location.hash.slice(1));
 if (linked) {

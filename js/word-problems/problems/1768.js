@@ -26,4 +26,9 @@ export default {
         steps: ['Rândurile de mentă și busuioc', 'Rândurile de salată', 'Plantele de salată'],
         unit: 'plante',
     },
+    de: {
+        text: 'Ein Garten hat 20 Reihen mit je 10 Pflanzen. In den ersten 3 Reihen wächst Minze und in den letzten 2 Reihen Basilikum. In allen anderen wächst Salat. Wie viele Salatpflanzen gibt es?',
+        steps: ['Reihen mit Minze und Basilikum', 'Reihen mit Salat', 'Salatpflanzen'],
+        unit: 'Pflanzen',
+    },
 };

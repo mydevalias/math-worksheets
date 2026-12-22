@@ -26,4 +26,9 @@ export default {
         steps: ['Făina pentru pâine', 'Făina pentru prăjituri', 'Făina rămasă atunci', 'Făina pentru biscuiți', 'Rămâne la sfârșit'],
         unit: 'kg',
     },
+    de: {
+        text: 'Ana kauft 10 kg Mehl. Sie nimmt 1/2 der 10 kg für Brot und 1/5 der 10 kg für Kuchen. Dann nimmt sie 1/3 vom Rest für Kekse. Wie viele Kilogramm Mehl sind übrig?',
+        steps: ['Mehl für Brot', 'Mehl für Kuchen', 'Mehl, das dann übrig ist', 'Mehl für Kekse', 'Am Ende übrig'],
+        unit: 'kg',
+    },
 };

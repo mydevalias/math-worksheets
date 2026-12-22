@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele pentru camioane', 'Bilele rămase', '75% din ele, pentru mașinuțe', 'Mașinuțele primite', 'Camioanele și mașinuțele împreună'],
         unit: 'jucării',
     },
+    de: {
+        text: 'Leo hat 100 Murmeln und tauscht sie gegen Spielzeug. Ein Spielzeugauto kostet 5 Murmeln und ein Spielzeuglaster kostet 6 Murmeln. Er nimmt 10 Laster. Dann gibt er 75% der übrigen Murmeln für Autos aus. Wie viele Spielzeuge bekommt er insgesamt?',
+        steps: ['Murmeln für die Laster', 'Murmeln, die übrig sind', '75% davon, für Autos', 'Autos, die er bekommt', 'Laster und Autos zusammen'],
+        unit: 'Spielzeuge',
+    },
 };

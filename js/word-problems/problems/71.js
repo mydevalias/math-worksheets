@@ -26,4 +26,9 @@ export default {
         steps: ['Merele lui Tom', 'Ben are jumătate din ele'],
         unit: 'mere',
     },
+    de: {
+        text: 'Ana hat 68 Äpfel. Tom hat 30 Äpfel weniger als Ana. Ben hat halb so viele Äpfel wie Tom. Wie viele Äpfel hat Ben?',
+        steps: ['Äpfel von Tom', 'Ben hat die Hälfte davon'],
+        unit: 'Äpfel',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['De câte ori face aluat', 'Minutele pentru aluat', 'De câte ori folosește cuptorul', 'Minutele de copt', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Leo macht 12 Pizzen. Er braucht 30 Minuten, um Teig für 3 Pizzen zu machen. Dann backen die Pizzen 30 Minuten, aber in den Ofen passen nur 2 auf einmal. Er macht zuerst den ganzen Teig und backt dann. Wie viele Stunden braucht er?',
+        steps: ['Wie oft er Teig macht', 'Minuten für den Teig', 'Wie oft er den Ofen benutzt', 'Minuten zum Backen', 'Alle Minuten', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

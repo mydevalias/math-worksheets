@@ -26,4 +26,9 @@ export default {
         steps: ['Toate becurile', 'Lămpile cu becuri arse', 'Becurile arse', 'Becurile care funcționează'],
         unit: 'becuri',
     },
+    de: {
+        text: 'In einem Saal hängen 20 Lampen mit je 7 Glühbirnen. Bei 1/4 der Lampen sind je 2 Birnen kaputt. Wie viele Birnen im Saal leuchten noch?',
+        steps: ['Alle Glühbirnen', 'Lampen mit kaputten Birnen', 'Kaputte Birnen', 'Birnen, die noch leuchten'],
+        unit: 'Glühbirnen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Banii lui Ben', 'Banii Evei', 'Toți trei împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max hat 26 Euro. Ben hat 9 Euro weniger als Max. Eva hat 10 Euro weniger als Ben. Wie viel Geld haben die drei zusammen?',
+        steps: ['Bens Geld', 'Evas Geld', 'Alle drei zusammen'],
+        unit: 'Euro',
+    },
 };

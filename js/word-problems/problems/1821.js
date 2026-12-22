@@ -26,4 +26,9 @@ export default {
         steps: ['Bomboanele din cele 3 cutii', 'Bomboanele dintr-o cutie', 'Bomboanele fără cutie', 'Cutiile pentru ele'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Eva hat 50 Pralinen. Sie füllen 3 gleiche Schachteln, und 5 Pralinen passen nicht hinein. Ihre Freundin bringt noch 25 Pralinen. Wie viele Schachteln dieser Größe brauchen sie noch?',
+        steps: ['Pralinen in den 3 Schachteln', 'Pralinen in einer Schachtel', 'Pralinen ohne Schachtel', 'Schachteln dafür'],
+        unit: 'Schachteln',
+    },
 };

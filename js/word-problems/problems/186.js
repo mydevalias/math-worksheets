@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii prinși de tată', 'Diferența'],
         unit: 'pești',
     },
+    de: {
+        text: 'Leo hat 2 Fische gefangen. Sein Vater hat 3-mal so viele gefangen. Wie viele Fische hat sein Vater mehr gefangen als Leo?',
+        steps: ['Fische vom Vater', 'Der Unterschied'],
+        unit: 'Fische',
+    },
 };

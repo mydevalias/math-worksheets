@@ -26,4 +26,9 @@ export default {
         steps: ['Toate merele', 'Merele bune', '20 de mere într-o cutie'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Eine Fabrik bekommt 12 Kisten mit je 180 Äpfeln. 160 Äpfel sind schlecht und werden weggeworfen. Die anderen werden in Schachteln zu je 20 gepackt. Wie viele Schachteln sind es?',
+        steps: ['Alle Äpfel', 'Gute Äpfel', '20 Äpfel in einer Schachtel'],
+        unit: 'Schachteln',
+    },
 };

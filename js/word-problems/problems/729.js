@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe care îi are', 'Posterele', 'Caietele', 'Semnele de carte', 'Totul împreună', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina hat 2 Scheine zu 20 Euro. Sie kauft 2 Poster für je 5 Euro, 3 Hefte für je 4 Euro und 2 Lesezeichen für je 2 Euro. Wie viel Geld hat sie noch?',
+        steps: ['Geld, das sie hat', 'Die Poster', 'Die Hefte', 'Die Lesezeichen', 'Alles zusammen', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

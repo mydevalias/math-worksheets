@@ -26,4 +26,9 @@ export default {
         steps: ['Banii Anei', 'Banii lui Leo', 'Amândoi împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Wenn Ana 35 Euro mehr hätte, dann hätte sie 105 Euro. Wenn Leo 10 Euro weniger hätte, dann hätte er so viel, wie Ana jetzt hat. Wie viel Geld haben sie zusammen?',
+        steps: ['Geld von Ana', 'Geld von Leo', 'Beide zusammen'],
+        unit: 'Euro',
+    },
 };

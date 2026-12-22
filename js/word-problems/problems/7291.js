@@ -26,4 +26,9 @@ export default {
         steps: ['Birourile și restaurantele împreună', 'Jumătate din ele sunt restaurante'],
         unit: 'restaurante',
     },
+    de: {
+        text: 'Ein Hochhaus hat 300 Räume zu vermieten. Die Hälfte davon sind Wohnungen. Die andere Hälfte teilt sich gleichmäßig in Büros und Restaurants. Wie viele Restaurants gibt es?',
+        steps: ['Büros und Restaurants zusammen', 'Die Hälfte davon sind Restaurants'],
+        unit: 'Restaurants',
+    },
 };

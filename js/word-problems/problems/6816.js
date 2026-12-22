@@ -26,4 +26,9 @@ export default {
         steps: ['Casele zebrelor', 'Casele girafelor', 'Tigrii', 'Zebrele', 'Girafele', 'Toate animalele'],
         unit: 'animale',
     },
+    de: {
+        text: 'Ein Zoo hat 4 Tigerhäuser. Hinter jedem Tigerhaus stehen 2 Zebrahäuser. Es gibt 3-mal so viele Giraffenhäuser wie Zebrahäuser. In einem Tigerhaus sind 4 Tiger, in einem Zebrahaus 10 Zebras und in einem Giraffenhaus 2 Giraffen. Wie viele von diesen Tieren hat der Zoo?',
+        steps: ['Zebrahäuser', 'Giraffenhäuser', 'Tiger', 'Zebras', 'Giraffen', 'Alle Tiere'],
+        unit: 'Tiere',
+    },
 };

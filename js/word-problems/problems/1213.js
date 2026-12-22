@@ -26,4 +26,9 @@ export default {
         steps: ['Biscuiții lui Max', 'Dublul cutiilor', 'Cutiile lui Tom', 'Biscuiții lui Tom', 'Amândoi împreună'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Max kauft 4 Schachteln mit je 24 Crackern. Die Zahl der Schachteln, die Tom kauft, ist um 1 kleiner als das Doppelte von Max. Wie viele Cracker kaufen sie insgesamt?',
+        steps: ['Cracker von Max', 'Doppelt so viele Schachteln', 'Schachteln von Tom', 'Cracker von Tom', 'Beide zusammen'],
+        unit: 'Cracker',
+    },
 };

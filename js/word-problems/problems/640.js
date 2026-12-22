@@ -26,4 +26,9 @@ export default {
         steps: ['Câinii celor 15 familii', 'Câinii celor 20 de familii', 'Celelalte familii', 'Pisicile lor', 'Toți câinii și toate pisicile'],
         unit: 'animale',
     },
+    de: {
+        text: 'In einem Dorf leben 50 Familien. 15 Familien haben je 2 Hunde und 20 Familien haben je 1 Hund. Alle anderen Familien haben je 2 Katzen. Wie viele Hunde und Katzen sind es insgesamt?',
+        steps: ['Hunde der 15 Familien', 'Hunde der 20 Familien', 'Die anderen Familien', 'Ihre Katzen', 'Alle Hunde und Katzen'],
+        unit: 'Tiere',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Paturile din camerele cu 2 paturi', 'Celelalte camere', 'Paturile din celelalte camere', 'Toate paturile'],
         unit: 'paturi',
     },
+    de: {
+        text: 'Ein Hotel hat 13 Zimmer. 8 Zimmer haben je 2 Betten. Alle anderen Zimmer haben je 3 Betten. Wie viele Betten hat das Hotel?',
+        steps: ['Betten in den Zimmern mit 2 Betten', 'Die anderen Zimmer', 'Betten in den anderen Zimmern', 'Alle Betten'],
+        unit: 'Betten',
+    },
 };

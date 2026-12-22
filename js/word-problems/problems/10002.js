@@ -26,4 +26,9 @@ export default {
         steps: ['Avansul lui Leo', 'Cu cât se apropie Mia într-o oră', 'Orele până îl ajunge', 'Distanța față de casă'],
         unit: 'kilometri',
     },
+    de: {
+        text: 'Leo fährt mit dem Fahrrad von zu Hause los, 15 Kilometer pro Stunde. 3 Stunden später fährt Mia mit dem Roller hinterher, 30 Kilometer pro Stunde. Wie weit von zu Hause holt sie Leo ein?',
+        steps: ['Leos Vorsprung', 'So viel holt Mia in einer Stunde auf', 'Stunden, bis sie ihn einholt', 'Entfernung von zu Hause'],
+        unit: 'Kilometer',
+    },
 };

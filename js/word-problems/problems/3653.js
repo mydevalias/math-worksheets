@@ -26,4 +26,9 @@ export default {
         steps: ['Mesele adulților', 'Mesele copiilor', 'Toate persoanele', 'Toate băuturile', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: '6 Erwachsene und 2 Kinder essen im Restaurant. Ein Essen kostet 6 Euro für Erwachsene und 4 Euro für Kinder. Jeder nimmt auch ein Getränk für 2 Euro. Wie viel bezahlen sie insgesamt?',
+        steps: ['Essen für die Erwachsenen', 'Essen für die Kinder', 'Alle Leute', 'Alle Getränke', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

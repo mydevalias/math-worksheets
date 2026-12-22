@@ -26,4 +26,9 @@ export default {
         steps: ['Păpușile', 'Ceasurile', 'Paharele', 'Toți banii', 'Banii câștigați'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma bezahlt 40 Euro für eine Kiste mit alten Sachen. Sie verkauft 3 Puppen für je 5 Euro, 2 Uhren für je 15 Euro und 5 Gläser für je 4 Euro. Wie viel Gewinn macht sie?',
+        steps: ['Die Puppen', 'Die Uhren', 'Die Gläser', 'Das ganze Geld', 'Ihr Gewinn'],
+        unit: 'Euro',
+    },
 };

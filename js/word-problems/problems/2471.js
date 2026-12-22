@@ -26,4 +26,9 @@ export default {
         steps: ['După cele 15 ale Miei', 'După cele 32 ale lui Ben'],
         unit: 'puncte',
     },
+    de: {
+        text: 'In einem Wortspiel hat Mia 22 Punkte mehr als Ben. Dann bekommt Mia 15 Punkte und Ben 32 Punkte. Wie viele Punkte hat Mia jetzt mehr als Ben?',
+        steps: ['Nach Mias 15 Punkten', 'Nach Bens 32 Punkten'],
+        unit: 'Punkte',
+    },
 };

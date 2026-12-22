@@ -26,4 +26,9 @@ export default {
         steps: ['Prunii', 'Toți copacii'],
         unit: 'copaci',
     },
+    de: {
+        text: 'Eine Familie pflanzt 58 Apfelbäume und 3-mal so viele Pflaumenbäume. Wie viele Bäume pflanzt sie insgesamt?',
+        steps: ['Pflaumenbäume', 'Alle Bäume'],
+        unit: 'Bäume',
+    },
 };

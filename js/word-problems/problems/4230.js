@@ -26,4 +26,9 @@ export default {
         steps: ['Merele mâncate de cal', 'Merele rămase'],
         unit: 'mere',
     },
+    de: {
+        text: 'Ein Bauer hat 70 Äpfel. 10 fallen ins Wasser, und ein Pferd frisst doppelt so viele. Wie viele Äpfel bleiben übrig?',
+        steps: ['Äpfel, die das Pferd frisst', 'Äpfel, die übrig bleiben'],
+        unit: 'Äpfel',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Roșiile luate', 'Roșiile rămase', 'Verzile luate de Tom', 'Verzile rămase', 'Toate cele rămase'],
         unit: 'căciuli',
     },
+    de: {
+        text: 'In einer Kiste sind 26 rote Hüte, 15 grüne Hüte und 24 gelbe Hüte. Leo nimmt 4 rote Hüte. Tom nimmt 6 rote Hüte und doppelt so viele grüne Hüte wie rote. Wie viele Hüte sind noch in der Kiste?',
+        steps: ['Rote Hüte, die sie nehmen', 'Rote Hüte, die übrig sind', 'Grüne Hüte, die Tom nimmt', 'Grüne Hüte, die übrig sind', 'Alle Hüte, die übrig sind'],
+        unit: 'Hüte',
+    },
 };

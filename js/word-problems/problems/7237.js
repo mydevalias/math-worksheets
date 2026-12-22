@@ -26,4 +26,9 @@ export default {
         steps: ['Băieții rămași', 'Fetele rămase', 'Toți copiii rămași'],
         unit: 'copii',
     },
+    de: {
+        text: 'Eine Tanzgruppe hat 14 Jungen und 10 Mädchen. 4 Jungen und 3 Mädchen verlassen die Gruppe. Wie viele Kinder bleiben?',
+        steps: ['Jungen, die bleiben', 'Mädchen, die bleiben', 'Alle Kinder, die bleiben'],
+        unit: 'Kinder',
+    },
 };

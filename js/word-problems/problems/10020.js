@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele roșii la început', 'Bilele roșii acum', 'Toate bilele acum', 'Probabilitatea în procente'],
         unit: '%',
     },
+    de: {
+        text: 'In einem Beutel sind 40 Murmeln. Die Chance, blind eine rote zu ziehen, ist 2/5. Dann kommen noch 10 rote Murmeln dazu. Wie groß ist jetzt die Chance für eine rote, in Prozent?',
+        steps: ['Rote Murmeln am Anfang', 'Rote Murmeln jetzt', 'Alle Murmeln jetzt', 'Chance für eine rote in Prozent'],
+        unit: '%',
+    },
 };

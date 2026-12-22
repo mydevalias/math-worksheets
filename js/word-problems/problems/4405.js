@@ -26,4 +26,9 @@ export default {
         steps: ['Banii primiți', 'Scade prețul lemnului'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam baut 20 Holzspielzeuge und verkauft sie für je 15 Euro. Das Holz hat 100 Euro gekostet. Wie viel Gewinn macht er?',
+        steps: ['Geld, das er bekommt', 'Den Preis für das Holz abziehen'],
+        unit: 'Euro',
+    },
 };

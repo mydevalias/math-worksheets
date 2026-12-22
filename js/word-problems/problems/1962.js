@@ -26,4 +26,9 @@ export default {
         steps: ['Orele de lucru', '10 ore fac o zi'],
         unit: 'zile',
     },
+    de: {
+        text: 'Eine Fabrik macht 50 Pralinen pro Stunde und arbeitet 10 Stunden am Tag. Wie viele Tage braucht sie für 4000 Pralinen?',
+        steps: ['Arbeitsstunden', '10 Stunden sind ein Tag'],
+        unit: 'Tage',
+    },
 };

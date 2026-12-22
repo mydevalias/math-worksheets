@@ -26,4 +26,9 @@ export default {
         steps: ['Laturile triunghiurilor', 'Laturile pătratelor', 'Laturile ultimelor 2 figuri', 'Toate laturile'],
         unit: 'laturi',
     },
+    de: {
+        text: 'Emma hat 6 Dreiecke, 4 Quadrate und 2 Figuren mit je 6 Seiten. Wie viele Seiten haben alle Figuren insgesamt?',
+        steps: ['Seiten der Dreiecke', 'Seiten der Quadrate', 'Seiten der letzten 2 Figuren', 'Alle Seiten'],
+        unit: 'Seiten',
+    },
 };

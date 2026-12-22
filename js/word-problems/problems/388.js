@@ -26,4 +26,9 @@ export default {
         steps: ['Câte mănâncă Ben', 'Câte mănâncă Eva', 'Toți trei împreună', 'Bomboanele rămase', 'Împărțite la 3'],
         unit: 'bomboane',
     },
+    de: {
+        text: '3 Freunde haben 30 saure Bonbons. Mia isst 12 davon. Ben isst halb so viele wie Mia. Eva isst 3 weniger als Ben. Den Rest teilen sie gerecht. Wie viele davon bekommt jeder?',
+        steps: ['Bonbons von Ben', 'Bonbons von Eva', 'Alle drei zusammen', 'Bonbons, die übrig sind', 'Durch 3 geteilt'],
+        unit: 'Bonbons',
+    },
 };

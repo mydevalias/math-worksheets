@@ -26,4 +26,9 @@ export default {
         steps: ['Cocoșii', 'Puii', 'Toți împreună'],
         unit: 'păsări',
     },
+    de: {
+        text: 'Ein Bauernhof hat 12 Hennen. Auf je 3 Hennen kommt ein Hahn. Jede Henne hat 5 Küken. Wie viele Hennen, Hähne und Küken sind es insgesamt?',
+        steps: ['Hähne', 'Küken', 'Alle zusammen'],
+        unit: 'Vögel',
+    },
 };

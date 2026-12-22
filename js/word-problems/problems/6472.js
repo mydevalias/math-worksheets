@@ -26,4 +26,9 @@ export default {
         steps: ['Lăcustele mici', 'Mari și mici împreună'],
         unit: 'lăcuste',
     },
+    de: {
+        text: 'Mia sieht 7 große Heuschrecken auf einer Pflanze. Im Gras findet sie 2 Gruppen mit je 12 kleinen Heuschrecken. Wie viele Heuschrecken findet sie insgesamt?',
+        steps: ['Kleine Heuschrecken', 'Große und kleine zusammen'],
+        unit: 'Heuschrecken',
+    },
 };

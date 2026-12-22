@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe trandafiri', 'Numărul de crini', 'Prețul unui crin', 'Banii pe crini', 'Toate florile'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina kauft 20 Rosen für je 5 Euro. Die Zahl der Lilien, die sie kauft, ist 3/4 der Zahl der Rosen. Eine Lilie kostet doppelt so viel wie eine Rose. Wie viel bezahlt sie für alle Blumen?',
+        steps: ['Geld für die Rosen', 'Anzahl der Lilien', 'Preis einer Lilie', 'Geld für die Lilien', 'Alle Blumen'],
+        unit: 'Euro',
+    },
 };

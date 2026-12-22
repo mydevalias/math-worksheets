@@ -26,4 +26,9 @@ export default {
         steps: ['Puloverele', 'Tricourile', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina kauft 3 Pullover für je 15 Euro und 2 T-Shirts für je 10 Euro. Wie viel bezahlt sie insgesamt?',
+        steps: ['Die Pullover', 'Die T-Shirts', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

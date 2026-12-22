@@ -26,4 +26,9 @@ export default {
         steps: ['Scoicile care nu sunt portocalii', 'Scade-le din toate scoicile'],
         unit: 'scoici',
     },
+    de: {
+        text: 'Eva sammelt 65 Muscheln: 13 lila, 8 rosa, 18 gelbe und 12 blaue. Alle anderen sind orange. Wie viele Muscheln sind orange?',
+        steps: ['Muscheln, die nicht orange sind', 'Von allen Muscheln abziehen'],
+        unit: 'Muscheln',
+    },
 };

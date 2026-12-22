@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta fratelui acum', 'Vârsta lui Sam'],
         unit: 'ani',
     },
+    de: {
+        text: 'In 2 Jahren wird Sams Bruder 30 Jahre alt. Sam ist halb so alt, wie sein Bruder jetzt ist. Wie alt ist Sam?',
+        steps: ['Alter des Bruders jetzt', 'Sams Alter'],
+        unit: 'Jahre',
+    },
 };

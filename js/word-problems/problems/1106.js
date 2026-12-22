@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pentru mama', 'Banii pe haine', 'Banii pentru adăpost', 'Cele trei părți împreună', 'Banii care îi rămân'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva hat 400 Euro. Sie gibt 1/4 davon ihrer Mutter, gibt 1/8 davon für Kleidung aus und schenkt 1/5 davon einem Tierheim. Alle diese Teile sind Teile der 400 Euro. Wie viel Geld behält Eva?',
+        steps: ['Geld für die Mutter', 'Geld für Kleidung', 'Geld für das Tierheim', 'Diese drei zusammen', 'Geld, das sie behält'],
+        unit: 'Euro',
+    },
 };

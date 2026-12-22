@@ -26,4 +26,9 @@ export default {
         steps: ['Tom dimineața', 'Amândoi dimineața', 'Tom după-amiaza', 'Amândoi după-amiaza', 'Toate semințele'],
         unit: 'semințe',
     },
+    de: {
+        text: 'Am Morgen sät Max 50 Samen und Tom sät doppelt so viele. Am Nachmittag sät Max 60 Samen und Tom sät 20 weniger als Max. Wie viele Samen säen sie insgesamt?',
+        steps: ['Tom am Morgen', 'Beide am Morgen', 'Tom am Nachmittag', 'Beide am Nachmittag', 'Alle Samen'],
+        unit: 'Samen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Mutările fiecăruia', 'Secundele Evei', 'Secundele lui Max', 'Toate secundele', 'Același timp în minute'],
         unit: 'minute',
     },
+    de: {
+        text: 'Eva und Max spielen Schach und machen insgesamt 30 Züge, jeder gleich viele. Eva braucht 28 Sekunden für einen Zug und Max braucht 40 Sekunden. Wie viele Minuten dauert das Spiel?',
+        steps: ['Züge für jeden Spieler', 'Sekunden für Evas Züge', 'Sekunden für die Züge von Max', 'Alle Sekunden', 'Das Gleiche in Minuten'],
+        unit: 'Minuten',
+    },
 };

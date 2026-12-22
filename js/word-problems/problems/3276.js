@@ -26,4 +26,9 @@ export default {
         steps: ['Gramele dintr-o felie', 'Gramele din 2 felii'],
         unit: 'grame',
     },
+    de: {
+        text: 'Ein Kuchen wiegt 400 Gramm und wird in 8 gleiche Stücke geschnitten. Eva isst 1 Stück und Leo isst 2 Stücke. Wie viele Gramm isst Leo?',
+        steps: ['Gramm in einem Stück', 'Gramm in 2 Stücken'],
+        unit: 'Gramm',
+    },
 };

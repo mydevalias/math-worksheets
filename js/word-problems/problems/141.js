@@ -26,4 +26,9 @@ export default {
         steps: ['Prima școală: nu intră', 'A doua școală: nu intră', 'A treia școală: nu intră', 'Toți copiii', 'Toți cei care nu intră', 'Copiii care intră'],
         unit: 'copii',
     },
+    de: {
+        text: '3 Schulen gehen in ein Museum, aber einige Kinder haben ihre Karten vergessen. Die erste Schule hat 120 Kinder, und 20% dürfen nicht hinein. Die zweite hat 90 Kinder, und 70% dürfen nicht hinein. Die dritte hat 50 Kinder, und die Hälfte darf nicht hinein. Wie viele Kinder gehen hinein?',
+        steps: ['Erste Schule: dürfen nicht hinein', 'Zweite Schule: dürfen nicht hinein', 'Dritte Schule: dürfen nicht hinein', 'Alle Kinder', 'Alle, die nicht hineindürfen', 'Kinder, die hineingehen'],
+        unit: 'Kinder',
+    },
 };

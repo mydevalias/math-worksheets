@@ -26,4 +26,9 @@ export default {
         steps: ['Un dulap mic', '2 dulapuri mici'],
         unit: 'cămăși',
     },
+    de: {
+        text: 'In einen großen Schrank passen 200 Hemden. In einen kleinen passt 1/4 davon. Wie viele Hemden passen in 2 kleine Schränke?',
+        steps: ['Ein kleiner Schrank', '2 kleine Schränke'],
+        unit: 'Hemden',
+    },
 };

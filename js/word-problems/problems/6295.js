@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul vârstei Anei', 'Vârsta unchiului', 'Diferența, mereu aceeași', 'Vârsta mătușii peste 15 ani', 'Vârsta mătușii acum'],
         unit: 'ani',
     },
+    de: {
+        text: 'Ana ist 20 Jahre alt. Ihr Onkel ist 5 Jahre älter als das Doppelte von Anas Alter. In 15 Jahren ist das Alter ihrer Tante um 30 Jahre größer als der Altersunterschied zwischen Ana und dem Onkel. Wie alt ist die Tante jetzt?',
+        steps: ['Das Doppelte von Anas Alter', 'Alter des Onkels', 'Der Unterschied, immer gleich', 'Alter der Tante in 15 Jahren', 'Alter der Tante jetzt'],
+        unit: 'Jahre',
+    },
 };

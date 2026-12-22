@@ -26,4 +26,9 @@ export default {
         steps: ['Merele luate de Sam', 'Merele luate de amândoi', 'Merele rămase'],
         unit: 'mere',
     },
+    de: {
+        text: 'In einem Korb sind 74 Äpfel. Eva nimmt 14 Äpfel. Sam nimmt doppelt so viele wie Eva. Wie viele Äpfel sind noch da?',
+        steps: ['Äpfel, die Sam nimmt', 'Äpfel, die beide zusammen nehmen', 'Äpfel, die übrig sind'],
+        unit: 'Äpfel',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Cele două laturi lungi', 'Sfoara pentru laturile scurte', 'O latură scurtă'],
         unit: 'cm',
     },
+    de: {
+        text: 'Max legt aus einem 100 cm langen Seil ein Rechteck. Jede lange Seite ist 28 cm lang. Wie lang ist jede kurze Seite?',
+        steps: ['Die zwei langen Seiten', 'Seil für die kurzen Seiten', 'Eine kurze Seite'],
+        unit: 'cm',
+    },
 };

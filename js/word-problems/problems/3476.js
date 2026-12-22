@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile Evei', 'Cărțile Anei', 'Eva și Ana împreună'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Mia hat 12 Bücher. Eva hat 5 Bücher mehr als Mia. Ana hat 4 Bücher weniger als Mia. Wie viele Bücher haben Eva und Ana zusammen?',
+        steps: ['Bücher von Eva', 'Bücher von Ana', 'Eva und Ana zusammen'],
+        unit: 'Bücher',
+    },
 };

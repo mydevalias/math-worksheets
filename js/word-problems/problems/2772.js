@@ -26,4 +26,9 @@ export default {
         steps: ['Orele în minute', 'Punctele făcute', '8 puncte câștigă un joc'],
         unit: 'jocuri',
     },
+    de: {
+        text: 'Leo spielt 2 Stunden Tischtennis. Er macht alle 5 Minuten 1 Punkt. Mit je 8 Punkten gewinnt er ein Spiel. Wie viele Spiele gewinnt er?',
+        steps: ['Stunden in Minuten', 'Punkte, die er macht', '8 Punkte gewinnen ein Spiel'],
+        unit: 'Spiele',
+    },
 };

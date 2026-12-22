@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta bunicii', 'Vârsta bunicului', 'Diferența'],
         unit: 'ani',
     },
+    de: {
+        text: 'Ana ist 7 Jahre alt. Ihre Oma ist 9-mal so alt wie Ana. Ihr Opa ist 2 Jahre älter als ihre Oma. Wie viele Jahre ist ihr Opa älter als Ana?',
+        steps: ['Alter der Oma', 'Alter des Opas', 'Der Unterschied'],
+        unit: 'Jahre',
+    },
 };

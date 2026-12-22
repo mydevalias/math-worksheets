@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile cumpărate', 'Toate pixurile', 'Pixurile pierdute', 'Pixurile de acum'],
         unit: 'pixuri',
     },
+    de: {
+        text: 'Emma hat 8 Stifte. Sie kauft doppelt so viele dazu, wie sie hat. Dann verliert sie 1/4 von allen Stiften. Wie viele Stifte hat sie jetzt?',
+        steps: ['Gekaufte Stifte', 'Alle Stifte', 'Verlorene Stifte', 'Stifte, die sie jetzt hat'],
+        unit: 'Stifte',
+    },
 };

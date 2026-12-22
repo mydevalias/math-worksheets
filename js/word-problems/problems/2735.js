@@ -26,4 +26,9 @@ export default {
         steps: ['Frunzele de busuioc', 'Frunzele de rozmarin', 'Frunzele de cimbru', 'Toate frunzele'],
         unit: 'frunze',
     },
+    de: {
+        text: 'Ana hat 3 Töpfe mit Basilikum, 9 Töpfe mit Rosmarin und 6 Töpfe mit Thymian, mit einer Pflanze in jedem Topf. Eine Basilikumpflanze hat 4 Blätter, eine Rosmarinpflanze 18 und eine Thymianpflanze 30. Wie viele Blätter sind es insgesamt?',
+        steps: ['Blätter vom Basilikum', 'Blätter vom Rosmarin', 'Blätter vom Thymian', 'Alle Blätter'],
+        unit: 'Blätter',
+    },
 };

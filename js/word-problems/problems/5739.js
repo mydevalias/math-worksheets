@@ -26,4 +26,9 @@ export default {
         steps: ['Portarii și fundașii', 'Mijlocașii', 'Aceste trei grupe împreună', 'Atacanții'],
         unit: 'jucători',
     },
+    de: {
+        text: 'Ein Fußballverein hat 40 Spieler. 3 sind Torwarte und 10 sind Verteidiger. Es gibt doppelt so viele Mittelfeldspieler wie Verteidiger. Die anderen sind Stürmer. Wie viele Stürmer gibt es?',
+        steps: ['Torwarte und Verteidiger', 'Mittelfeldspieler', 'Diese drei Gruppen zusammen', 'Stürmer'],
+        unit: 'Spieler',
+    },
 };

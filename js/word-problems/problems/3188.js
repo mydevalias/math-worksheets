@@ -26,4 +26,9 @@ export default {
         steps: ['Exercițiile dintr-o săptămână', 'Exercițiile din 52 de săptămâni'],
         unit: 'exerciții',
     },
+    de: {
+        text: 'Nina macht an jedem Schultag 5 Übungen. Eine Woche hat 5 Schultage. Wie viele Übungen macht sie in 52 Wochen?',
+        steps: ['Übungen in einer Woche', 'Übungen in 52 Wochen'],
+        unit: 'Übungen',
+    },
 };

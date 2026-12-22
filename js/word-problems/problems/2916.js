@@ -26,4 +26,9 @@ export default {
         steps: ['Vârstele lor împreună acum', 'Anii care lipsesc', 'Împărțiți la 2 persoane'],
         unit: 'ani',
     },
+    de: {
+        text: 'Leo ist 8 Jahre alt und Tom ist 12. In wie vielen Jahren sind sie zusammen 44 Jahre alt? Denk daran: Beide werden älter.',
+        steps: ['Ihr Alter zusammen jetzt', 'Jahre, die fehlen', 'Auf 2 Personen verteilt'],
+        unit: 'Jahre',
+    },
 };

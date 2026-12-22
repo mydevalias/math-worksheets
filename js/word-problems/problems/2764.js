@@ -26,4 +26,9 @@ export default {
         steps: ['Cutiile de sâmbătă', 'Cutiile de duminică', 'Toate cele trei zile'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Am Freitag verkauft Mia 30 Schachteln Kekse. Am Samstag verkauft sie doppelt so viele. Am Sonntag verkauft sie 15 weniger als am Samstag. Wie viele Schachteln verkauft sie an den drei Tagen?',
+        steps: ['Schachteln am Samstag', 'Schachteln am Sonntag', 'Alle drei Tage zusammen'],
+        unit: 'Schachteln',
+    },
 };

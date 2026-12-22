@@ -26,4 +26,9 @@ export default {
         steps: ['Cât plătește fiecare', 'Banii primiți de Max', 'Cât câștigă Max', 'Banii primiți de Leo', 'Cât câștigă Leo', 'Diferența'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max und Leo kaufen je 3 Kameras für je 20 Euro und verkaufen sie später. Max verkauft jede Kamera für 28 Euro. Leo verkauft jede für 23 Euro. Wie viel Gewinn macht Max mehr als Leo?',
+        steps: ['Was jeder Junge bezahlt', 'Geld, das Max bekommt', 'Gewinn von Max', 'Geld, das Leo bekommt', 'Gewinn von Leo', 'Der Unterschied'],
+        unit: 'Euro',
+    },
 };

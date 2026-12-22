@@ -26,4 +26,9 @@ export default {
         steps: ['Câte girafe', 'Banii pe girafe', 'Lutul pentru un elefant', 'Câți elefanți', 'Banii pe elefanți', 'Diferența'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma hat 1920 Gramm Ton. Eine Giraffe braucht 120 Gramm und kostet 150 Euro. Ein Elefant braucht doppelt so viel Ton und kostet 350 Euro. Wie viel Geld bekommt sie mehr, wenn sie nur Elefanten macht und nicht nur Giraffen?',
+        steps: ['Wie viele Giraffen', 'Geld für die Giraffen', 'Ton für einen Elefanten', 'Wie viele Elefanten', 'Geld für die Elefanten', 'Der Unterschied'],
+        unit: 'Euro',
+    },
 };

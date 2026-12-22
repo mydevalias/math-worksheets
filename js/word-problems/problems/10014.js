@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul celor 20 de ani ai fiului', 'Fără cei 20 de ani ai mamei', 'De 4 ori vârsta lui minus de 2 ori', 'Vârsta fiului acum', 'Vârsta mamei acum'],
         unit: 'ani',
     },
+    de: {
+        text: 'Eine Mutter ist 4-mal so alt wie ihr Sohn. In 20 Jahren ist sie nur noch doppelt so alt wie er dann. Wie alt ist die Mutter jetzt?',
+        steps: ['Das Doppelte der 20 Jahre des Sohnes', 'Ohne die eigenen 20 Jahre der Mutter', '4-mal sein Alter minus 2-mal sein Alter', 'Alter des Sohnes jetzt', 'Alter der Mutter jetzt'],
+        unit: 'Jahre',
+    },
 };

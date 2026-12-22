@@ -26,4 +26,9 @@ export default {
         steps: ['Bananele dintr-una din cele 6 grămezi', 'Bananele din toate cele 6 grămezi', 'Celelalte grămezi', 'Bananele dintr-una din celelalte', 'Bananele din toate celelalte', 'Toate bananele', 'Împărțite la 12 maimuțe'],
         unit: 'banane',
     },
+    de: {
+        text: '12 Affen finden 10 Haufen Bananen. 6 der Haufen haben je 9 Bündel mit je 14 Bananen. Die anderen Haufen haben je 12 Bündel mit je 9 Bananen. Sie teilen alle Bananen gerecht. Wie viele Bananen bekommt jeder Affe?',
+        steps: ['Bananen in einem der 6 Haufen', 'Bananen in allen 6 Haufen', 'Die anderen Haufen', 'Bananen in einem der anderen Haufen', 'Bananen in allen anderen Haufen', 'Alle Bananen', 'Auf 12 Affen verteilt'],
+        unit: 'Bananen',
+    },
 };

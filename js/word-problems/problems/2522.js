@@ -26,4 +26,9 @@ export default {
         steps: ['Cartonașele Miei', 'Leo are jumătate din ele', 'Cartonașele lui Ben', 'Toți trei împreună'],
         unit: 'cartonașe',
     },
+    de: {
+        text: 'Mia hat 40 Karten weniger als 150. Das sind doppelt so viele, wie Leo hat. Leo hat 9 Karten mehr als Ben. Wie viele Karten haben die drei insgesamt?',
+        steps: ['Karten von Mia', 'Leo hat die Hälfte davon', 'Karten von Ben', 'Alle drei zusammen'],
+        unit: 'Karten',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toți copiii', 'Bomboanele fiecărui copil'],
         unit: 'bomboane',
     },
+    de: {
+        text: 'Eine Oma verteilt 70 Bonbons gerecht an 3 Jungen und 2 Mädchen. Wie viele Bonbons bekommt jedes Kind?',
+        steps: ['Alle Kinder', 'Bonbons für jedes Kind'],
+        unit: 'Bonbons',
+    },
 };

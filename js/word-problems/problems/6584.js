@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul căștii', 'Bicicleta și casca împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom kauft ein Fahrrad für 2500 Euro und einen Helm. Das Fahrrad kostet 10-mal so viel wie der Helm. Wie viel bezahlt er insgesamt?',
+        steps: ['Preis des Helms', 'Fahrrad und Helm zusammen'],
+        unit: 'Euro',
+    },
 };

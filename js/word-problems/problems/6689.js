@@ -26,4 +26,9 @@ export default {
         steps: ['Calculatoarele pentru primii elevi', 'Calculatoarele pentru elevii noi', 'Toate calculatoarele'],
         unit: 'calculatoare',
     },
+    de: {
+        text: 'In einer Schule teilen sich 2 Schüler einen Computer. Es gibt 82 Schüler. Jetzt kommen 16 neue Schüler dazu. Wie viele Computer braucht die Schule insgesamt?',
+        steps: ['Computer für die ersten Schüler', 'Computer für die neuen Schüler', 'Alle Computer'],
+        unit: 'Computer',
+    },
 };

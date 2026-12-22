@@ -26,4 +26,9 @@ export default {
         steps: ['Toate abțibildurile', 'Împărțite la 3'],
         unit: 'abțibilduri',
     },
+    de: {
+        text: 'Leo hat 54 Sticker, Ben hat 45 und Nina hat keine. Sie teilen alle Sticker gerecht unter sich 3 auf. Wie viele bekommt jeder?',
+        steps: ['Alle Sticker', 'Auf 3 verteilt'],
+        unit: 'Sticker',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Câte are Mia acum', 'Câte are Eva acum', 'Câte are Nina acum', 'Diferența'],
         unit: 'abțibilduri',
     },
+    de: {
+        text: 'Mia hat 20 Sticker und Eva hat 24. Mia gibt Nina 2 Sticker, und Eva gibt Nina 5 Sticker. Jetzt hat Nina 2 Sticker mehr als Eva. Wie viele Sticker hat Nina jetzt mehr als Mia?',
+        steps: ['Sticker, die Mia jetzt hat', 'Sticker, die Eva jetzt hat', 'Sticker, die Nina jetzt hat', 'Der Unterschied'],
+        unit: 'Sticker',
+    },
 };

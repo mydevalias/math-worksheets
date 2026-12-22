@@ -26,4 +26,9 @@ export default {
         steps: ['Clovnul', 'Orele castelului', 'Castelul pentru o oră', 'Castelul în total', 'Toată petrecerea'],
         unit: 'lei',
     },
+    de: {
+        text: 'Zu einem Fest kommt ein Clown für 4 Stunden und nimmt 100 Euro pro Stunde. Eine Hüpfburg bleibt halb so lange und kostet pro Stunde 3-mal so viel. Alles andere kostet 1000 Euro. Wie viel kostet das Fest?',
+        steps: ['Der Clown', 'Stunden für die Hüpfburg', 'Hüpfburg für eine Stunde', 'Hüpfburg für alle Stunden', 'Das ganze Fest'],
+        unit: 'Euro',
+    },
 };

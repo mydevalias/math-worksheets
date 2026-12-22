@@ -26,4 +26,9 @@ export default {
         steps: ['Petalele crinilor', 'Petalele lalelelor', 'Toate petalele'],
         unit: 'petale',
     },
+    de: {
+        text: 'In einem Garten stehen 8 Lilien und 5 Tulpen. Jede Lilie hat 6 Blütenblätter. Jede Tulpe im Garten hat 3 Blütenblätter. Wie viele Blütenblätter sind es insgesamt?',
+        steps: ['Blütenblätter der Lilien', 'Blütenblätter der Tulpen', 'Alle Blütenblätter'],
+        unit: 'Blütenblätter',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['30% din prețul pantofilor', 'Prețul pantofilor acum', 'Cămășile', 'Pantofii și cămășile împreună', '5% din această sumă', 'Cât plătește'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom kauft Schuhe für 200 Euro, aber sie sind 30% billiger. Er kauft auch 2 Hemden für je 80 Euro. An der Kasse bekommt er noch 5% Rabatt auf alles. Wie viel bezahlt er?',
+        steps: ['30% vom Preis der Schuhe', 'Preis der Schuhe jetzt', 'Die Hemden', 'Schuhe und Hemden zusammen', '5% davon', 'Was er bezahlt'],
+        unit: 'Euro',
+    },
 };

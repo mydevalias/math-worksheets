@@ -26,4 +26,9 @@ export default {
         steps: ['Primele 3 familii', 'Celelalte 15 familii', 'Toți banii de până acum', 'Banii care lipsesc'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Schulband wäscht Autos, weil sie 150 Euro braucht. 3 Familien zahlen je 10 Euro, und 15 Familien zahlen je 5 Euro. Wie viel Geld fehlt der Band noch?',
+        steps: ['Die ersten 3 Familien', 'Die anderen 15 Familien', 'Das ganze Geld bisher', 'Geld, das noch fehlt'],
+        unit: 'Euro',
+    },
 };

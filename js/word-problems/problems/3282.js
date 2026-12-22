@@ -26,4 +26,9 @@ export default {
         steps: ['Cănile dintr-o zi', '2 căni pe zi'],
         unit: 'zile',
     },
+    de: {
+        text: 'Ein Hund frisst morgens 1 Becher Futter und abends 1 Becher. Ein Sack hat 32 Becher Futter. Wie viele Tage reicht der Sack?',
+        steps: ['Becher an einem Tag', '2 Becher sind ein Tag'],
+        unit: 'Tage',
+    },
 };

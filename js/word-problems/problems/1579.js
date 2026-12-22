@@ -26,4 +26,9 @@ export default {
         steps: ['Un scaun', 'Masa', '2 scaune', 'Totul împreună', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: '5 Stühle kosten 55 Euro. Ein Tisch kostet so viel wie 3 Stühle. Max hat 100 Euro und kauft einen Tisch und 2 Stühle. Wie viel Geld hat er noch?',
+        steps: ['Ein Stuhl', 'Der Tisch', '2 Stühle', 'Alles zusammen', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

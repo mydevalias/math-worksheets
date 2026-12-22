@@ -26,4 +26,9 @@ export default {
         steps: ['Fără cele în plus, amândouă au la fel', 'Nina are jumătate din ele'],
         unit: 'abțibilduri',
     },
+    de: {
+        text: 'Eva hat 18 Sticker mehr als Nina. Zusammen haben sie 48 Sticker. Wie viele Sticker hat Nina?',
+        steps: ['Ohne die zusätzlichen haben beide gleich viele', 'Nina hat die Hälfte davon'],
+        unit: 'Sticker',
+    },
 };

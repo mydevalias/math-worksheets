@@ -26,4 +26,9 @@ export default {
         steps: ['Banii cheltuiți', 'Scade-i'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina hat 75 Euro. Im Freizeitpark bezahlt sie 30 Euro für die Eintrittskarte, 13 Euro für Essen und 23 Euro für ein T-Shirt. Wie viel Geld hat sie noch?',
+        steps: ['Ausgegebenes Geld', 'Davon abziehen'],
+        unit: 'Euro',
+    },
 };

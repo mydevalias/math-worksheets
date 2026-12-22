@@ -26,4 +26,9 @@ export default {
         steps: ['Toate lămpile', 'Toate scaunele', 'Un scaun'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden kauft 5 Lampen und 4 Stühle für 1500 Euro. Eine Lampe kostet 100 Euro. Wie viel kostet ein Stuhl?',
+        steps: ['Alle Lampen', 'Alle Stühle', 'Ein Stuhl'],
+        unit: 'Euro',
+    },
 };

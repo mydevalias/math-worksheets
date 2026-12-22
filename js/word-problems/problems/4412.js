@@ -26,4 +26,9 @@ export default {
         steps: ['Orele pentru fuste', 'Orele pentru haine', 'Toate orele'],
         unit: 'ore',
     },
+    de: {
+        text: 'Emma näht einen Rock in 2 Stunden und einen Mantel in 7 Stunden. Wie viele Stunden braucht sie für 6 Röcke und 4 Mäntel?',
+        steps: ['Stunden für die Röcke', 'Stunden für die Mäntel', 'Alle Stunden'],
+        unit: 'Stunden',
+    },
 };

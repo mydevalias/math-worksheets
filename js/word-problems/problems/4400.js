@@ -26,4 +26,9 @@ export default {
         steps: ['50% din prețul cerealelor: plătește această jumătate', 'Reducerea de 10% la lapte', 'Prețul laptelui azi', 'Cartofii', 'Tot ce cumpără', 'Banii rămași pentru cafea'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina hat 60 Euro. Sie kauft Sellerie für 5 Euro und Brot für 8 Euro. Müsli kostet 12 Euro, aber heute ist es 50% billiger. Milch kostet 10 Euro, aber heute ist sie 10% billiger. Sie kauft auch 6 Kartoffeln für je 1 Euro. Wie viel Geld bleibt für Kaffee?',
+        steps: ['50% vom Müslipreis: Diese Hälfte bezahlt sie', '10% Rabatt auf die Milch', 'Preis der Milch heute', 'Die Kartoffeln', 'Alles, was sie kauft', 'Geld, das für Kaffee bleibt'],
+        unit: 'Euro',
+    },
 };

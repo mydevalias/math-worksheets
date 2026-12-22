@@ -26,4 +26,9 @@ export default {
         steps: ['75% din prețul nucilor', 'O pungă de stafide', '2 pungi de stafide', '2 pungi de nuci', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Tüte Nüsse kostet 4 Euro. Eine Tüte Rosinen kostet 75% mehr. Max kauft 2 Tüten Nüsse und 2 Tüten Rosinen. Wie viel bezahlt er?',
+        steps: ['75% vom Preis der Nüsse', 'Eine Tüte Rosinen', '2 Tüten Rosinen', '2 Tüten Nüsse', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

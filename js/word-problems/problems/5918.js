@@ -26,4 +26,9 @@ export default {
         steps: ['Câinii care găsesc o familie', 'Câinii de acum'],
         unit: 'câini',
     },
+    de: {
+        text: 'Ein Tierheim hat 80 Hunde. 40% finden eine neue Familie, aber 5 von diesen Hunden kommen zurück. Wie viele Hunde sind jetzt im Tierheim?',
+        steps: ['Hunde, die eine Familie finden', 'Hunde, die jetzt da sind'],
+        unit: 'Hunde',
+    },
 };

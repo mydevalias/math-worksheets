@@ -26,4 +26,9 @@ export default {
         steps: ['Toate feliile', 'Feliile pentru prieteni', 'Feliile rămase atunci', 'Feliile pentru familie', 'Feliile rămase la sfârșit'],
         unit: 'felii',
     },
+    de: {
+        text: 'Max hat 2 Kuchen und schneidet jeden in 8 Stücke. Er gibt ein Viertel der Stücke seinen Freunden. Ein Drittel vom Rest gibt er seiner Familie. Dann isst er 3 Stücke. Wie viele Stücke sind übrig?',
+        steps: ['Alle Stücke', 'Stücke für die Freunde', 'Stücke, die dann übrig sind', 'Stücke für die Familie', 'Stücke, die am Ende übrig sind'],
+        unit: 'Stücke',
+    },
 };

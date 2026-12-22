@@ -26,4 +26,9 @@ export default {
         steps: ['Bărbații', 'Femeile', 'Bărbații și femeile împreună', 'Copiii', 'Diferența'],
         unit: 'persoane',
     },
+    de: {
+        text: '1000 Leute kommen zu einem großen Fest. 30% davon sind Männer, 50% sind Frauen und der Rest sind Kinder. Wie viele Männer sind es mehr als Kinder?',
+        steps: ['Männer', 'Frauen', 'Männer und Frauen zusammen', 'Kinder', 'Der Unterschied'],
+        unit: 'Leute',
+    },
 };

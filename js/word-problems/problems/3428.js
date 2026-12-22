@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta lui Tom peste 4 ani', 'Vârsta mătușii peste 4 ani', 'Vârsta mătușii acum'],
         unit: 'ani',
     },
+    de: {
+        text: 'Tom ist 8 Jahre alt. In 4 Jahren ist seine Tante 3-mal so alt wie Tom. Wie alt ist die Tante jetzt?',
+        steps: ['Toms Alter in 4 Jahren', 'Alter der Tante in 4 Jahren', 'Alter der Tante jetzt'],
+        unit: 'Jahre',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Leo, prima partidă', 'Ben, a doua partidă', 'Leo, a doua partidă', 'Toate punctele lui Ben', 'Toate punctele lui Leo', 'Diferența'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Ben und Leo spielen 2 Spiele. Im ersten Spiel bekommt Ben 70 Punkte und Leo 15 mehr als Ben. Im zweiten Spiel bekommt Ben doppelt so viele Punkte, wie Leo im ersten Spiel hatte. Leo bekommt 3 weniger als Ben. Wie viele Punkte hat Leo insgesamt mehr?',
+        steps: ['Leo, erstes Spiel', 'Ben, zweites Spiel', 'Leo, zweites Spiel', 'Alle Punkte von Ben', 'Alle Punkte von Leo', 'Der Unterschied'],
+        unit: 'Punkte',
+    },
 };

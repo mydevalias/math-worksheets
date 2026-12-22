@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile dintr-o oră', 'Orele pentru 250 de pagini'],
         unit: 'ore',
     },
+    de: {
+        text: 'Eva liest ein Buch mit 200 Seiten in 20 Stunden. Wie viele Stunden braucht sie für ein Buch mit 250 Seiten, wenn sie gleich schnell liest?',
+        steps: ['Seiten in einer Stunde', 'Stunden für 250 Seiten'],
+        unit: 'Stunden',
+    },
 };

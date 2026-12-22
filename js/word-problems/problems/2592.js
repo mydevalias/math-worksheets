@@ -26,4 +26,9 @@ export default {
         steps: ['Fructele dintr-o săptămână', 'Fructele din 4 săptămâni'],
         unit: 'papaya',
     },
+    de: {
+        text: 'In einer Woche isst Leo 3 Papayas, sein Bruder isst 5 und sein Vater isst 4. Wie viele Papayas brauchen sie für 4 Wochen?',
+        steps: ['Papayas in einer Woche', 'Papayas in 4 Wochen'],
+        unit: 'Papayas',
+    },
 };

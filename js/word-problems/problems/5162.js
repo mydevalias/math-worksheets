@@ -26,4 +26,9 @@ export default {
         steps: ['Aurul schimbat în argint', 'Tot argintul', 'Argintul schimbat în aramă', 'Toată arama'],
         unit: 'monede de aramă',
     },
+    de: {
+        text: 'Ein Drache hat 100 Goldmünzen, 60 Silbermünzen und 33 Kupfermünzen. Eine Goldmünze ist 3 Silbermünzen wert. Eine Silbermünze ist 8 Kupfermünzen wert. Wie viele Kupfermünzen ist der ganze Schatz wert?',
+        steps: ['Gold in Silber getauscht', 'Das ganze Silber', 'Silber in Kupfer getauscht', 'Das ganze Kupfer'],
+        unit: 'Kupfermünzen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Scrisorile prietenilor', 'Restul sunt ale lui Max'],
         unit: 'scrisori',
     },
+    de: {
+        text: 'Max und 2 Freunde tragen 180 Briefe aus. Jeder der 2 Freunde trägt 41 Briefe aus. Max trägt den Rest aus. Wie viele Briefe trägt Max aus?',
+        steps: ['Briefe der Freunde', 'Der Rest ist für Max'],
+        unit: 'Briefe',
+    },
 };

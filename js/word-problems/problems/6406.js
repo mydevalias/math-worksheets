@@ -26,4 +26,9 @@ export default {
         steps: ['O tură: înot și odihnă', 'Cele 3 ore în minute', 'Turele din acest timp', 'Minutele în care chiar înoată', 'De câte ori înoată 100 m', 'Metrii în total'],
         unit: 'm',
     },
+    de: {
+        text: 'Tom ist 3 Stunden im Schwimmbad. Er schwimmt 25 Minuten, ruht dann 5 Minuten und macht das immer wieder. Für 100 m braucht er 5 Minuten. Wie viele Meter schwimmt er?',
+        steps: ['Eine Runde: schwimmen und ausruhen', 'Die 3 Stunden in Minuten', 'Runden in dieser Zeit', 'Minuten, die er wirklich schwimmt', 'Wie oft er 100 m schwimmt', 'Meter insgesamt'],
+        unit: 'm',
+    },
 };

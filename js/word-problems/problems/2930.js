@@ -26,4 +26,9 @@ export default {
         steps: ['Ana și Eva împreună', 'Restul sunt ale Miei'],
         unit: 'abțibilduri',
     },
+    de: {
+        text: 'Ana, Eva und Mia haben zusammen 83 Sticker. Ana hat 14 und Eva hat 17. Wie viele Sticker hat Mia?',
+        steps: ['Ana und Eva zusammen', 'Der Rest gehört Mia'],
+        unit: 'Sticker',
+    },
 };

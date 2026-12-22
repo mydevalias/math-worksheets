@@ -26,4 +26,9 @@ export default {
         steps: ['Partidele câștigate de Tom', 'Partidele câștigate de Mia', 'Punctele Miei'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Tom und Mia spielen 8 Spiele. Wer ein Spiel gewinnt, bekommt 10 Punkte. Tom gewinnt 3/4 der Spiele und Mia gewinnt die anderen. Wie viele Punkte bekommt Mia?',
+        steps: ['Spiele, die Tom gewinnt', 'Spiele, die Mia gewinnt', 'Mias Punkte'],
+        unit: 'Punkte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe peștii mari', 'Banii pe peștii mici', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Fischer verkauft jeden Tag 8 große Fische für je 3 Euro und 14 kleine Fische für je 2 Euro. Wie viel Geld bekommt er jeden Tag?',
+        steps: ['Geld für die großen Fische', 'Geld für die kleinen Fische', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

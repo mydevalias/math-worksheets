@@ -26,4 +26,9 @@ export default {
         steps: ['Făina', 'Ouăle', 'Smântâna', 'Zahărul', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Bäcker kauft 3 Säcke Mehl für je 3 Euro, 3 Schachteln Eier für je 10 Euro, 7 Liter Sahne für je 5 Euro und 2 Packungen Zucker für je 3 Euro. Wie viel bezahlt der Bäcker?',
+        steps: ['Das Mehl', 'Die Eier', 'Die Sahne', 'Der Zucker', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

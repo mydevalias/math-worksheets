@@ -26,4 +26,9 @@ export default {
         steps: ['Cuburi roșii pentru Ben', 'Cuburi albastre pentru Ben', 'Cuburile roșii ale lui Ben', 'Cuburile albastre ale lui Ben', 'Toate cuburile lui Ben'],
         unit: 'cuburi',
     },
+    de: {
+        text: 'Leo hat 20 rote Würfel und 15 blaue Würfel. Er gibt Ben 2/5 seiner roten Würfel und 1/3 seiner blauen Würfel. Ben hatte schon 10 rote und 12 blaue Würfel. Wie viele Würfel hat Ben jetzt?',
+        steps: ['Rote Würfel für Ben', 'Blaue Würfel für Ben', 'Bens rote Würfel jetzt', 'Bens blaue Würfel jetzt', 'Alle Würfel von Ben'],
+        unit: 'Würfel',
+    },
 };

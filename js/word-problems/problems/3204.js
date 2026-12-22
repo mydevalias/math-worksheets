@@ -26,4 +26,9 @@ export default {
         steps: ['Numărul de saci noi', 'Greutatea unui sac nou', 'Prețul pentru un sac vechi', 'Prețul pentru un sac nou', 'Prețul pentru toți sacii noi'],
         unit: 'lei',
     },
+    de: {
+        text: 'Es kostet 6000 Euro, 80 Säcke mit je 50 kg zu transportieren. Der Preis hängt vom Gewicht ab. Wie viel kostet es, 3-mal so viele Säcke zu transportieren, wenn jeder Sack nur 3/5 so viel wiegt?',
+        steps: ['Anzahl der neuen Säcke', 'Gewicht eines neuen Sacks', 'Preis für einen alten Sack', 'Preis für einen neuen Sack', 'Preis für alle neuen Säcke'],
+        unit: 'Euro',
+    },
 };

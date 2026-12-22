@@ -26,4 +26,9 @@ export default {
         steps: ['După soare', 'După ce scoate Ben', 'De câte ori 10 minute', 'Ploaia căzută în bazin', 'Apa din bazin acum'],
         unit: 'litri',
     },
+    de: {
+        text: 'In einem Becken sind 6000 Liter Wasser. In der heißen Sonne verdunsten 2000 Liter. Dann lässt Ben 3500 Liter ab. Danach regnet es 30 Minuten, und alle 10 Minuten fallen 350 Liter Regen in das Becken. Wie viele Liter sind jetzt im Becken?',
+        steps: ['Nach der Sonne', 'Nach Ben', 'Wie oft 10 Minuten', 'Regen im Becken', 'Wasser, das jetzt im Becken ist'],
+        unit: 'Liter',
+    },
 };

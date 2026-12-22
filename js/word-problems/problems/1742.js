@@ -26,4 +26,9 @@ export default {
         steps: ['Litrii dintr-un camion', 'Litrii din toate camioanele'],
         unit: 'litri',
     },
+    de: {
+        text: 'Ein Bauer hat 3 Lastwagen. Jeder trägt 3 Tanks mit je 150 Litern Wasser. Wie viele Liter tragen alle Lastwagen zusammen?',
+        steps: ['Liter auf einem Lastwagen', 'Liter auf allen Lastwagen'],
+        unit: 'Liter',
+    },
 };

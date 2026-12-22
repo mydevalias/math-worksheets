@@ -26,4 +26,9 @@ export default {
         steps: ['August', 'Septembrie', 'Toate cele trei luni'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva verdient im Juli 150 Euro. Im August verdient sie 3-mal so viel wie im Juli. Im September verdient sie doppelt so viel wie im August. Wie viel verdient sie in diesen drei Monaten?',
+        steps: ['August', 'September', 'Alle drei Monate zusammen'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Clătitele prietenilor', '2 clătite pentru un prieten'],
         unit: 'prieteni',
     },
+    de: {
+        text: 'Auf einem Teller liegen 11 Pfannkuchen. Nina isst 1 davon, und jeder Freund isst 2. Jetzt ist der Teller leer. Wie viele Freunde sind bei Nina?',
+        steps: ['Pfannkuchen der Freunde', '2 Pfannkuchen für jeden Freund'],
+        unit: 'Freunde',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe schimburile de ulei', 'Banii pe reparații', 'Banii pe spălări', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Werkstatt nimmt 20 Euro für einen Ölwechsel, 30 Euro für eine Reparatur und 5 Euro für eine Autowäsche. Heute macht sie 5 Ölwechsel, 10 Reparaturen und 15 Autowäschen. Wie viel Geld bekommt sie?',
+        steps: ['Geld für die Ölwechsel', 'Geld für die Reparaturen', 'Geld für die Autowäschen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

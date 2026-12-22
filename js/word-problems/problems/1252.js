@@ -26,4 +26,9 @@ export default {
         steps: ['Filmele', 'Cărțile', 'Pixurile', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben kauft 9 Filme für je 5 Euro, 4 Bücher für je 4 Euro und 6 Stifte für je 3 Euro. Wie viel bezahlt er insgesamt?',
+        steps: ['Die Filme', 'Die Bücher', 'Die Stifte', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

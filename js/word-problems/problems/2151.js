@@ -26,4 +26,9 @@ export default {
         steps: ['Ouăle cumpărate', 'Ouăle mâncate de copii', 'Ouăle mâncate de părinți', 'Câte mănâncă în total', 'Ouăle rămase'],
         unit: 'ouă',
     },
+    de: {
+        text: 'Eine Familie kauft jede Woche 2 Schachteln mit je 24 Eiern. An jedem der 7 Tage essen die Kinder am Morgen 2 Eier und die Eltern am Abend 4 Eier. Wie viele Eier sind nach einer Woche übrig?',
+        steps: ['Gekaufte Eier', 'Eier, die die Kinder essen', 'Eier, die die Eltern essen', 'Eier, die sie insgesamt essen', 'Eier, die übrig sind'],
+        unit: 'Eier',
+    },
 };

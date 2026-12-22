@@ -26,4 +26,9 @@ export default {
         steps: ['Toate ghicitorile', 'Minutele pentru toate'],
         unit: 'minute',
     },
+    de: {
+        text: 'Es gibt 15 Rätselhefte mit je 30 Rätseln. Leo braucht 3 Minuten für ein Rätsel. Wie viele Minuten braucht er für alle?',
+        steps: ['Alle Rätsel', 'Minuten für alle Rätsel'],
+        unit: 'Minuten',
+    },
 };

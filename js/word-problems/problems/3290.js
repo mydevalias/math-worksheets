@@ -26,4 +26,9 @@ export default {
         steps: ['Holurile din prima parte', 'Camerele din prima parte', 'Holurile din a doua parte', 'Camerele din a doua parte', 'Toate camerele'],
         unit: 'camere',
     },
+    de: {
+        text: 'Ein sehr großes Hotel hat zwei Teile. Der erste Teil hat 9 Stockwerke mit je 6 Fluren und 32 Zimmern in jedem Flur. Der zweite Teil hat 7 Stockwerke mit je 9 Fluren und 40 Zimmern in jedem Flur. Wie viele Zimmer hat das Hotel?',
+        steps: ['Flure im ersten Teil', 'Zimmer im ersten Teil', 'Flure im zweiten Teil', 'Zimmer im zweiten Teil', 'Alle Zimmer'],
+        unit: 'Zimmer',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile rămase', 'Paginile din aceste cărți'],
         unit: 'pagini',
     },
+    de: {
+        text: 'Max hat 10 Bücher mit je 100 Seiten. Er verliert 2 Bücher. Wie viele Seiten haben die Bücher, die er noch hat?',
+        steps: ['Bücher, die er noch hat', 'Seiten in diesen Büchern'],
+        unit: 'Seiten',
+    },
 };

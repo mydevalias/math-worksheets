@@ -26,4 +26,9 @@ export default {
         steps: ['Orele din zilele de școală', 'Orele din weekend', 'Toată săptămâna'],
         unit: 'ore',
     },
+    de: {
+        text: 'Emma schläft an den 5 Schultagen je 7 Stunden und an den 2 Tagen am Wochenende je 8 Stunden. Wie viele Stunden schläft sie in einer Woche?',
+        steps: ['Stunden an Schultagen', 'Stunden am Wochenende', 'Die ganze Woche'],
+        unit: 'Stunden',
+    },
 };

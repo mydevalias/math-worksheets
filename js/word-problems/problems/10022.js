@@ -26,4 +26,9 @@ export default {
         steps: ['Lungimea cu tot cu alee', 'Lățimea cu tot cu alee', 'Aria cu tot cu alee', 'Aria grădinii', 'Aria aleii', 'Prețul aleii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Garten ist 20 Meter lang und 12 Meter breit. Außen herum führt ein 2 Meter breiter Weg. Ein Quadratmeter Weg kostet 15 Euro. Wie viel kostet der Weg?',
+        steps: ['Länge mit Weg', 'Breite mit Weg', 'Fläche mit Weg', 'Fläche des Gartens', 'Fläche des Weges', 'Preis des Weges'],
+        unit: 'Euro',
+    },
 };

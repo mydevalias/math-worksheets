@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe băuturi', 'Banii pe prăjituri', 'Banii pe înghețate', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Für ein großes Fest kauft Emma 10 Getränke für je 2 Euro, 5 Kuchen für je 10 Euro und 100 Eis für je 5 Euro. Wie viel Geld gibt sie aus?',
+        steps: ['Geld für die Getränke', 'Geld für die Kuchen', 'Geld für das Eis', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate persoanele', 'Toate prosoapele'],
         unit: 'prosoape',
     },
+    de: {
+        text: 'Ein kleines Hotel hat 10 Zimmer mit je 3 Personen. Jede Person bekommt 2 Handtücher. Wie viele Handtücher braucht das Hotel?',
+        steps: ['Alle Personen', 'Alle Handtücher'],
+        unit: 'Handtücher',
+    },
 };

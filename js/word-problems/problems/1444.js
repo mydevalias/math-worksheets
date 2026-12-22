@@ -26,4 +26,9 @@ export default {
         steps: ['20% din preț', 'Prețul după prima reducere', 'Prețul după cupon', '10% din acest preț', 'Cât plătește Sam', 'Cât economisește Sam'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Mantel kostet 125 Euro. Heute ist er 20% billiger. Sam hat auch einen Gutschein, der noch 10 Euro abzieht. An der Kasse bekommt er noch 10% Rabatt auf den Preis, der übrig ist. Wie viel spart Sam insgesamt?',
+        steps: ['20% vom Preis', 'Preis nach dem ersten Rabatt', 'Preis nach dem Gutschein', '10% von diesem Preis', 'Was Sam bezahlt', 'Was Sam spart'],
+        unit: 'Euro',
+    },
 };

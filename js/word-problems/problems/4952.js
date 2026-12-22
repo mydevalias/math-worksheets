@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe ciocolată', 'Banii pe fructe', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam hat 450 Euro. Er gibt 1/9 davon für Schokolade aus und 2/5 der 450 Euro für Obst. Wie viel Geld hat er noch?',
+        steps: ['Geld für Schokolade', 'Geld für Obst', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

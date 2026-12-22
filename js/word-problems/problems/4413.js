@@ -26,4 +26,9 @@ export default {
         steps: ['Piesele fiecărui prieten', 'Piesele puse de Leo', 'Piesele puse de Max', 'Toate piesele puse', 'Piesele rămase'],
         unit: 'piese',
     },
+    de: {
+        text: '3 Freunde teilen ein Puzzle mit 300 Teilen gerecht auf. Ben hat 25 seiner Teile gelegt. Leo hat doppelt so viele gelegt wie Ben. Max hat 3-mal so viele gelegt wie Ben. Niemand hat mehr Teile gelegt, als er bekommen hat. Wie viele Teile vom ganzen Puzzle sind noch nicht gelegt?',
+        steps: ['Teile, die jeder Freund bekommt', 'Teile, die Leo gelegt hat', 'Teile, die Max gelegt hat', 'Alle gelegten Teile', 'Teile, die übrig sind'],
+        unit: 'Teile',
+    },
 };

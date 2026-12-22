@@ -26,4 +26,9 @@ export default {
         steps: ['Băieții și fetele, în părți egale', 'Copiii dintr-o parte', 'Băieții: 3 părți', 'Fetele: 2 părți', 'Diferența'],
         unit: 'băieți',
     },
+    de: {
+        text: 'In einem Ferienlager sind 100 Kinder. Auf je 3 Jungen kommen 2 Mädchen. Wie viele Jungen sind es mehr als Mädchen?',
+        steps: ['Jungen und Mädchen in gleichen Teilen', 'Kinder in einem Teil', 'Jungen: 3 Teile', 'Mädchen: 2 Teile', 'Der Unterschied'],
+        unit: 'Jungen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate plantele', 'Toate roșiile'],
         unit: 'roșii',
     },
+    de: {
+        text: 'Ein Bauer hat 30 Reihen Tomatenpflanzen mit je 10 Pflanzen. Jede Pflanze gibt 20 Tomaten. Wie viele Tomaten bekommt der Bauer?',
+        steps: ['Alle Pflanzen', 'Alle Tomaten'],
+        unit: 'Tomaten',
+    },
 };

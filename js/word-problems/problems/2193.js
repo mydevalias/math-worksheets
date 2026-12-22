@@ -26,4 +26,9 @@ export default {
         steps: ['Al doilea kilometru', 'Al treilea kilometru', 'Al patrulea kilometru', 'Al cincilea kilometru', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina läuft 5 km für einen guten Zweck. Ihre Eltern geben 10 Euro für den ersten Kilometer. Für jeden nächsten Kilometer geben sie doppelt so viel wie für den davor. Wie viel Geld geben sie insgesamt?',
+        steps: ['Zweiter Kilometer', 'Dritter Kilometer', 'Vierter Kilometer', 'Fünfter Kilometer', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

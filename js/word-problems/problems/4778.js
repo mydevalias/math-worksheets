@@ -26,4 +26,9 @@ export default {
         steps: ['25% din 20 de lei', 'Un scaun azi', 'O treime din asta', 'Un scaun după primele 5', 'Scaunele de după primele 5', 'Primele 5 scaune', 'Celelalte scaune', 'Toate scaunele'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Stuhl kostet 20 Euro. Heute sind alle Stühle 25% billiger. Wenn man mehr als 5 Stühle kauft, sind die Stühle nach den ersten 5 noch einmal um ein Drittel billiger. Wie viel kosten 8 Stühle heute?',
+        steps: ['25% von 20 Euro', 'Ein Stuhl heute', 'Ein Drittel davon', 'Ein Stuhl nach den ersten 5', 'Stühle nach den ersten 5', 'Die ersten 5 Stühle', 'Die anderen Stühle', 'Alle Stühle'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Emma într-un an', 'Emma în 2 ani', 'Nina într-un an', 'Nina în 2 ani', 'Diferența'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma bringt 300 Euro zu einer Bank, die ihr jedes Jahr 15% von diesem Geld gibt. Nina bringt 500 Euro zu einer anderen Bank, die ihr jedes Jahr 10% von diesem Geld gibt. Wie viel bekommt Nina in 2 Jahren mehr als Emma?',
+        steps: ['Emma in einem Jahr', 'Emma in 2 Jahren', 'Nina in einem Jahr', 'Nina in 2 Jahren', 'Der Unterschied'],
+        unit: 'Euro',
+    },
 };

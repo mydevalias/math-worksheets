@@ -26,4 +26,9 @@ export default {
         steps: ['Băieții și fetele, în părți egale', 'Elevii dintr-o parte', 'Băieții', 'Fetele', 'Băieții cărora le place', 'Fetele cărora le place', 'Toți cei cărora le place', 'Toți cei cărora nu le place', 'Ca procent din 1000'],
         unit: '%',
     },
+    de: {
+        text: 'Eine Schule hat 1000 Schüler. Auf je 3 Jungen kommen 2 Mädchen. Zwei Drittel der Jungen und ein Fünftel der Mädchen mögen Basketball. Wie viel Prozent aller Schüler mögen Basketball nicht?',
+        steps: ['Jungen und Mädchen in gleichen Teilen', 'Schüler in einem Teil', 'Jungen', 'Mädchen', 'Jungen, die Basketball mögen', 'Mädchen, die Basketball mögen', 'Alle, die Basketball mögen', 'Alle, die es nicht mögen', 'In Prozent von 1000'],
+        unit: '%',
+    },
 };

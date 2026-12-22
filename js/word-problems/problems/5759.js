@@ -26,4 +26,9 @@ export default {
         steps: ['Primele flori ale lui Leo', 'Toate florile lui Ben', 'Toate florile lui Leo', 'Amândoi împreună', 'Împărțite la 2'],
         unit: 'flori',
     },
+    de: {
+        text: 'Ben pflückt 36 Blumen. Leo pflückt 1/3 so viele wie Ben. Dann pflückt jeder von ihnen noch 10. Wie viele Blumen haben die 2 Jungen im Durchschnitt gepflückt?',
+        steps: ['Leos erste Blumen', 'Alle Blumen von Ben', 'Alle Blumen von Leo', 'Beide zusammen', 'Durch 2 geteilt'],
+        unit: 'Blumen',
+    },
 };

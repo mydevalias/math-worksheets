@@ -26,4 +26,9 @@ export default {
         steps: ['Clasele dintr-o școală', 'Clasele din ambele școli', 'Toate mingile'],
         unit: 'mingi',
     },
+    de: {
+        text: 'Es gibt 2 Schulen. Jede hat 4 Klassen mit kleinen Kindern und 5 Klassen mit großen Kindern. Jede Klasse bekommt 5 neue Bälle. Wie viele Bälle braucht man?',
+        steps: ['Klassen in einer Schule', 'Klassen in beiden Schulen', 'Alle Bälle'],
+        unit: 'Bälle',
+    },
 };

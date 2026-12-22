@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul lățimii', 'Lungimea', 'Cele două laturi lungi', 'Cele două laturi scurte', 'Tot înconjurul'],
         unit: 'm',
     },
+    de: {
+        text: 'Ein Blumenbeet ist ein Rechteck. Es ist 4 m breit. Seine Länge ist 1 m kürzer als das Doppelte seiner Breite. Wie viele Meter Zaun braucht man, um es ganz einzuzäunen?',
+        steps: ['Das Doppelte der Breite', 'Die Länge', 'Die zwei langen Seiten', 'Die zwei kurzen Seiten', 'Einmal ganz herum'],
+        unit: 'm',
+    },
 };

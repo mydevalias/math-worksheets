@@ -26,4 +26,9 @@ export default {
         steps: ['Cuburile din etajul de jos', 'Latura etajului din mijloc', 'Cuburile din etajul din mijloc', 'Latura etajului de sus', 'Cuburile din etajul de sus', 'Toate cuburile'],
         unit: 'cuburi',
     },
+    de: {
+        text: 'Ben baut aus kleinen Würfeln einen Turm mit 3 Stufen. Jede Stufe ist ein volles Quadrat. Die unterste Stufe hat 7 Würfel an jeder Seite. Jede Stufe darüber hat an jeder Seite 1 Würfel weniger. Wie viele Würfel braucht er?',
+        steps: ['Würfel in der untersten Stufe', 'Seite der mittleren Stufe', 'Würfel in der mittleren Stufe', 'Seite der obersten Stufe', 'Würfel in der obersten Stufe', 'Alle Würfel'],
+        unit: 'Würfel',
+    },
 };

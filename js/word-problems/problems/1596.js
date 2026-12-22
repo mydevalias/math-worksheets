@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele noi ale echipei roșii', 'Toate punctele echipei roșii', 'Punctele noi ale echipei albastre', 'Toate punctele echipei albastre', 'Diferența'],
         unit: 'puncte',
     },
+    de: {
+        text: 'In einem Basketballspiel hat die blaue Mannschaft 86 Punkte und die rote 74. Dann wirft die rote Mannschaft 7 Körbe zu je 3 Punkten. Die blaue Mannschaft wirft 2 Körbe zu je 2 Punkten. Mit wie vielen Punkten Vorsprung gewinnt die rote Mannschaft?',
+        steps: ['Neue Punkte der roten Mannschaft', 'Alle Punkte der roten Mannschaft', 'Neue Punkte der blauen Mannschaft', 'Alle Punkte der blauen Mannschaft', 'Der Unterschied'],
+        unit: 'Punkte',
+    },
 };

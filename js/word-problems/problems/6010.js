@@ -26,4 +26,9 @@ export default {
         steps: ['Trandafirii roșii', 'Trandafirii roz', 'Trandafirii galbeni', 'Trandafirii portocalii', 'Toți trandafirii culeși'],
         unit: 'trandafiri',
     },
+    de: {
+        text: 'In einem Garten stehen 12 rote, 18 rosa, 20 gelbe und 8 orange Rosen. Emma pflückt 50% der roten Rosen, 50% der rosa Rosen, 25% der gelben und 25% der orangen. Wie viele Rosen pflückt sie?',
+        steps: ['Rote Rosen', 'Rosa Rosen', 'Gelbe Rosen', 'Orange Rosen', 'Alle Rosen, die sie pflückt'],
+        unit: 'Rosen',
+    },
 };

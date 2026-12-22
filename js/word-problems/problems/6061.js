@@ -26,4 +26,9 @@ export default {
         steps: ['Câte pixuri în plus', 'Prețul acestor pixuri'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo kauft 30 Stifte und Eva kauft 50 Stifte. Jeder Stift kostet 4 Euro. Wie viel mehr als Leo bezahlt Eva?',
+        steps: ['Wie viele Stifte mehr', 'Preis dieser Stifte'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Mașina B într-un minut', 'Mașina C într-un minut', 'Toate trei într-un minut', 'Toate trei în 10 minute'],
         unit: 'sticle',
     },
+    de: {
+        text: 'Maschine A verschließt 12 Flaschen pro Minute. Maschine B verschließt 2 weniger als Maschine A. Maschine C verschließt 5 mehr als Maschine B. Wie viele Flaschen verschließen die drei Maschinen in 10 Minuten?',
+        steps: ['Maschine B in einer Minute', 'Maschine C in einer Minute', 'Alle drei in einer Minute', 'Alle drei in 10 Minuten'],
+        unit: 'Flaschen',
+    },
 };

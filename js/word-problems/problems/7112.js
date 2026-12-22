@@ -26,4 +26,9 @@ export default {
         steps: ['Penele maro', 'Toate penele', 'După ce îi dă surorii lui', 'După ce vinde jumătate'],
         unit: 'pene',
     },
+    de: {
+        text: 'Leo findet 6 weiße Federn und 17-mal so viele braune. Er gibt seiner Schwester 10 Federn. Dann verkauft er die Hälfte vom Rest. Wie viele Federn bleiben ihm?',
+        steps: ['Braune Federn', 'Alle Federn', 'Nach dem Geschenk an die Schwester', 'Nachdem er die Hälfte verkauft'],
+        unit: 'Federn',
+    },
 };

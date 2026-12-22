@@ -26,4 +26,9 @@ export default {
         steps: ['Viermii pentru o zi', 'Viermii pentru 3 zile', 'Viermii rămași mamei', 'Viermii celor doi părinți', 'Viermii care lipsesc'],
         unit: 'viermi',
     },
+    de: {
+        text: 'Eine Vogelmutter hat 6 Junge. Jedes Junge frisst 3 Würmer am Tag. Der Vater fängt 9 Würmer. Die Mutter fängt 13 Würmer, aber 2 davon werden gestohlen. Wie viele Würmer brauchen sie noch, um die Jungen 3 Tage lang zu füttern?',
+        steps: ['Würmer für einen Tag', 'Würmer für 3 Tage', 'Würmer, die die Mutter noch hat', 'Würmer von beiden Eltern', 'Würmer, die fehlen'],
+        unit: 'Würmer',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Merele rămase', 'Portocalele scoase', 'Portocalele rămase', 'Mango scoase', 'Mango rămase', 'Toate fructele rămase'],
         unit: 'fructe',
     },
+    de: {
+        text: 'In einer Tüte sind 7 Äpfel, 8 Orangen und 15 Mangos. Mia nimmt 2 Äpfel heraus, doppelt so viele Orangen wie Äpfel und 2/3 der Mangos. Wie viele Früchte sind noch in der Tüte?',
+        steps: ['Äpfel, die übrig sind', 'Orangen, die sie nimmt', 'Orangen, die übrig sind', 'Mangos, die sie nimmt', 'Mangos, die übrig sind', 'Alle Früchte, die übrig sind'],
+        unit: 'Früchte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Profesorii care mănâncă pizza', 'Profesorii care nu mănâncă', 'Ajutoarele care mănâncă pizza', 'Ajutoarele care nu mănâncă', 'Toți cei care nu mănâncă'],
         unit: 'persoane',
     },
+    de: {
+        text: 'Eine Schule hat 30 Lehrer und 45 Helfer. An einem Tag gibt es Pizza für alle. 2/3 der Lehrer und 4/5 der Helfer essen Pizza. Wie viele von diesen Leuten essen keine Pizza?',
+        steps: ['Lehrer, die Pizza essen', 'Lehrer, die keine essen', 'Helfer, die Pizza essen', 'Helfer, die keine essen', 'Alle, die keine Pizza essen'],
+        unit: 'Leute',
+    },
 };

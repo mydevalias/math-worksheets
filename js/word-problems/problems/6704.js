@@ -26,4 +26,9 @@ export default {
         steps: ['După miercuri', 'Joi se întorc 23 de cărți', 'Joi se împrumută 5 cărți', 'După vineri'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Eine Bücherei hat 98 Bücher im Regal. Am Mittwoch werden 43 Bücher ausgeliehen. Am Donnerstag kommen 23 Bücher zurück und 5 werden ausgeliehen. Am Freitag kommen 7 Bücher zurück. Wie viele Bücher stehen jetzt im Regal?',
+        steps: ['Nach dem Mittwoch', '23 Bücher kommen am Donnerstag zurück', '5 Bücher werden am Donnerstag ausgeliehen', 'Nach dem Freitag'],
+        unit: 'Bücher',
+    },
 };

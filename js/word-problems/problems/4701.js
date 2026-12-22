@@ -26,4 +26,9 @@ export default {
         steps: ['Jucăriile Ninei', 'Jucăriile Evei', 'Toate trei împreună'],
         unit: 'jucării',
     },
+    de: {
+        text: 'Mia hat 34 Spielzeuge. Nina hat doppelt so viele wie Mia. Eva hat 5 mehr als Nina. Wie viele Spielzeuge haben die drei Mädchen insgesamt?',
+        steps: ['Spielzeuge von Nina', 'Spielzeuge von Eva', 'Alle drei zusammen'],
+        unit: 'Spielzeuge',
+    },
 };

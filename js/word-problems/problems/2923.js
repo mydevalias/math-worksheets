@@ -26,4 +26,9 @@ export default {
         steps: ['Frunzele de salvie', 'Frunzele de busuioc', 'Toate frunzele'],
         unit: 'frunze',
     },
+    de: {
+        text: 'Nina pflückt 12 Minzblätter für Tee. Das sind doppelt so viele wie Salbeiblätter. Sie pflückt 5 Salbeiblätter weniger als Basilikumblätter. Wie viele Blätter pflückt sie insgesamt?',
+        steps: ['Salbeiblätter', 'Basilikumblätter', 'Alle Blätter'],
+        unit: 'Blätter',
+    },
 };

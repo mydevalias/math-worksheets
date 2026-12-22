@@ -26,4 +26,9 @@ export default {
         steps: ['Orele la dus', 'Orele la întors', 'Toate orele', 'Toți kilometrii', 'Viteza medie'],
         unit: 'kilometri pe oră',
     },
+    de: {
+        text: 'Ein Bus fährt 120 Kilometer ans Meer, mit 60 Kilometern pro Stunde. Zurück fährt er denselben Weg mit 40 Kilometern pro Stunde. Wie hoch ist die Durchschnittsgeschwindigkeit der ganzen Fahrt?',
+        steps: ['Stunden hin', 'Stunden zurück', 'Alle Stunden', 'Alle Kilometer', 'Durchschnittsgeschwindigkeit'],
+        unit: 'Kilometer pro Stunde',
+    },
 };

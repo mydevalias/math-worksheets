@@ -26,4 +26,9 @@ export default {
         steps: ['90% din 400 de cărți', 'Cărțile care lipsesc'],
         unit: 'cărți',
     },
+    de: {
+        text: 'In ein Regal passen 400 Bücher. Jetzt stehen 120 darin. Wie viele Bücher fehlen noch, damit es zu 90% voll ist?',
+        steps: ['90% von 400 Büchern', 'Bücher, die fehlen'],
+        unit: 'Bücher',
+    },
 };

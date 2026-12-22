@@ -26,4 +26,9 @@ export default {
         steps: ['Se opresc în prima oră', 'Mai sunt în cursă', 'Se opresc în a doua oră', 'Mai sunt în cursă', 'Se opresc în a treia oră', 'Toți cei care s-au oprit'],
         unit: 'alergători',
     },
+    de: {
+        text: '1000 Läufer starten bei einem langen Rennen. In jeder Stunde hören 10% der Läufer auf, die noch im Rennen sind. Wie viele Läufer haben nach 3 Stunden aufgehört?',
+        steps: ['Hören in der ersten Stunde auf', 'Noch im Rennen', 'Hören in der zweiten Stunde auf', 'Noch im Rennen', 'Hören in der dritten Stunde auf', 'Alle, die aufgehört haben'],
+        unit: 'Läufer',
+    },
 };

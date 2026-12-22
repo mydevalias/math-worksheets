@@ -26,4 +26,9 @@ export default {
         steps: ['Feliile din cele mari', 'Feliile din cele mici', 'Toate feliile'],
         unit: 'felii',
     },
+    de: {
+        text: 'Ein paar Freunde kaufen 2 große Pizzen und 2 kleine Pizzen. Eine große Pizza hat 16 Stücke und eine kleine hat 8 Stücke. Wie viele Stücke haben sie insgesamt?',
+        steps: ['Stücke der großen Pizzen', 'Stücke der kleinen Pizzen', 'Alle Stücke'],
+        unit: 'Stücke',
+    },
 };

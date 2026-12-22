@@ -26,4 +26,9 @@ export default {
         steps: ['Tava', 'Făina', 'Șorțul', 'Totul împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ana kauft ein Kochbuch für 6 Euro. Ein Backblech kostet doppelt so viel wie das Buch. Sie kauft auch 5 Tüten Mehl für je 3 Euro und eine Schürze, die 1 Euro mehr kostet als das Buch. Wie viel Geld gibt sie insgesamt aus?',
+        steps: ['Das Backblech', 'Das Mehl', 'Die Schürze', 'Alles zusammen'],
+        unit: 'Euro',
+    },
 };

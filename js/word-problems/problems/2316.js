@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta Anei acum', 'Vârsta Anei acum 10 ani', 'Vârsta lui Sam acum', 'Vârsta lui Sam peste 5 ani'],
         unit: 'ani',
     },
+    de: {
+        text: 'In 5 Jahren ist Ana 45 Jahre alt. Sam ist jetzt halb so alt, wie Ana vor 10 Jahren war. Wie alt ist Sam in 5 Jahren?',
+        steps: ['Anas Alter jetzt', 'Anas Alter vor 10 Jahren', 'Sams Alter jetzt', 'Sams Alter in 5 Jahren'],
+        unit: 'Jahre',
+    },
 };

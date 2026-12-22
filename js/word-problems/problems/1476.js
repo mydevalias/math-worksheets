@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele albastre', 'Bilele roșii', 'Bilele roșii schimbate', 'Bilele albastre primite', 'Toate bilele acum'],
         unit: 'bile',
     },
+    de: {
+        text: 'Max hat 10 Murmeln. 40% davon sind blau und der Rest ist rot. Ein Freund gibt ihm für jede rote Murmel 2 blaue. Max tauscht alle roten Murmeln außer 1. Wie viele Murmeln hat er dann?',
+        steps: ['Blaue Murmeln', 'Rote Murmeln', 'Rote Murmeln, die er tauscht', 'Blaue Murmeln, die er bekommt', 'Alle Murmeln, die er jetzt hat'],
+        unit: 'Murmeln',
+    },
 };

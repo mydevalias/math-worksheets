@@ -26,4 +26,9 @@ export default {
         steps: ['Pisicile fermei acum', 'Diferența'],
         unit: 'pisici',
     },
+    de: {
+        text: 'Ein Bauernhof hat 21 Katzen, und Ben hat 3. Der Hof gibt 4 Katzen an einen Nachbarn ab. Wie viele Katzen hat der Hof jetzt mehr als Ben?',
+        steps: ['Katzen auf dem Hof jetzt', 'Der Unterschied'],
+        unit: 'Katzen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Primele 4 luni', 'Ultimele 2 luni', 'Toți banii', 'Împărțiți la 6 luni'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Familie bezahlt 4 Monate lang 30 Euro im Monat für Wasser. Dann bezahlt sie 2 Monate lang 24 Euro im Monat. Wie viel bezahlt sie in diesen 6 Monaten durchschnittlich im Monat?',
+        steps: ['Die ersten 4 Monate', 'Die letzten 2 Monate', 'Das ganze Geld', 'Auf 6 Monate verteilt'],
+        unit: 'Euro',
+    },
 };

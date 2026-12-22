@@ -26,4 +26,9 @@ export default {
         steps: ['Lingurile dintr-o zi', 'Lingurile din 30 de zile', '15 linguri într-un borcan'],
         unit: 'borcane',
     },
+    de: {
+        text: 'Jeden Abend isst Eva 1 Löffel Erdnussbutter und gibt ihrem Hund 1 Löffel. In einem Glas sind 15 Löffel. Wie viele Gläser braucht sie für 30 Tage?',
+        steps: ['Löffel an einem Tag', 'Löffel in 30 Tagen', '15 Löffel in einem Glas'],
+        unit: 'Gläser',
+    },
 };

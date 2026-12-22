@@ -26,4 +26,9 @@ export default {
         steps: ['Mărgelele de perlă ale Ninei', 'Toate mărgelele Ninei', 'Mărgelele de piatră ale Anei', 'Toate mărgelele Anei', 'Toate mărgelele', '8 mărgele pentru o brățară'],
         unit: 'brățări',
     },
+    de: {
+        text: 'Nina und Ana machen Armbänder mit je 8 Perlen. Nina hat 40 Metallperlen, und sie hat 20 Glanzperlen mehr als Metallperlen. Ana hat 20 Glasperlen und doppelt so viele Steinperlen. Wie viele Armbänder können sie zusammen machen?',
+        steps: ['Ninas Glanzperlen', 'Alle Perlen von Nina', 'Anas Steinperlen', 'Alle Perlen von Ana', 'Alle Perlen', '8 Perlen für ein Armband'],
+        unit: 'Armbänder',
+    },
 };

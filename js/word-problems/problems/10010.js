@@ -26,4 +26,9 @@ export default {
         steps: ['Volumul acvariului în centimetri cubi', 'Apa în centimetri cubi', 'Apa în litri', 'Minutele de golire'],
         unit: 'minute',
     },
+    de: {
+        text: 'Ein Aquarium ist 80 cm lang, 50 cm breit und 40 cm hoch. Es ist zu 3/4 voll. Eine Pumpe holt 8 Liter pro Minute heraus, und 1 Liter sind 1000 Kubikzentimeter. Wie viele Minuten dauert es, bis es leer ist?',
+        steps: ['Volumen des Aquariums in Kubikzentimetern', 'Wasser in Kubikzentimetern', 'Wasser in Litern', 'Minuten, bis es leer ist'],
+        unit: 'Minuten',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii lui Leo', 'Peștii lui Max', 'Toți trei împreună'],
         unit: 'pești',
     },
+    de: {
+        text: 'Ben hat 7 Fische. Leo hat 3-mal so viele wie Ben. Max hat 15 Fische weniger als Leo. Wie viele Fische haben die drei zusammen?',
+        steps: ['Leos Fische', 'Max’ Fische', 'Alle drei zusammen'],
+        unit: 'Fische',
+    },
 };

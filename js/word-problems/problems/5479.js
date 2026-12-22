@@ -26,4 +26,9 @@ export default {
         steps: ['Apa de la început', 'După prima zi', 'Ploaia din a doua zi', 'După a doua zi', 'Ploaia din a treia zi'],
         unit: 'litri',
     },
+    de: {
+        text: 'In einen Wassertank passen 100 Liter. 2/5 davon sind voll. Am ersten Regentag kommen 15 Liter in den Tank. Am zweiten Tag kommen 5 Liter mehr dazu als am ersten Tag. Am dritten Tag füllt der Regen den Tank genau. Wie viele Liter kommen am dritten Tag dazu?',
+        steps: ['Wasser am Anfang', 'Nach dem ersten Tag', 'Regen am zweiten Tag', 'Nach dem zweiten Tag', 'Regen am dritten Tag'],
+        unit: 'Liter',
+    },
 };

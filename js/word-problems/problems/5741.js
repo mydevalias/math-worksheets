@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile lui Sam la început', 'Cărțile lui Sam acum', 'Amândoi împreună'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Emma hat 50 Bücher. Sam hatte 15 Bücher weniger als Emma, aber dann hat er 3 Bücher verloren. Wie viele Bücher haben sie jetzt zusammen?',
+        steps: ['Bücher, die Sam hatte', 'Bücher, die Sam jetzt hat', 'Beide zusammen'],
+        unit: 'Bücher',
+    },
 };

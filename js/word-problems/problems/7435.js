@@ -26,4 +26,9 @@ export default {
         steps: ['Numărul de lăzi', 'Banii pe lăzi'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Bauer hat 10000 Äpfel. Er legt 50 Äpfel in jede Kiste und verkauft jede Kiste für 35 Euro. Wie viel Geld bekommt er für alle Kisten?',
+        steps: ['Anzahl der Kisten', 'Geld für die Kisten'],
+        unit: 'Euro',
+    },
 };

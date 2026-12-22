@@ -26,4 +26,9 @@ export default {
         steps: ['5% din 480 de lei', 'Prețul plătit', 'Banii rămași de plătit', 'Una dintre cele 3 părți'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Familie kauft einen Fernseher für 480 Euro und bekommt 5% Rabatt. Sie zahlt jetzt 150 Euro. Den Rest zahlt sie in 3 gleichen Teilen, einen Teil pro Monat. Wie viel zahlt sie jeden Monat?',
+        steps: ['5% von 480 Euro', 'Preis mit Rabatt', 'Geld, das noch fehlt', 'Einer der 3 Teile'],
+        unit: 'Euro',
+    },
 };

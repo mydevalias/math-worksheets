@@ -26,4 +26,9 @@ export default {
         steps: ['Calculatoarele', 'Imprimantele', 'Ecranele', 'Tastaturile', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'In einer Woche verkauft ein Laden 10 Computer für je 600 Euro, 14 Drucker für je 80 Euro, 8 Bildschirme für je 200 Euro und 4 Tastaturen für je 60 Euro. Wie viel Geld bekommt der Laden?',
+        steps: ['Die Computer', 'Die Drucker', 'Die Bildschirme', 'Die Tastaturen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

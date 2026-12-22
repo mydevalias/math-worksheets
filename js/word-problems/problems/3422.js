@@ -26,4 +26,9 @@ export default {
         steps: ['Câinii mari ai fermierului', 'Câinii mici ai fermierului', 'Toți împreună'],
         unit: 'câini',
     },
+    de: {
+        text: 'Sam hat 3 große Hunde und 4 kleine Hunde. Ein Bauer hat 3-mal so viele große Hunde und 2-mal so viele kleine Hunde wie Sam. Wie viele Hunde hat der Bauer?',
+        steps: ['Große Hunde des Bauern', 'Kleine Hunde des Bauern', 'Beide zusammen'],
+        unit: 'Hunde',
+    },
 };

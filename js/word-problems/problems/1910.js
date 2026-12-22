@@ -26,4 +26,9 @@ export default {
         steps: ['Copiii foarte rapizi', 'Copiii rapizi', 'Toți ceilalți', 'Copiii lenți'],
         unit: 'copii',
     },
+    de: {
+        text: '40 Kinder laufen ein Rennen. 10% davon sind sehr schnell. 3-mal so viele sind schnell. Von allen anderen ist 1/6 langsam. Wie viele Kinder sind langsam?',
+        steps: ['Sehr schnelle Kinder', 'Schnelle Kinder', 'Alle anderen', 'Langsame Kinder'],
+        unit: 'Kinder',
+    },
 };

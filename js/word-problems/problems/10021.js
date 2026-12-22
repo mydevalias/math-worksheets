@@ -26,4 +26,9 @@ export default {
         steps: ['Toate cuburile mici', 'Muchia cubului interior nevopsit', 'Cuburile mici nevopsite', 'Cuburile mici cu vopsea'],
         unit: 'cuburi mici',
     },
+    de: {
+        text: 'Ein großer Würfel ist aus kleinen Würfeln gebaut. Jede Kante ist 5 kleine Würfel lang. Der große Würfel wird außen auf allen Seiten rot angemalt. Wie viele kleine Würfel haben rote Farbe?',
+        steps: ['Alle kleinen Würfel', 'Kante des inneren Würfels ohne Farbe', 'Kleine Würfel ohne Farbe', 'Kleine Würfel mit Farbe'],
+        unit: 'kleine Würfel',
+    },
 };

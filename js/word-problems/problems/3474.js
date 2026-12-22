@@ -26,4 +26,9 @@ export default {
         steps: ['Toate ouăle', 'Ouăle pentru clătite', 'Rămase după clătite', 'Ouăle pentru prăjituri', 'Rămase la sfârșit'],
         unit: 'ouă',
     },
+    de: {
+        text: 'Emma kauft 3 Schachteln mit je 12 Eiern. Sie nimmt 1/4 der Eier für Pfannkuchen und 2/3 vom Rest für Kuchen. Wie viele Eier sind übrig?',
+        steps: ['Alle Eier', 'Eier für Pfannkuchen', 'Nach den Pfannkuchen übrig', 'Eier für Kuchen', 'Am Ende übrig'],
+        unit: 'Eier',
+    },
 };

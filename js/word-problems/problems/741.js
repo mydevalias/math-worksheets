@@ -26,4 +26,9 @@ export default {
         steps: ['Covrigii Miei', 'Covrigii Anei'],
         unit: 'covrigi',
     },
+    de: {
+        text: 'Ben kauft 12 Brezeln. Mia kauft halb so viele wie Ben. Ana kauft 3-mal so viele wie Mia. Wie viele Brezeln kauft Ana?',
+        steps: ['Mias Brezeln', 'Anas Brezeln'],
+        unit: 'Brezeln',
+    },
 };

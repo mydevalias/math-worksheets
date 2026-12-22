@@ -26,4 +26,9 @@ export default {
         steps: ['Becurile lămpilor medii', 'Lămpile mici, cu câte 1 bec', 'Lămpile mari', 'Becurile lămpilor mari', 'Toate becurile'],
         unit: 'becuri',
     },
+    de: {
+        text: 'Ein Haus hat 12 mittlere Lampen. Es hat 10 kleine Lampen mehr als mittlere und doppelt so viele große Lampen wie mittlere. Eine kleine Lampe braucht 1 Glühbirne, eine mittlere 2 und eine große 3. Wie viele Glühbirnen braucht das Haus?',
+        steps: ['Glühbirnen für die mittleren Lampen', 'Kleine Lampen, je 1 Glühbirne', 'Große Lampen', 'Glühbirnen für die großen Lampen', 'Alle Glühbirnen'],
+        unit: 'Glühbirnen',
+    },
 };

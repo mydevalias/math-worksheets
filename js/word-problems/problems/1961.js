@@ -26,4 +26,9 @@ export default {
         steps: ['Toate portocalele', 'Portocalele care nu se vând', 'Portocalele care se vând'],
         unit: 'portocale',
     },
+    de: {
+        text: 'Ein Lastwagen bringt 10 Säcke mit je 30 Orangen. 50 Orangen sind schlecht und 30 Orangen sind für Saft. Der Rest wird verkauft. Wie viele Orangen werden verkauft?',
+        steps: ['Alle Orangen', 'Orangen, die nicht verkauft werden', 'Orangen, die verkauft werden'],
+        unit: 'Orangen',
+    },
 };

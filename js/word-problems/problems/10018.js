@@ -26,4 +26,9 @@ export default {
         steps: ['Lungimea drumului în metri', 'Aceeași lungime în kilometri', 'Jumătate din drum', 'Orele de urcat', 'Orele de coborât', 'Toate orele'],
         unit: 'ore',
     },
+    de: {
+        text: 'Auf einer Karte ist 1 Zentimeter so viel wie 500 Meter. Ein Weg ist auf der Karte 24 Zentimeter lang. Die erste Hälfte geht bergauf mit 3 Kilometern pro Stunde, die zweite bergab mit 6 Kilometern pro Stunde. 1 Kilometer sind 1000 Meter. Wie viele Stunden dauert die Wanderung?',
+        steps: ['Länge des Weges in Metern', 'Das Gleiche in Kilometern', 'Der halbe Weg', 'Stunden bergauf', 'Stunden bergab', 'Alle Stunden'],
+        unit: 'Stunden',
+    },
 };

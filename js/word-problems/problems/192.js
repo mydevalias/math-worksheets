@@ -26,4 +26,9 @@ export default {
         steps: ['Șoarecii prinși', 'Iepurii prinși', 'Șoarecii rămași', 'Iepurii rămași', 'Toți împreună'],
         unit: 'animale',
     },
+    de: {
+        text: 'In einem Wald leben 100 Mäuse und 50 Kaninchen. Es kommen 3 Füchse. Jeder Fuchs fängt jede Woche 4 Mäuse und 2 Kaninchen. Wie viele Mäuse und Kaninchen sind nach 3 Wochen übrig?',
+        steps: ['Gefangene Mäuse', 'Gefangene Kaninchen', 'Mäuse, die übrig sind', 'Kaninchen, die übrig sind', 'Beide zusammen'],
+        unit: 'Tiere',
+    },
 };

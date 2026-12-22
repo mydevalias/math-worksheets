@@ -26,4 +26,9 @@ export default {
         steps: ['Borcanele din primele 10 cutii', 'Borcanele din celelalte 30 de cutii', 'Toate borcanele puse în cutii', 'Borcanele rămase'],
         unit: 'borcane',
     },
+    de: {
+        text: 'Emma hat 500 Gläser Marmelade. Sie füllt 10 Kisten mit je 12 Gläsern und 30 Kisten mit je 10 Gläsern. Wie viele Gläser bleiben übrig?',
+        steps: ['Gläser in den ersten 10 Kisten', 'Gläser in den anderen 30 Kisten', 'Alle verpackten Gläser', 'Gläser, die übrig bleiben'],
+        unit: 'Gläser',
+    },
 };

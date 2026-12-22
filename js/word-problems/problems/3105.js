@@ -26,4 +26,9 @@ export default {
         steps: ['20% din 200 de lei', 'Banii dați de Max'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Essen kostet 200 Euro. Zwei Freunde wollen dem Kellner 20% des Preises als Trinkgeld geben. Leo gibt davon 10 Euro, und Max gibt den Rest. Wie viel gibt Max?',
+        steps: ['20% von 200 Euro', 'Geld, das Max gibt'],
+        unit: 'Euro',
+    },
 };

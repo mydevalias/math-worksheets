@@ -26,4 +26,9 @@ export default {
         steps: ['Fructele din toate cele 5 coșuri', 'Fructele din primele patru', 'Bananele din ultimul coș'],
         unit: 'banane',
     },
+    de: {
+        text: 'In 5 Körben sind im Durchschnitt je 25 Früchte. Im ersten sind 15 Äpfel, im zweiten 30 Mangos, im dritten 20 Pfirsiche und im vierten 25 Birnen. Im letzten Korb sind nur Bananen. Wie viele Bananen sind es?',
+        steps: ['Früchte in allen 5 Körben', 'Früchte in den ersten vier Körben', 'Bananen im letzten Korb'],
+        unit: 'Bananen',
+    },
 };

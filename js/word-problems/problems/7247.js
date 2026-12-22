@@ -26,4 +26,9 @@ export default {
         steps: ['Cel mare în cele 6 zile', 'Cel mare duminica', 'Cel mare în săptămână', 'Cel mic în cele 6 zile', 'Cel mic duminica', 'Cel mic în săptămână', 'Diferența'],
         unit: 'ori',
     },
+    de: {
+        text: 'An 6 Tagen der Woche läutet eine große Glocke 20-mal am Tag. Am Sonntag läutet sie doppelt so oft. Eine kleine Glocke läutet an den 6 Tagen halb so oft wie die große. Am Sonntag läutet sie doppelt so oft wie die große am Sonntag. Wie viele Male läutet die große Glocke in der ganzen Woche mehr?',
+        steps: ['Große Glocke an den 6 Tagen', 'Große Glocke am Sonntag', 'Große Glocke in der Woche', 'Kleine Glocke an den 6 Tagen', 'Kleine Glocke am Sonntag', 'Kleine Glocke in der Woche', 'Der Unterschied'],
+        unit: 'Mal',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Feliile mâncate', 'Feliile rămase'],
         unit: 'felii',
     },
+    de: {
+        text: 'Nina schneidet einen Kuchen in 12 Stücke. Die Gäste essen ein Viertel davon. Wie viele Stücke bleiben übrig?',
+        steps: ['Stücke, die die Gäste essen', 'Stücke, die übrig bleiben'],
+        unit: 'Stücke',
+    },
 };

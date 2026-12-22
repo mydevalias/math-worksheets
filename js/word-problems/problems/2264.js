@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele lui Leo', 'Toate bilele din borcan'],
         unit: 'bile',
     },
+    de: {
+        text: 'Ben hat 56 Murmeln. Leo hat 20 Murmeln mehr als Ben. Sie legen alle Murmeln in ein Glas. Wie viele Murmeln sind im Glas?',
+        steps: ['Murmeln von Leo', 'Alle Murmeln im Glas'],
+        unit: 'Murmeln',
+    },
 };

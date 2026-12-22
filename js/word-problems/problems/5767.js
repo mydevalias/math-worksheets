@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii Anei', 'Peștii lui Tom', 'Peștii Evei', 'Peștii lui Leo', 'Toți patru împreună'],
         unit: 'pești',
     },
+    de: {
+        text: 'Ana hat 3 Gläser mit je 12 Fischen. Tom hat halb so viele Fische wie Ana. Eva hat ein Drittel so viele wie Tom. Leo hat 4-mal so viele wie Eva. Wie viele Fische haben die vier insgesamt?',
+        steps: ['Anas Fische', 'Toms Fische', 'Evas Fische', 'Leos Fische', 'Alle vier zusammen'],
+        unit: 'Fische',
+    },
 };

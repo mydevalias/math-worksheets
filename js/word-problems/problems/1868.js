@@ -26,4 +26,9 @@ export default {
         steps: ['Elevii din clasă', 'Elevii din curte', 'Băieții din curte', 'Fetele din curte'],
         unit: 'fete',
     },
+    de: {
+        text: 'In einer Klasse sind 20 Kinder. Ein Viertel davon bleibt im Klassenzimmer. Die anderen gehen nach draußen. Ein Drittel der Kinder draußen sind Jungen. Wie viele Mädchen sind draußen?',
+        steps: ['Kinder im Klassenzimmer', 'Kinder draußen', 'Jungen draußen', 'Mädchen draußen'],
+        unit: 'Mädchen',
+    },
 };

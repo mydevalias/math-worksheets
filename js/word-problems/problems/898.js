@@ -26,4 +26,9 @@ export default {
         steps: ['Cele 4 laturi împreună', 'Înălțimea ușii'],
         unit: 'centimetri',
     },
+    de: {
+        text: 'Ein Quadrat hat 4 Seiten von je 20 Zentimetern. Eine kleine Tür ist 20 Zentimeter höher, als alle 4 Seiten zusammen lang sind. Wie hoch ist die Tür?',
+        steps: ['Alle 4 Seiten zusammen', 'Höhe der Tür'],
+        unit: 'Zentimeter',
+    },
 };

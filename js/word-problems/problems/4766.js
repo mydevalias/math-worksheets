@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele de scris', 'Minutele de exersat', 'Totul împreună'],
         unit: 'minute',
     },
+    de: {
+        text: 'Tom bereitet einen Vortrag vor. Er plant ihn 30 Minuten lang. Zum Schreiben braucht er 28 Minuten länger als zum Planen. Er übt halb so lange, wie er schreibt. Wie viele Minuten braucht er insgesamt?',
+        steps: ['Minuten zum Schreiben', 'Minuten zum Üben', 'Alles zusammen'],
+        unit: 'Minuten',
+    },
 };

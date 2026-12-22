@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile din jumătate de carte', 'Zilele pentru prima jumătate', 'Zilele pentru a doua jumătate', 'Toate zilele'],
         unit: 'zile',
     },
+    de: {
+        text: 'Emma liest ein Buch mit 500 Seiten. Die erste Hälfte liest sie mit 10 Seiten am Tag und die zweite Hälfte mit 5 Seiten am Tag. Wie viele Tage braucht sie für das ganze Buch?',
+        steps: ['Seiten im halben Buch', 'Tage für die erste Hälfte', 'Tage für die zweite Hälfte', 'Alle Tage'],
+        unit: 'Tage',
+    },
 };

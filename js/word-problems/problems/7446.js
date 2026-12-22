@@ -26,4 +26,9 @@ export default {
         steps: ['După prima stație', 'A doua stație: coboară 8', 'A doua stație: urcă 2', 'A treia stație: coboară 4', 'A treia stație: urcă 3'],
         unit: 'persoane',
     },
+    de: {
+        text: 'In einem Bus sind 50 Leute. An der ersten Haltestelle steigen 15 Leute aus. An der zweiten Haltestelle steigen 8 Leute aus und 2 ein. An der dritten Haltestelle steigen 4 Leute aus und 3 ein. Wie viele Leute sind jetzt im Bus?',
+        steps: ['Nach der ersten Haltestelle', 'Zweite Haltestelle: 8 steigen aus', 'Zweite Haltestelle: 2 steigen ein', 'Dritte Haltestelle: 4 steigen aus', 'Dritte Haltestelle: 3 steigen ein'],
+        unit: 'Leute',
+    },
 };

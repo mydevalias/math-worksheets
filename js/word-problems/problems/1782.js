@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe cele 17 ghiozdane', 'Banii pe cele 10 ghiozdane', 'Celelalte ghiozdane', 'Banii pe acestea', 'Toți banii primiți', 'Scade cât a plătit'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Händler kauft 48 Rucksäcke für insgesamt 576 Euro. Er verkauft 17 davon für je 18 Euro, 10 für je 25 Euro und alle anderen für je 22 Euro. Wie viel Geld bekommt er mehr, als er bezahlt hat?',
+        steps: ['Geld für die 17 Rucksäcke', 'Geld für die 10 Rucksäcke', 'Die anderen Rucksäcke', 'Geld dafür', 'Das ganze Geld, das er bekommt', 'Abziehen, was er bezahlt hat'],
+        unit: 'Euro',
+    },
 };

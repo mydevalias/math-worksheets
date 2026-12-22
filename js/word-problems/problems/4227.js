@@ -26,4 +26,9 @@ export default {
         steps: ['Toate feliile', 'Feliile rămase'],
         unit: 'felii',
     },
+    de: {
+        text: 'Mia bestellt 2 Pizzen mit je 8 Stücken. Sie und ihre Freunde essen 7 Stücke. Wie viele Stücke bleiben übrig?',
+        steps: ['Alle Stücke', 'Stücke, die übrig bleiben'],
+        unit: 'Stücke',
+    },
 };

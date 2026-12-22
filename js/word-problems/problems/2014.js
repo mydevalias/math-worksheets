@@ -26,4 +26,9 @@ export default {
         steps: ['Creioanele noi', 'Creioanele rupte', 'Creioanele puțin folosite'],
         unit: 'creioane',
     },
+    de: {
+        text: 'In einer Schachtel sind 120 Wachsstifte. Ein Drittel ist neu, und 20% der 120 Stifte sind zerbrochen. Die anderen sind ein wenig benutzt. Wie viele sind ein wenig benutzt?',
+        steps: ['Neue Stifte', 'Zerbrochene Stifte', 'Ein wenig benutzte Stifte'],
+        unit: 'Stifte',
+    },
 };

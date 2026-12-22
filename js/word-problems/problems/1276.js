@@ -26,4 +26,9 @@ export default {
         steps: ['Paiele verzi', 'Paiele pentru un covoraș', 'Paiele pentru 10 covorașe'],
         unit: 'paie',
     },
+    de: {
+        text: 'Für eine Matte braucht Ana 20 rote Halme, 30 gelbe und halb so viele grüne wie gelbe. Wie viele Halme braucht sie für 10 Matten?',
+        steps: ['Grüne Halme', 'Halme für eine Matte', 'Halme für 10 Matten'],
+        unit: 'Halme',
+    },
 };

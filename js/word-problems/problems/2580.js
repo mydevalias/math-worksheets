@@ -26,4 +26,9 @@ export default {
         steps: ['Toate creioanele', 'După ce i-a dat Miei', 'Creioanele primite de Leo', 'Diferența'],
         unit: 'creioane',
     },
+    de: {
+        text: 'Nina hat 4 Schachteln mit je 8 Wachsstiften. Sie gibt Mia 5 Wachsstifte und Leo auch einige. Jetzt hat sie noch 15 Wachsstifte. Wie viele Wachsstifte bekommt Leo mehr als Mia?',
+        steps: ['Alle Wachsstifte', 'Nachdem Mia ihre bekommen hat', 'Wachsstifte für Leo', 'Der Unterschied'],
+        unit: 'Wachsstifte',
+    },
 };

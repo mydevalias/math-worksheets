@@ -26,4 +26,9 @@ export default {
         steps: ['Toate scaunele', 'Grupurile de 10 scaune', 'Prețul unui grup', 'Reducerea: 10%', 'Un grup cu reducere', 'Toate grupurile'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Schule kauft Sitze für 5 neue Reihen mit je 8 Sitzen. Ein Sitz kostet 30 Euro. Für jede Gruppe von 10 Sitzen bezahlt die Schule 10% weniger. Wie viel bezahlt die Schule?',
+        steps: ['Alle Sitze', 'Gruppen von 10 Sitzen', 'Preis einer Gruppe', 'Der Rabatt: 10%', 'Eine Gruppe mit Rabatt', 'Alle Gruppen'],
+        unit: 'Euro',
+    },
 };

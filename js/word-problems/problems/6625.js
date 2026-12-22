@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul banilor lui Ben', 'Banii Miei'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben hat 45 Euro. Mia hat 20 Euro mehr als doppelt so viel wie Ben. Wie viel Geld hat Mia?',
+        steps: ['Das Doppelte von Bens Geld', 'Mias Geld'],
+        unit: 'Euro',
+    },
 };

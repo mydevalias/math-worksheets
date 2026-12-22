@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele lui Max', 'Amândoi împreună'],
         unit: 'bile',
     },
+    de: {
+        text: 'Leo hat 40 Murmeln. Max hat 20 Murmeln mehr als Leo. Wie viele Murmeln haben sie zusammen?',
+        steps: ['Murmeln von Max', 'Beide zusammen'],
+        unit: 'Murmeln',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Magazinele', 'Clinicile', 'Școlile', 'Secțiile de poliție', 'Toate clădirile'],
         unit: 'clădiri',
     },
+    de: {
+        text: 'Eine alte Stadt hat 2000 Läden, 500 Arztpraxen, 200 Schulen und 20 Polizeiwachen. Eine neue Stadt bekommt halb so viele Läden, doppelt so viele Arztpraxen, 50 Schulen weniger und 5 Polizeiwachen mehr. Wie viele dieser Gebäude hat die neue Stadt?',
+        steps: ['Läden', 'Arztpraxen', 'Schulen', 'Polizeiwachen', 'Alle Gebäude'],
+        unit: 'Gebäude',
+    },
 };

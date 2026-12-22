@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele de luni', 'Minutele de marți', 'Minutele de miercuri', 'Minutele de joi', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Ben baut einen Tisch. Er arbeitet am Montag 3/4 Stunde, am Dienstag 1/2 Stunde, am Mittwoch 2/3 Stunde, am Donnerstag 5/6 Stunde und am Freitag 75 Minuten. Wie viele Stunden arbeitet er insgesamt?',
+        steps: ['Minuten am Montag', 'Minuten am Dienstag', 'Minuten am Mittwoch', 'Minuten am Donnerstag', 'Alle Minuten', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

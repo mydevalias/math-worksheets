@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta mamei', 'Vârsta fratelui', 'Aceștia patru împreună', 'Vârsta Evei'],
         unit: 'ani',
     },
+    de: {
+        text: 'Die 5 Leute einer Familie sind zusammen 200 Jahre alt. Der Vater ist 60. Die Mutter ist 2 Jahre jünger als der Vater. Der Bruder ist halb so alt wie der Vater. Die Schwester ist 40. Eva ist die Jüngste. Wie alt ist Eva?',
+        steps: ['Alter der Mutter', 'Alter des Bruders', 'Diese vier zusammen', 'Evas Alter'],
+        unit: 'Jahre',
+    },
 };

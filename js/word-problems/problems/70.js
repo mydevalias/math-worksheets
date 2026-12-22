@@ -26,4 +26,9 @@ export default {
         steps: ['Brațele celor 7 stele', 'Toate brațele'],
         unit: 'brațe',
     },
+    de: {
+        text: 'Mia findet 7 Seesterne mit je 5 Armen und einen großen Seestern mit 14 Armen. Wie viele Arme haben sie zusammen?',
+        steps: ['Arme der 7 Seesterne', 'Alle Arme'],
+        unit: 'Arme',
+    },
 };

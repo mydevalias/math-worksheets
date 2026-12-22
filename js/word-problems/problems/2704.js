@@ -26,4 +26,9 @@ export default {
         steps: ['Creioanele portocalii', 'Creioanele albastre', 'Toate creioanele'],
         unit: 'creioane cerate',
     },
+    de: {
+        text: 'Es gibt 6 Schachteln mit je 8 orangen Wachsstiften, 7 Schachteln mit je 5 blauen und 1 Schachtel mit 11 roten. Wie viele Wachsstifte sind es insgesamt?',
+        steps: ['Orange Wachsstifte', 'Blaue Wachsstifte', 'Alle Wachsstifte'],
+        unit: 'Wachsstifte',
+    },
 };

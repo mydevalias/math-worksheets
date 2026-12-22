@@ -26,4 +26,9 @@ export default {
         steps: ['Toate sandvișurile', 'Toate feliile'],
         unit: 'felii',
     },
+    de: {
+        text: 'Emma isst am Samstag 2 Sandwiches und am Sonntag 1 Sandwich. Für jedes braucht man 2 Scheiben Brot. Wie viele Scheiben Brot isst sie?',
+        steps: ['Alle Sandwiches', 'Alle Scheiben'],
+        unit: 'Scheiben',
+    },
 };

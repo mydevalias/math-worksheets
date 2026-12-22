@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele de școală', 'Orele de sport'],
         unit: 'ore',
     },
+    de: {
+        text: 'Sam macht an jedem Schultag 2 Stunden Sport. Eine Woche hat 5 Schultage, aber diese Woche ist er 2 Tage krank. Wie viele Stunden Sport macht er diese Woche?',
+        steps: ['Tage in der Schule', 'Stunden Sport'],
+        unit: 'Stunden',
+    },
 };

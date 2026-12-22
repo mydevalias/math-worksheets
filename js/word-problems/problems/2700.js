@@ -26,4 +26,9 @@ export default {
         steps: ['Elevii de joi', 'Ambele zile împreună'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Am Mittwoch spielen 37 Kinder Fußball. Am Donnerstag spielen 9 weniger. Wie viele sind das an beiden Tagen zusammen?',
+        steps: ['Kinder am Donnerstag', 'Beide Tage zusammen'],
+        unit: 'Kinder',
+    },
 };

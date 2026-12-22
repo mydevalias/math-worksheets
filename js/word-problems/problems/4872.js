@@ -26,4 +26,9 @@ export default {
         steps: ['Cocoșii', 'Găinile', 'Găinile care fac ouă', 'Găinile care nu fac ouă', 'Toate care nu fac ouă'],
         unit: 'păsări',
     },
+    de: {
+        text: 'Ein Bauernhof hat 80 Vögel: 1/4 davon sind Hähne und der Rest sind Hennen. Nur 3/4 der Hennen legen Eier. Wie viele Vögel, Hähne und Hennen, legen keine Eier?',
+        steps: ['Hähne', 'Hennen', 'Hennen, die Eier legen', 'Hennen, die keine Eier legen', 'Alle, die keine Eier legen'],
+        unit: 'Vögel',
+    },
 };

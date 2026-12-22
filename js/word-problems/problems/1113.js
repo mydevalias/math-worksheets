@@ -26,4 +26,9 @@ export default {
         steps: ['Fructele roșii', 'Fructele negre', 'Roșii și negre împreună', 'Fructele albastre'],
         unit: 'fructe',
     },
+    de: {
+        text: 'Ana pflückt 42 Beeren. Die Hälfte ist rot. Ein Drittel von allen Beeren ist schwarz. Die anderen sind blau. Wie viele sind blau?',
+        steps: ['Rote Beeren', 'Schwarze Beeren', 'Rote und schwarze zusammen', 'Blaue Beeren'],
+        unit: 'Beeren',
+    },
 };

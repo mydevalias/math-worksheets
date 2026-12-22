@@ -26,4 +26,9 @@ export default {
         steps: ['Amândoi într-o oră', 'Amândoi într-o zi', 'Amândoi într-o săptămână'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Museum hat 2 Wachleute. Jeder bekommt 20 Euro pro Stunde und arbeitet 8 Stunden am Tag, 7 Tage in der Woche. Wie viel zahlt das Museum beiden in einer Woche?',
+        steps: ['Beide in einer Stunde', 'Beide an einem Tag', 'Beide in einer Woche'],
+        unit: 'Euro',
+    },
 };

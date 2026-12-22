@@ -26,4 +26,9 @@ export default {
         steps: ['Primele 10 bilete', 'Biletele mai ieftine', '5% din 40 de lei', 'Un bilet mai ieftin', 'Cele mai ieftine împreună', 'Toate biletele'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Karte kostet 40 Euro. Wenn man mehr als 10 Karten kauft, ist jede Karte nach den ersten 10 um 5% billiger. Tom kauft 12 Karten. Wie viel bezahlt er?',
+        steps: ['Die ersten 10 Karten', 'Billigere Karten', '5% von 40 Euro', 'Eine billigere Karte', 'Die billigeren Karten zusammen', 'Alle Karten'],
+        unit: 'Euro',
+    },
 };

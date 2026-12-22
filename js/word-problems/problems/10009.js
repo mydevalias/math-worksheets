@@ -26,4 +26,9 @@ export default {
         steps: ['Lungimea și lățimea împreună', 'Triplul lățimii', 'Lățimea', 'Lungimea', 'Aria'],
         unit: 'metri pătrați',
     },
+    de: {
+        text: 'Ein rechteckiges Feld hat einen Umfang von 84 Metern. Die Länge ist 6 Meter größer als das Doppelte der Breite. Wie groß ist die Fläche des Feldes?',
+        steps: ['Länge und Breite zusammen', 'Das Dreifache der Breite', 'Die Breite', 'Die Länge', 'Die Fläche'],
+        unit: 'Quadratmeter',
+    },
 };

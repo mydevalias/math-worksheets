@@ -26,4 +26,9 @@ export default {
         steps: ['Grupurile din 60 de minute', 'Toți actorii'],
         unit: 'actori',
     },
+    de: {
+        text: 'In einer Aufführung spielen 5 Schauspieler 15 Minuten lang. Dann kommen 5 neue, und so geht es weiter. Wie viele Schauspieler spielen in 60 Minuten?',
+        steps: ['Gruppen in 60 Minuten', 'Alle Schauspieler'],
+        unit: 'Schauspieler',
+    },
 };

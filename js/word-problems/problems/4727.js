@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile de miercuri', 'Cărțile de joi', 'Toate zilele împreună'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Ein Laden verkauft am Dienstag 7 Bücher. Am Mittwoch verkauft er 3-mal so viele wie am Dienstag. Am Donnerstag verkauft er 3-mal so viele wie am Mittwoch. Wie viele Bücher verkauft er an diesen Tagen?',
+        steps: ['Bücher am Mittwoch', 'Bücher am Donnerstag', 'Alle Tage zusammen'],
+        unit: 'Bücher',
+    },
 };

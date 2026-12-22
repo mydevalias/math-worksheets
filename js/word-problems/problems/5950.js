@@ -26,4 +26,9 @@ export default {
         steps: ['Cutiile sosite', 'Borcanele din aceste cutii', 'Borcanele sparte din cele 5 cutii', 'Toate borcanele sparte', 'Borcanele bune'],
         unit: 'borcane',
     },
+    de: {
+        text: 'Ein Laden bestellt 50 Kisten mit je 20 Gläsern Honig. Aber 20 Kisten kommen nicht an. In 5 der angekommenen Kisten sind je 3 Gläser kaputt. In noch einer Kiste sind alle Gläser kaputt. Wie viele gute Gläser hat der Laden?',
+        steps: ['Kisten, die ankommen', 'Gläser in diesen Kisten', 'Kaputte Gläser in den 5 Kisten', 'Alle kaputten Gläser', 'Gute Gläser'],
+        unit: 'Gläser',
+    },
 };

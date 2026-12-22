@@ -26,4 +26,9 @@ export default {
         steps: ['Leo într-o săptămână', 'Leo în 4 săptămâni'],
         unit: 'ori',
     },
+    de: {
+        text: 'Sam geht 2-mal pro Woche in die Bücherei. Leo geht 4-mal so oft wie Sam. Wie oft geht Leo in 4 Wochen in die Bücherei?',
+        steps: ['Leo in einer Woche', 'Leo in 4 Wochen'],
+        unit: 'Mal',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Pepenii celor 3 persoane', 'Pepenii celorlalte', '2 pepeni pentru o persoană'],
         unit: 'persoane',
     },
+    de: {
+        text: 'Ein Bauer verkauft 46 Melonen. 17 Personen kaufen je eine Melone, und 3 Personen kaufen je 3 Melonen. Alle anderen kaufen je 2. Wie viele Personen kaufen 2 Melonen?',
+        steps: ['Melonen der 3 Personen', 'Melonen der anderen', '2 Melonen für eine Person'],
+        unit: 'Personen',
+    },
 };

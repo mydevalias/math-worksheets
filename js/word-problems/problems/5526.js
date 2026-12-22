@@ -26,4 +26,9 @@ export default {
         steps: ['După ce a dat 4', 'După ce a mai cumpărat 6'],
         unit: 'mere',
     },
+    de: {
+        text: 'Emma hatte 20 Äpfel. Sie gab 4 einer Freundin und kaufte dann 6 dazu. Wie viele Äpfel hat sie jetzt?',
+        steps: ['Nachdem sie 4 verschenkt hat', 'Nachdem sie 6 gekauft hat'],
+        unit: 'Äpfel',
+    },
 };

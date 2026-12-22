@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele din 2 săptămâni', 'Orele jucate', 'Orele pentru tot jocul: 100%', 'Orele rămase', 'Zilele de care mai are nevoie'],
         unit: 'zile',
     },
+    de: {
+        text: 'Tom spielt 4 Stunden am Tag ein langes Spiel. Eine Woche hat 7 Tage. Nach 2 Wochen hat er 40% des Spiels geschafft. Ab jetzt spielt er 7 Stunden am Tag. Wie viele Tage braucht er noch, um es zu beenden?',
+        steps: ['Tage in 2 Wochen', 'Stunden, die er gespielt hat', 'Stunden für das ganze Spiel: 100%', 'Stunden, die übrig sind', 'Tage, die er noch braucht'],
+        unit: 'Tage',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul jocului', 'Amândouă împreună', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva hat 55 Euro. Sie kauft ein T-Shirt für 7 Euro. Dann kauft sie ein Spiel, das 3-mal so viel kostet wie das T-Shirt. Wie viel Geld bleibt ihr?',
+        steps: ['Preis des Spiels', 'Beides zusammen', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

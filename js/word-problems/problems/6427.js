@@ -26,4 +26,9 @@ export default {
         steps: ['O pungă mai grea', '2 pungi mai grele', 'Hrana de dimineață', 'Hrana care lipsește', '50 de grame într-o pungă'],
         unit: 'pungi',
     },
+    de: {
+        text: 'Ein großer Fisch im Aquarium braucht 800 Gramm Futter am Tag. Am Morgen bekommt er einen Beutel mit 60 Gramm und 2 Beutel, die doppelt so schwer sind. Alle anderen Beutel haben 50 Gramm. Wie viele von diesen Beuteln braucht er noch?',
+        steps: ['Ein schwererer Beutel', '2 schwerere Beutel', 'Futter am Morgen', 'Futter, das er noch braucht', '50 Gramm in einem Beutel'],
+        unit: 'Beutel',
+    },
 };

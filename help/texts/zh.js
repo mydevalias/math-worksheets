@@ -1,5 +1,4 @@
 export default {
-    language: '中文',
     pageTitle: '这道题怎么做',
     back: '回到练习题',
     signs: '在我们的练习题里,x 表示“乘”,: 表示“除以”。',

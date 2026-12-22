@@ -1,5 +1,4 @@
 export default {
-    language: 'Español',
     pageTitle: 'Cómo se resuelve',
     back: 'Volver a las hojas de ejercicios',
     signs: 'En nuestras hojas, x significa "por" y : significa "dividido entre".',

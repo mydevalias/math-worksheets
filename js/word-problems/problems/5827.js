@@ -26,4 +26,9 @@ export default {
         steps: ['Iepurii', 'Șoarecii', 'Toate animalele'],
         unit: 'animale',
     },
+    de: {
+        text: '1 Hund und 4 Katzen rennen über eine Wiese. Hinter jeder Katze rennen 2 Kaninchen, und hinter jedem Kaninchen rennen 3 Mäuse. Wie viele Tiere rennen?',
+        steps: ['Kaninchen', 'Mäuse', 'Alle Tiere'],
+        unit: 'Tiere',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe suc', 'Banii pe prăjituri', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo verkauft 40 Becher Saft für je 3 Euro und 18 Kuchen für je 2 Euro. Wie viel Geld bekommt er?',
+        steps: ['Geld für den Saft', 'Geld für die Kuchen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

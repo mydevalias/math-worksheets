@@ -26,4 +26,9 @@ export default {
         steps: ['Banii împrumutați', 'Toți banii', 'Banii cheltuiți', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva möchte Geschenke kaufen. Sie leiht sich 20 Euro von ihrem Bruder, 40 Euro von ihrem Vater und 30 Euro von ihrer Mutter. Ihre Oma schenkt ihr 70 Euro, und sie hat selbst 100 Euro. Sie gibt 3/4 vom ganzen Geld aus. Wie viel hat sie noch?',
+        steps: ['Geliehenes Geld', 'Das ganze Geld', 'Ausgegebenes Geld', 'Geld, das übrig ist'],
+        unit: 'Euro',
+    },
 };

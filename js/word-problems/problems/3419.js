@@ -26,4 +26,9 @@ export default {
         steps: ['Timbrele de pe una din primele pagini', 'Timbrele de pe primele 10 pagini', 'Celelalte pagini', 'Timbrele de pe celelalte pagini', 'Toate timbrele'],
         unit: 'timbre',
     },
+    de: {
+        text: 'Ein Album hat 50 Seiten. Jede der ersten 10 Seiten hat 5 Reihen mit je 30 Briefmarken. Jede der anderen Seiten hat 50 Briefmarken. Wie viele Briefmarken sind im Album?',
+        steps: ['Briefmarken auf einer der ersten Seiten', 'Briefmarken auf den ersten 10 Seiten', 'Die anderen Seiten', 'Briefmarken auf den anderen Seiten', 'Alle Briefmarken'],
+        unit: 'Briefmarken',
+    },
 };

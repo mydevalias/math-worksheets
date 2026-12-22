@@ -26,4 +26,9 @@ export default {
         steps: ['Bicicletele pentru copii', 'Cele cu un far', 'Cele cu două faruri'],
         unit: 'biciclete',
     },
+    de: {
+        text: 'Ein Laden hat 600 Fahrräder. 60% davon sind für Kinder. 40% der Kinderräder haben nur eine Lampe. Die anderen Kinderräder haben zwei. Wie viele Kinderräder haben zwei Lampen?',
+        steps: ['Kinderräder', 'Kinderräder mit einer Lampe', 'Kinderräder mit zwei Lampen'],
+        unit: 'Fahrräder',
+    },
 };

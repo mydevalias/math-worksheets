@@ -26,4 +26,9 @@ export default {
         steps: ['Fructele coapte', 'Fructele mâncate de păsări', 'Fructele coapte rămase'],
         unit: 'fructe de mango',
     },
+    de: {
+        text: 'An einem Baum hängen 400 Mangos. 3/5 davon sind reif. Vögel fressen 60% der reifen Mangos. Wie viele reife Mangos bleiben übrig?',
+        steps: ['Reife Mangos', 'Mangos, die die Vögel fressen', 'Reife Mangos, die übrig bleiben'],
+        unit: 'Mangos',
+    },
 };

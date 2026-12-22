@@ -26,4 +26,9 @@ export default {
         steps: ['Toate tulpinile', 'Toate frunzele'],
         unit: 'frunze',
     },
+    de: {
+        text: 'Emma hat 6 Pflanzen. Jede Pflanze hat 7 Stängel, und jeder Stängel hat 30 Blätter. Wie viele Blätter sind es insgesamt?',
+        steps: ['Alle Stängel', 'Alle Blätter'],
+        unit: 'Blätter',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Pâinile dintr-o oră', 'Orele din primele 5 zile', 'Orele din celelalte 2 zile', 'Orele dintr-o săptămână', 'Pâinile dintr-o săptămână', 'Pâinile din 3 săptămâni'],
         unit: 'pâini',
     },
+    de: {
+        text: 'Ein Bäcker hat 4 Öfen. Jeder Ofen backt 5 Brote pro Stunde. Die Öfen laufen an 5 Tagen je 5 Stunden und an den anderen 2 Tagen der Woche je 2 Stunden. Wie viele Brote backt der Bäcker in 3 Wochen?',
+        steps: ['Brote in einer Stunde', 'Stunden an den ersten 5 Tagen', 'Stunden an den anderen 2 Tagen', 'Stunden in einer Woche', 'Brote in einer Woche', 'Brote in 3 Wochen'],
+        unit: 'Brote',
+    },
 };

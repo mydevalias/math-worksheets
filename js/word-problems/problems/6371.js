@@ -26,4 +26,9 @@ export default {
         steps: ['Orele de muncă', 'Banii pe muncă', 'Munca și piesele împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Mechaniker repariert ein Auto. Er arbeitet 14 Tage lang 8 Stunden am Tag und nimmt 60 Euro pro Stunde. Die neuen Teile kosten 2500 Euro. Wie viel kostet die Reparatur insgesamt?',
+        steps: ['Arbeitsstunden', 'Geld für die Arbeit', 'Arbeit und Teile zusammen'],
+        unit: 'Euro',
+    },
 };

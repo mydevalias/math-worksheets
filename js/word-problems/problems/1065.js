@@ -26,4 +26,9 @@ export default {
         steps: ['Hrana șerpilor', 'Hrana șopârlelor', 'Hrana țestoaselor', 'Toată hrana într-o lună', 'Hrana în 12 luni'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben hat 4 Schlangen, 2 Eidechsen und 3 Schildkröten. Jeden Monat kostet das Futter 10 Euro für eine Schlange, 5 Euro für eine Eidechse und 15 Euro für eine Schildkröte. Wie viel kostet das ganze Futter in 12 Monaten?',
+        steps: ['Futter für die Schlangen', 'Futter für die Eidechsen', 'Futter für die Schildkröten', 'Das ganze Futter im Monat', 'Futter in 12 Monaten'],
+        unit: 'Euro',
+    },
 };

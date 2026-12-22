@@ -26,4 +26,9 @@ export default {
         steps: ['Lumânările rămase după Mia', 'Lumânările folosite de Nina', 'Lumânările rămase acum'],
         unit: 'lumânări',
     },
+    de: {
+        text: 'Mia und Nina kaufen zusammen 40 Kerzen. Mia verbraucht die Hälfte. Dann verbraucht Nina 70% der übrigen Kerzen. Wie viele Kerzen sind jetzt noch da?',
+        steps: ['Kerzen, die nach Mia übrig sind', 'Kerzen, die Nina verbraucht', 'Kerzen, die jetzt da sind'],
+        unit: 'Kerzen',
+    },
 };

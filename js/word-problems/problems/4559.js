@@ -26,4 +26,9 @@ export default {
         steps: ['Mâncate seara', 'Rămase după seară', 'Feliile mâncate de Max', 'Rămase după Max', 'Feliile celor 2 copii', 'Rămase la sfârșit'],
         unit: 'felii',
     },
+    de: {
+        text: 'Eine Pizza ist in 16 Stücke geschnitten. Am Abend isst eine Familie ein Viertel davon. Am nächsten Tag isst Max ein Viertel vom Rest. Dann essen 2 Kinder je 2 Stücke. Wie viele Stücke sind übrig?',
+        steps: ['Am Abend gegessen', 'Nach dem Abend übrig', 'Stücke, die Max isst', 'Nach Max übrig', 'Stücke der 2 Kinder', 'Am Ende übrig'],
+        unit: 'Stücke',
+    },
 };

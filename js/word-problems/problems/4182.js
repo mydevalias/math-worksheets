@@ -26,4 +26,9 @@ export default {
         steps: ['Săptămâna 2', 'Săptămâna 3', 'Săptămâna 4', 'Primele patru săptămâni împreună', 'Restul este pentru săptămâna 5'],
         unit: 'lei',
     },
+    de: {
+        text: 'Nina möchte in 5 Wochen 80 Euro sparen. In der ersten Woche spart sie 4 Euro. In den Wochen 2, 3 und 4 spart sie jeweils doppelt so viel wie in der Woche davor. Wie viel muss sie in Woche 5 sparen?',
+        steps: ['Woche 2', 'Woche 3', 'Woche 4', 'Die ersten vier Wochen zusammen', 'Der Rest ist für Woche 5'],
+        unit: 'Euro',
+    },
 };

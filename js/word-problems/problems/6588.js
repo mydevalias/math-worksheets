@@ -26,4 +26,9 @@ export default {
         steps: ['Fetele, și tot atâția băieți', 'Fetele cu câine', 'Băieții cu câine', 'Toți împreună'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Eine Schule hat 100 Schüler. Die Hälfte sind Mädchen und die Hälfte sind Jungen. 20% der Mädchen und 10% der Jungen haben einen Hund. Wie viele Schüler haben einen Hund?',
+        steps: ['Mädchen, und genauso viele Jungen', 'Mädchen mit Hund', 'Jungen mit Hund', 'Beide zusammen'],
+        unit: 'Schüler',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Căpșunile', 'Boabele pentru o prietenă', 'Boabele rămase', 'Căpșunile pentru o prietenă', 'Căpșunile rămase', 'Toate fructele rămase'],
         unit: 'fructe',
     },
+    de: {
+        text: 'Nina hat 100 Weintrauben. Sie hat 3/5 so viele Erdbeeren wie Weintrauben. Sie gibt jeder ihrer 2 Freundinnen 1/5 aller Weintrauben und 1/5 aller Erdbeeren. Wie viele Früchte hat Nina noch?',
+        steps: ['Erdbeeren', 'Weintrauben für eine Freundin', 'Weintrauben, die übrig sind', 'Erdbeeren für eine Freundin', 'Erdbeeren, die übrig sind', 'Alle Früchte, die übrig sind'],
+        unit: 'Früchte',
+    },
 };

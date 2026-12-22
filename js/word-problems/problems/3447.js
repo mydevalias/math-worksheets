@@ -26,4 +26,9 @@ export default {
         steps: ['Bicicletele', 'Roțile bicicletelor', 'Tricicletele', 'Roțile tricicletelor', 'Toate roțile'],
         unit: 'roți',
     },
+    de: {
+        text: '40 Kinder machen bei einem Rennen mit. 3/5 davon fahren Fahrräder mit 2 Rädern. Alle anderen fahren Dreiräder mit 3 Rädern. Wie viele Räder gibt es im Rennen?',
+        steps: ['Fahrräder', 'Räder der Fahrräder', 'Dreiräder', 'Räder der Dreiräder', 'Alle Räder'],
+        unit: 'Räder',
+    },
 };

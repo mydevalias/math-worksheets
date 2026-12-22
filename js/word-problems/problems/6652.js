@@ -26,4 +26,9 @@ export default {
         steps: ['Roșii și verzi împreună', 'Toate celelalte bomboane'],
         unit: 'bomboane',
     },
+    de: {
+        text: 'In einer Schale sind 285 Bonbons. 49 sind rot und 59 sind grün. Wie viele Bonbons haben eine andere Farbe?',
+        steps: ['Rote und grüne zusammen', 'Alle anderen Bonbons'],
+        unit: 'Bonbons',
+    },
 };

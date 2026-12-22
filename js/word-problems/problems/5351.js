@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele portocalii', 'Bilele albastre', 'Toate bilele'],
         unit: 'bile',
     },
+    de: {
+        text: 'Mia hat 13 rosa Murmeln. Sie hat 9 orange Murmeln weniger als rosa. Blaue hat sie 4-mal so viele wie orange. Wie viele Murmeln hat sie insgesamt?',
+        steps: ['Orange Murmeln', 'Blaue Murmeln', 'Alle Murmeln'],
+        unit: 'Murmeln',
+    },
 };

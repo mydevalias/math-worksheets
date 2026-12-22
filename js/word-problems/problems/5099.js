@@ -26,4 +26,9 @@ export default {
         steps: ['Mașinuțele lui Sam', 'Mașinuțele lui Leo'],
         unit: 'mașinuțe',
     },
+    de: {
+        text: 'Tom hat 6 Spielzeugautos. Sam hat halb so viele wie Tom. Leo hat 10 mehr als Sam. Wie viele Spielzeugautos hat Leo?',
+        steps: ['Sams Autos', 'Leos Autos'],
+        unit: 'Autos',
+    },
 };

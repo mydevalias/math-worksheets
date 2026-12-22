@@ -26,4 +26,9 @@ export default {
         steps: ['Orele din aprilie', 'Orele din iunie', 'Orele din septembrie', 'Toate orele', 'Împărțite la 3 luni'],
         unit: 'ore',
     },
+    de: {
+        text: 'April, Juni und September haben je 30 Tage. Sam arbeitet im April jeden Tag 6 Stunden, im Juni jeden Tag 5 Stunden und im September jeden Tag 8 Stunden. Wie viele Stunden im Monat arbeitet er in diesen 3 Monaten im Durchschnitt?',
+        steps: ['Stunden im April', 'Stunden im Juni', 'Stunden im September', 'Alle Stunden', 'Auf 3 Monate verteilt'],
+        unit: 'Stunden',
+    },
 };

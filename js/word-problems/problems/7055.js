@@ -26,4 +26,9 @@ export default {
         steps: ['Pâinile coapte', 'Pâinile vândute', 'Pâinile rămase'],
         unit: 'pâini',
     },
+    de: {
+        text: 'Eine Bäckerei backt 3-mal am Tag Brot, jedes Mal 48 Brote. Heute verkauft sie 37 Brote, dann 52, dann 49. Wie viele Brote sind übrig?',
+        steps: ['Gebackene Brote', 'Verkaufte Brote', 'Brote, die übrig sind'],
+        unit: 'Brote',
+    },
 };

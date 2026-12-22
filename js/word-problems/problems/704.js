@@ -26,4 +26,9 @@ export default {
         steps: ['Toate roșiile', '3 roșii pentru un bol'],
         unit: 'boluri',
     },
+    de: {
+        text: 'Für eine Schüssel Salat braucht man 3 Tomaten. Eva hat 5 Tomaten und ihre Schwester bringt noch 4. Wie viele Schüsseln Salat können sie machen?',
+        steps: ['Alle Tomaten', '3 Tomaten für eine Schüssel'],
+        unit: 'Schüsseln',
+    },
 };

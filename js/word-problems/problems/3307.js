@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele în care aleargă', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Leo läuft jedes Mal 30 Minuten. In der ersten Woche läuft er an 3 Tagen und in der zweiten an 5 Tagen. Wie viele Stunden läuft er in beiden Wochen?',
+        steps: ['Tage, an denen er läuft', 'Alle Minuten', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

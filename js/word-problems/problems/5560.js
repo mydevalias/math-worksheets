@@ -26,4 +26,9 @@ export default {
         steps: ['Coșurile de 2', 'Coșurile de 3', 'Toate punctele'],
         unit: 'puncte',
     },
+    de: {
+        text: 'In einem Basketballspiel trifft Leo 7 Körbe zu 2 Punkten und 3 Körbe zu 3 Punkten. Wie viele Punkte macht er insgesamt?',
+        steps: ['Körbe zu 2', 'Körbe zu 3', 'Alle Punkte'],
+        unit: 'Punkte',
+    },
 };

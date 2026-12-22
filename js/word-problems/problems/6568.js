@@ -26,4 +26,9 @@ export default {
         steps: ['Toate paginile', '4 pagini pe zi'],
         unit: 'zile',
     },
+    de: {
+        text: 'Ben kauft 5 Hefte mit je 40 Seiten. Er braucht 4 Seiten am Tag. Wie viele Tage reichen die Hefte?',
+        steps: ['Alle Seiten', '4 Seiten am Tag'],
+        unit: 'Tage',
+    },
 };

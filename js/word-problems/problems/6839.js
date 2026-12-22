@@ -26,4 +26,9 @@ export default {
         steps: ['60% din 5 zile', 'Primul drum', 'Ambele drumuri împreună'],
         unit: 'zile',
     },
+    de: {
+        text: 'Ein Schiff soll 5 Tage fahren, aber wegen schlechten Wetters dauert die Fahrt 60% länger. Danach macht es eine zweite Fahrt von 3 Tagen. Wie viele Tage ist das Schiff insgesamt auf See?',
+        steps: ['60% von 5 Tagen', 'Die erste Fahrt', 'Beide Fahrten zusammen'],
+        unit: 'Tage',
+    },
 };

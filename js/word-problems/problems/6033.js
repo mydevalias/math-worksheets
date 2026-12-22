@@ -26,4 +26,9 @@ export default {
         steps: ['Ambele scaune', 'Un scaun'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma bezahlt 56 Euro für einen Tisch und 2 Stühle. Der Tisch kostet 34 Euro. Beide Stühle kosten gleich viel. Wie viel kostet ein Stuhl?',
+        steps: ['Beide Stühle', 'Ein Stuhl'],
+        unit: 'Euro',
+    },
 };

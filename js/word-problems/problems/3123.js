@@ -26,4 +26,9 @@ export default {
         steps: ['Coșurile lui Max', 'Coșurile lui Ben', 'Amândoi împreună'],
         unit: 'coșuri',
     },
+    de: {
+        text: 'Max und Ben spielen Basketball. Jeder Korb gibt 3 Punkte. Max bekommt 9 Punkte und Ben bekommt 6 Punkte. Wie viele Körbe werfen sie zusammen?',
+        steps: ['Körbe von Max', 'Körbe von Ben', 'Beide zusammen'],
+        unit: 'Körbe',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Plăcintele lui Tom', 'Plăcintele surorii', 'Plăcintele mamei', 'Toate plăcintele'],
         unit: 'plăcinte',
     },
+    de: {
+        text: 'Tom backt 3 Kuchen am Tag. Seine Schwester backt 6 Kuchen am Tag und seine Mutter 8 Kuchen am Tag. Wie viele Kuchen backen sie in 7 Tagen?',
+        steps: ['Kuchen von Tom', 'Kuchen von der Schwester', 'Kuchen von der Mutter', 'Alle Kuchen'],
+        unit: 'Kuchen',
+    },
 };

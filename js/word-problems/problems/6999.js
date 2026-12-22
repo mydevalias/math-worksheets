@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile dintr-o oră', 'Paginile rămase', 'Orele de care mai are nevoie'],
         unit: 'ore',
     },
+    de: {
+        text: 'Evas Buch hat 210 Seiten. Vor einer Stunde war sie auf Seite 60. Jetzt ist sie auf Seite 90. Sie liest immer gleich schnell. Wie viele Stunden braucht sie noch bis zum Ende?',
+        steps: ['Seiten in einer Stunde', 'Seiten, die übrig sind', 'Stunden, die sie noch braucht'],
+        unit: 'Stunden',
+    },
 };

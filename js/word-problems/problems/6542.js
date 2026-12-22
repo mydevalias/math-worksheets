@@ -26,4 +26,9 @@ export default {
         steps: ['Vizitatorii de duminică', 'Cele două zile împreună'],
         unit: 'vizitatori',
     },
+    de: {
+        text: 'Ein Park hat am Samstag 200 Besucher. Am Sonntag sind es 40 mehr als am Samstag. Wie viele Besucher sind es an beiden Tagen zusammen?',
+        steps: ['Besucher am Sonntag', 'Beide Tage zusammen'],
+        unit: 'Besucher',
+    },
 };

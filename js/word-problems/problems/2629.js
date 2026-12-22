@@ -26,4 +26,9 @@ export default {
         steps: ['Toți banii', 'Numărul de păsări', 'Aripile tuturor păsărilor'],
         unit: 'aripi',
     },
+    de: {
+        text: 'Tom bekommt von jedem seiner 4 Großeltern 50 Euro. Für das ganze Geld kauft er Spielzeugvögel für je 20 Euro. Jeder Vogel hat 2 Flügel. Wie viele Flügel haben alle Vögel?',
+        steps: ['Das ganze Geld', 'Anzahl der Vögel', 'Flügel aller Vögel'],
+        unit: 'Flügel',
+    },
 };

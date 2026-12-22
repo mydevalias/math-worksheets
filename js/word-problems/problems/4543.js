@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii din fiecare dintre celelalte', 'Toți peștii'],
         unit: 'pești',
     },
+    de: {
+        text: 'Sam hat 3 Aquarien. Im ersten sind 20 Fische. In jedem der beiden anderen sind doppelt so viele wie im ersten. Wie viele Fische hat Sam insgesamt?',
+        steps: ['Fische in jedem der beiden anderen', 'Alle Fische'],
+        unit: 'Fische',
+    },
 };

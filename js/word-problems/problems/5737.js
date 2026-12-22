@@ -26,4 +26,9 @@ export default {
         steps: ['Toate creioanele', 'Creioanele rămase'],
         unit: 'creioane',
     },
+    de: {
+        text: 'Leo hat 2 Schachteln mit je 14 Bleistiften. Er gibt seinem Bruder 6 Bleistifte. Wie viele Bleistifte hat er noch?',
+        steps: ['Alle Bleistifte', 'Bleistifte, die übrig sind'],
+        unit: 'Bleistifte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele dintr-o zi', 'Minutele din 30 de zile', 'Același timp în ore'],
         unit: 'ore',
     },
+    de: {
+        text: 'Leo putzt sich 3-mal am Tag die Zähne, jedes Mal 2 Minuten. Wie viele Stunden putzt er in 30 Tagen seine Zähne?',
+        steps: ['Minuten an einem Tag', 'Minuten in 30 Tagen', 'Das Gleiche in Stunden'],
+        unit: 'Stunden',
+    },
 };

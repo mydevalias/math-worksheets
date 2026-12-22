@@ -26,4 +26,9 @@ export default {
         steps: ['Zilele în plus', 'Toate zilele'],
         unit: 'zile',
     },
+    de: {
+        text: 'Max darf 14 Tage lang nicht am Computer spielen. Für jede seiner 4 schlechten Noten kommen 3 Tage dazu. Wie viele Tage sind das insgesamt?',
+        steps: ['Zusätzliche Tage', 'Alle Tage'],
+        unit: 'Tage',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate brioșele', '3 brioșe pentru un copil'],
         unit: 'copii',
     },
+    de: {
+        text: 'Emma hat 4 Schachteln mit je 12 Muffins. Sie gibt jedem Kind 3 Muffins. Wie viele Kinder bekommen Muffins?',
+        steps: ['Alle Muffins', '3 Muffins für ein Kind'],
+        unit: 'Kinder',
+    },
 };

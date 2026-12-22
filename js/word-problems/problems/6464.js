@@ -26,4 +26,9 @@ export default {
         steps: ['Mașinuțele de azi', 'Cele două zile împreună'],
         unit: 'mașinuțe',
     },
+    de: {
+        text: 'Eine Fabrik hat gestern 60 Spielzeugautos gebaut. Heute hat sie doppelt so viele gebaut. Wie viele Autos sind es an beiden Tagen zusammen?',
+        steps: ['Autos von heute', 'Beide Tage zusammen'],
+        unit: 'Autos',
+    },
 };

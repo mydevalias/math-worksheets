@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe cafea', 'Banii pe ceai', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'In einem Café kaufen 7 Leute Kaffee für je 5 Euro und 8 Leute Tee für je 4 Euro. Wie viel Geld bekommt das Café?',
+        steps: ['Geld für Kaffee', 'Geld für Tee', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

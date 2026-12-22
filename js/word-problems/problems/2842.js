@@ -26,4 +26,9 @@ export default {
         steps: ['Biletele pentru roată', 'Biletele pentru trenuleț', 'Biletele pentru tobogan', 'Toate biletele', 'Biletele care lipsesc'],
         unit: 'bilete',
     },
+    de: {
+        text: 'Im Freizeitpark kostet das Riesenrad 2 Tickets, die Bahn 5 Tickets und die Rutsche 1 Ticket. Mia möchte 2-mal auf das Riesenrad, 3-mal in die Bahn und 7-mal auf die Rutsche. Sie hat 20 Tickets. Wie viele Tickets braucht sie noch?',
+        steps: ['Tickets für das Riesenrad', 'Tickets für die Bahn', 'Tickets für die Rutsche', 'Alle Tickets', 'Tickets, die fehlen'],
+        unit: 'Tickets',
+    },
 };

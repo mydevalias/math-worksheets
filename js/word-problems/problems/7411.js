@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile date de Ben', 'Cărțile rămase lui Ben', 'Cărțile date de Nina', 'Cărțile rămase Ninei', 'Amândoi împreună'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Ben hat 24 Bücher und gibt ein Viertel davon der Bücherei. Nina hat 30 Bücher und gibt ein Drittel davon der Bücherei. Wie viele Bücher haben sie noch zusammen?',
+        steps: ['Bücher, die Ben weggibt', 'Bücher, die Ben behält', 'Bücher, die Nina weggibt', 'Bücher, die Nina behält', 'Beide zusammen'],
+        unit: 'Bücher',
+    },
 };

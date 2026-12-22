@@ -26,4 +26,9 @@ export default {
         steps: ['Diferența într-un minut', 'Diferența într-o oră: 60 de minute'],
         unit: 'cuvinte',
     },
+    de: {
+        text: 'Leo tippt 20 Wörter pro Minute und Eva tippt 40 Wörter pro Minute. Wie viele Wörter tippt Eva in einer Stunde mehr als Leo?',
+        steps: ['Unterschied in einer Minute', 'Unterschied in einer Stunde: 60 Minuten'],
+        unit: 'Wörter',
+    },
 };

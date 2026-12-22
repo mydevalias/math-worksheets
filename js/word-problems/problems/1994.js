@@ -26,4 +26,9 @@ export default {
         steps: ['Broasca maro într-un minut', 'Ambele broaște într-un minut', 'Ambele broaște în 20 de minute'],
         unit: 'sărituri',
     },
+    de: {
+        text: 'Ein grüner Frosch springt 5-mal pro Minute. Ein brauner Frosch springt doppelt so oft. Wie viele Sprünge machen die beiden Frösche in 20 Minuten?',
+        steps: ['Der braune Frosch in einer Minute', 'Beide Frösche in einer Minute', 'Beide Frösche in 20 Minuten'],
+        unit: 'Sprünge',
+    },
 };

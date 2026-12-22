@@ -26,4 +26,9 @@ export default {
         steps: ['Cele 3 vârste la un loc', 'Vârsta mătușii'],
         unit: 'ani',
     },
+    de: {
+        text: 'Eine Tante hat 3 Neffen, die alle 8 Jahre alt sind. Sie ist doppelt so alt wie die 3 Neffen zusammen. Wie alt ist die Tante?',
+        steps: ['Das Alter der 3 Neffen zusammen', 'Alter der Tante'],
+        unit: 'Jahre',
+    },
 };

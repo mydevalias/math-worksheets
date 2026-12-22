@@ -26,4 +26,9 @@ export default {
         steps: ['Calculatoarele', 'Tabletele', 'Totul împreună', 'Restul primit'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Schule kauft 2 Computer für je 600 Euro und 4 Tablets für je 400 Euro. Sie bezahlt mit 3000 Euro. Wie viel Geld bekommt die Schule zurück?',
+        steps: ['Die Computer', 'Die Tablets', 'Alles zusammen', 'Geld, das sie zurückbekommt'],
+        unit: 'Euro',
+    },
 };

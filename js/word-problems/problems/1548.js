@@ -26,4 +26,9 @@ export default {
         steps: ['Câștigul la o pungă', 'Câștigul la 30 de pungi'],
         unit: 'lei',
     },
+    de: {
+        text: 'Sam kauft Tüten Popcorn für je 4 Euro und verkauft sie für je 8 Euro. Wie viel Gewinn macht er mit 30 Tüten?',
+        steps: ['Gewinn mit einer Tüte', 'Gewinn mit 30 Tüten'],
+        unit: 'Euro',
+    },
 };

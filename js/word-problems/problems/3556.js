@@ -26,4 +26,9 @@ export default {
         steps: ['Săptămâna 2', 'Săptămâna 3', 'Săptămâna 4', 'Diferența'],
         unit: 'pixuri',
     },
+    de: {
+        text: 'Nina hat in Woche 1 4 Stifte. In den Wochen 2, 3 und 4 verdoppelt sich die Zahl ihrer Stifte jede Woche. Sam hat 16 Stifte. Wie viele Stifte hat Nina in Woche 4 mehr als Sam?',
+        steps: ['Woche 2', 'Woche 3', 'Woche 4', 'Der Unterschied'],
+        unit: 'Stifte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Plantele pe care le are', 'Plantele care lipsesc'],
         unit: 'plante',
     },
+    de: {
+        text: 'Emma hat 3 Farne, 5 Palmen und 7 Kakteen. Sie möchte insgesamt 24 Pflanzen haben. Wie viele Pflanzen fehlen ihr noch?',
+        steps: ['Pflanzen, die sie hat', 'Pflanzen, die fehlen'],
+        unit: 'Pflanzen',
+    },
 };

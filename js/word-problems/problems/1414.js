@@ -26,4 +26,9 @@ export default {
         steps: ['Lalelele din a doua zi', 'Trandafirii din a doua zi', 'Lalelele din a treia zi', 'Toate lalelele', 'Toți trandafirii', 'Banii pe lalele', 'Banii pe trandafiri', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Am ersten Tag verkauft Mia 30 Tulpen und 20 Rosen. Am zweiten Tag verkauft sie von beiden doppelt so viele. Am dritten Tag verkauft sie nur 10% der Tulpen vom zweiten Tag und 16 Rosen. Eine Tulpe kostet 2 Euro und eine Rose kostet 3 Euro. Wie viel Geld bekommt sie?',
+        steps: ['Tulpen am zweiten Tag', 'Rosen am zweiten Tag', 'Tulpen am dritten Tag', 'Alle Tulpen', 'Alle Rosen', 'Geld für die Tulpen', 'Geld für die Rosen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Vasele de marți', 'Luni și marți împreună', 'Vasele de miercuri'],
         unit: 'vase',
     },
+    de: {
+        text: 'Nina macht am Montag 12 Tontöpfe und am Dienstag doppelt so viele. Am Mittwoch macht sie noch einige. Jetzt sind es insgesamt 50 Töpfe. Wie viele hat sie am Mittwoch gemacht?',
+        steps: ['Töpfe am Dienstag', 'Montag und Dienstag zusammen', 'Töpfe am Mittwoch'],
+        unit: 'Töpfe',
+    },
 };

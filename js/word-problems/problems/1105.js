@@ -26,4 +26,9 @@ export default {
         steps: ['Oamenii veniți înainte de început', 'Oamenii care nu au ajuns încă', 'Oamenii veniți după primul cântec', 'Oamenii care tot lipsesc', 'Oamenii care nu vin deloc'],
         unit: 'oameni',
     },
+    de: {
+        text: '900 Leute kaufen eine Karte für ein Konzert. 3/4 davon kommen, bevor es anfängt. 5/9 der anderen kommen kurz nach dem ersten Lied. Noch 80 Leute kommen in der Mitte. Der Rest kommt gar nicht. Wie viele Leute kommen nicht?',
+        steps: ['Leute, die vor dem Anfang kommen', 'Leute, die noch nicht da sind', 'Leute, die nach dem ersten Lied kommen', 'Leute, die immer noch fehlen', 'Leute, die gar nicht kommen'],
+        unit: 'Leute',
+    },
 };

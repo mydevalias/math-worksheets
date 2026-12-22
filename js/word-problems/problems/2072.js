@@ -26,4 +26,9 @@ export default {
         steps: ['Secundele în care se oprește', 'Secundele în care sare', 'Secundele pentru o săritură', 'Săriturile din acel minut'],
         unit: 'sărituri',
     },
+    de: {
+        text: 'Eva springt Seil. Sie macht 5 Sprünge in 10 Sekunden. In einer Minute, das sind 60 Sekunden, macht sie 2-mal je 8 Sekunden Pause. Wie viele Sprünge macht sie in dieser Minute?',
+        steps: ['Sekunden Pause', 'Sekunden, in denen sie springt', 'Sekunden für einen Sprung', 'Sprünge in der Minute'],
+        unit: 'Sprünge',
+    },
 };

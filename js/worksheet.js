@@ -2,6 +2,8 @@
 // No page code here, so it can also run in Node for the tests.
 
 import { findType } from './problem-types/index.js';
+import { LANGUAGES } from './problem-types/word.js';
+import { translate } from './texts/index.js';
 
 export const MAX_PROBLEMS = 200;
 
@@ -47,10 +49,27 @@ export function isCorrect(problem, typed) {
     return cleaned === String(problem.answer).toUpperCase().replace(/\s+/g, '');
 }
 
-// settings = { type, count, ...the type's own fields }
+// settings = { type, count, language, ...the type's own fields }; no language means English.
 // sheet: what type.loadSheet gave, for the types that load their problems.
 // Returns { test } or { error }
 export function generateTest(settings, sheet = {}) {
+    const outcome = makeTest(settings, sheet);
+    return outcome.error ? { error: translate(outcome.error, settings.language) } : outcome;
+}
+
+// A problem in the language of the sheet. Word problems come in it already.
+export function translateProblem(problem, language) {
+    if (problem.answerLabel) {
+        return problem;
+    }
+    return {
+        ...problem,
+        text: translate(problem.text, language),
+        steps: (problem.steps || []).map((step) => translate(step, language)),
+    };
+}
+
+function makeTest(settings, sheet) {
     const type = findType(settings.type);
     if (!type) {
         return { error: 'Unknown problem type.' };
@@ -80,7 +99,7 @@ export function generateTest(settings, sheet = {}) {
             continue;
         }
         seen.add(problem.text);
-        problems.push(problem);
+        problems.push(translateProblem(problem, settings.language));
     }
     // Easier problems first. sort() keeps the order of equally hard ones.
     problems.sort((x, y) => (x.difficulty || 0) - (y.difficulty || 0));
@@ -88,16 +107,13 @@ export function generateTest(settings, sheet = {}) {
     const test = {
         id: newId(),
         date: nowText(),
-        title: type.title(settings),
-        answerHint: type.answerHint || '',
-        labels: type.labels ? type.labels(settings) : ENGLISH_LABELS,
+        title: type.onePerPage ? type.title(settings) : translate(type.title(settings), settings.language),
+        answerHint: translate(type.answerHint || '', settings.language),
+        labels: LANGUAGES[settings.language || 'en'].labels,
         settings: settings,
         problems: problems,
         typed: [],
         score: null,
-        // How often the answers were revealed: by checking (shows corrections) or by downloading them.
-        timesChecked: 0,
-        timesAnswersDownloaded: 0,
     };
 
     if (type.onePerPage) {
@@ -116,21 +132,21 @@ export function generateTest(settings, sheet = {}) {
 const PAGE_WIDTH = 80;
 const PAGE_LINES = 60;
 const COLUMN_GAP = '   ';
-const ENGLISH_LABELS = { date: 'Date', name: 'Name', test: 'Test', answers: 'Answers', working: 'Answers with working', page: 'page' };
 
 // Tests saved before word problems existed have no labels.
 function labelsOf(test) {
-    return test.labels || ENGLISH_LABELS;
+    return test.labels || LANGUAGES.en.labels;
 }
 
 function headerLines(test, heading) {
     const labels = labelsOf(test);
     const lines = [];
-    lines.push(test.title.toUpperCase() + (heading ? '  -  ' + heading.toUpperCase() : ''));
+    const title = test.title.toUpperCase() + (heading ? '  -  ' + heading.toUpperCase() : '');
+    lines.push(...wrapText(title, PAGE_WIDTH));
     lines.push(labels.date + ': ' + test.date + '    ' + labels.name + ': ______________');
     lines.push((test.number ? labels.test + ' ' + test.number + '    ' : '') + 'ID: ' + test.id);
     if (test.answerHint) {
-        lines.push(test.answerHint);
+        lines.push(...wrapText(test.answerHint, PAGE_WIDTH));
     }
     lines.push('');
     return lines;
@@ -161,7 +177,7 @@ function layOut(test, withAnswers) {
     }
     let cellWidth = 0;
     for (const cell of cells) {
-        cellWidth = Math.max(cellWidth, cell.length);
+        cellWidth = Math.max(cellWidth, textWidth(cell));
     }
     // As many columns as fit across the page, at most 3; long expressions get one per line.
     let columns = 3;
@@ -180,7 +196,7 @@ function layOut(test, withAnswers) {
         for (let column = 0; column < columns; column++) {
             const index = row + column * rows;
             if (index < cells.length) {
-                parts.push(cells[index].padEnd(cellWidth));
+                parts.push(padText(cells[index], cellWidth));
             }
         }
         lines.push(parts.join(COLUMN_GAP).trimEnd());
@@ -191,9 +207,13 @@ function layOut(test, withAnswers) {
     return { lines, capacity };
 }
 
+function padText(text, width) {
+    return text + ' '.repeat(Math.max(0, width - textWidth(text)));
+}
+
 // How many columns a text takes: Chinese characters are two wide, and the marks that
 // Hindi puts on a letter take no room of their own.
-function textWidth(text) {
+export function textWidth(text) {
     let width = 0;
     for (const character of text) {
         if (/\p{Mn}/u.test(character)) {
@@ -261,14 +281,14 @@ export function buildText(test, withAnswers) {
 
 // Splits a long working line at its "=" signs so it fits `width`.
 function wrapAtEquals(text, width) {
-    if (text.length <= width) {
+    if (textWidth(text) <= width) {
         return [text];
     }
     const parts = text.split(' = ');
     const lines = [];
     let current = parts[0];
     for (const part of parts.slice(1)) {
-        if ((current + ' = ' + part).length <= width) {
+        if (textWidth(current + ' = ' + part) <= width) {
             current += ' = ' + part;
         } else {
             lines.push(current);
@@ -313,7 +333,7 @@ function buildPages(test, heading, blocks) {
     for (const block of blocks) {
         if (page.length + block.length > PAGE_LINES) {
             pages.push(page);
-            page = [labels.test + ' ' + (test.number || '') + ' - ' + heading.toLowerCase() + ', ' + labels.page + ' ' + (pages.length + 1), ''];
+            page = [labels.test + ' ' + (test.number || '') + ' - ' + heading + ', ' + labels.page + ' ' + (pages.length + 1), ''];
         }
         page.push(...block);
     }

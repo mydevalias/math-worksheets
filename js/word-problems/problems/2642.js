@@ -26,4 +26,9 @@ export default {
         steps: ['Turiștii din prima săptămână', 'Primele două săptămâni împreună', 'Restul au venit în a treia săptămână'],
         unit: 'turiști',
     },
+    de: {
+        text: 'Auf einem Campingplatz waren in 3 Wochen 150 Camper. In der zweiten Woche waren es 40 Camper. Das waren 10 mehr als in der ersten Woche. Wie viele Camper kamen in der dritten Woche?',
+        steps: ['Camper in der ersten Woche', 'Die ersten beiden Wochen zusammen', 'Der Rest kam in der dritten Woche'],
+        unit: 'Camper',
+    },
 };

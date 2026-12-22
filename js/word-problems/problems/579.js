@@ -26,4 +26,9 @@ export default {
         steps: ['Cât îi lipsea înainte de azi', 'Peștii mari', 'Peștii mici', 'Banii pe peștii mari', 'Banii pe peștii mici', 'Banii primiți azi', 'Cât îi mai trebuie'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben spart für ein Spiel, das 60 Euro kostet. Er hat schon 35 Euro. Heute verkauft er 5 Fische. 60% davon sind große Fische für je 5 Euro. Die anderen sind kleine Fische für je 4 Euro. Wie viel Geld fehlt ihm noch?',
+        steps: ['Geld, das vor heute fehlte', 'Große Fische', 'Kleine Fische', 'Geld für die großen Fische', 'Geld für die kleinen Fische', 'Geld, das er heute bekommt', 'Geld, das noch fehlt'],
+        unit: 'Euro',
+    },
 };

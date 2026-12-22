@@ -26,4 +26,9 @@ export default {
         steps: ['Toți morcovii', 'Toate merele'],
         unit: 'mere',
     },
+    de: {
+        text: 'Ein Pferd bekommt 7 Tage lang jeden Tag 10 Möhren. Zu jeder Möhre bekommt es auch 4 kleine Äpfel. Wie viele Äpfel bekommt das Pferd?',
+        steps: ['Alle Möhren', 'Alle Äpfel'],
+        unit: 'Äpfel',
+    },
 };

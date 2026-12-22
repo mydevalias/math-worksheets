@@ -26,4 +26,9 @@ export default {
         steps: ['Diferența pentru un drum', 'Dus și întors', 'În 5 zile'],
         unit: 'm',
     },
+    de: {
+        text: 'Tom wohnt 75 m von der Schule entfernt und Mia 98 m. Beide gehen jeden Tag zu Fuß zur Schule und zurück. Wie viele Meter geht Mia in 5 Tagen mehr als Tom?',
+        steps: ['Unterschied für einen Weg', 'Hin und zurück', 'In 5 Tagen'],
+        unit: 'm',
+    },
 };

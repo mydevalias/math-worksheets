@@ -26,4 +26,9 @@ export default {
         steps: ['Ambele animale într-o zi', 'Câte zile încap în 90 kg'],
         unit: 'zile',
     },
+    de: {
+        text: 'In einem Zoo frisst der Löwe 25 kg Fleisch am Tag und der Tiger 20 kg am Tag. Der Zoo hat 90 kg Fleisch. Für wie viele Tage reicht das?',
+        steps: ['Beide Tiere an einem Tag', 'Wie viele Tage passen in 90 kg'],
+        unit: 'Tage',
+    },
 };

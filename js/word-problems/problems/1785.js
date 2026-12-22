@@ -26,4 +26,9 @@ export default {
         steps: ['Biscuiții pe care îi dă', 'Biscuiții pe care îi păstrează'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Nina hat 22 Kekse. Sie gibt ihrem Bruder 7 und ihrer Schwester 5. Wie viele behält sie?',
+        steps: ['Verschenkte Kekse', 'Kekse, die sie behält'],
+        unit: 'Kekse',
+    },
 };

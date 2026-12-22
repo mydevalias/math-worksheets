@@ -26,4 +26,9 @@ export default {
         steps: ['Merele galbene', 'Toate merele', 'Merele pentru sora lui', 'Merele rămase'],
         unit: 'mere',
     },
+    de: {
+        text: 'Leo hat 5 rote Äpfel. Ein Nachbar schenkt ihm doppelt so viele gelbe Äpfel. Dann gibt Leo 1/5 von allen seinen Äpfeln seiner Schwester. Wie viele Äpfel hat er jetzt?',
+        steps: ['Gelbe Äpfel', 'Alle Äpfel', 'Äpfel für die Schwester', 'Äpfel, die übrig sind'],
+        unit: 'Äpfel',
+    },
 };

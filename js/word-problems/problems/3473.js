@@ -26,4 +26,9 @@ export default {
         steps: ['Toate orele', 'Prețul pentru toate orele'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom mietet an 3 Tagen ein Boot, jeden Tag für 2 Stunden. Eine Stunde kostet 75 Euro. Wie viel bezahlt er?',
+        steps: ['Alle Stunden', 'Preis für alle Stunden'],
+        unit: 'Euro',
+    },
 };

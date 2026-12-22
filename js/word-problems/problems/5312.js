@@ -26,4 +26,9 @@ export default {
         steps: ['Casele la care merg', 'Bomboanele unui copil', 'Bomboanele celor 3 copii'],
         unit: 'bomboane',
     },
+    de: {
+        text: '3 Kinder gehen 4 Stunden lang von Haus zu Haus. Jede Stunde besuchen sie 5 Häuser. An jedem Haus bekommt jedes Kind 3 Bonbons. Wie viele Bonbons bekommen die Kinder insgesamt?',
+        steps: ['Besuchte Häuser', 'Bonbons für ein Kind', 'Bonbons für alle 3 Kinder'],
+        unit: 'Bonbons',
+    },
 };

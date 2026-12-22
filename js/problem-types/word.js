@@ -5,32 +5,37 @@
 import { shuffle } from '../random.js';
 import { WORD_PROBLEMS } from '../word-problems/index.js';
 
-// `labels` are the words printed around the problem on the sheet.
+// `labels` are the words printed around the problems, on the sheets of every type.
 export const LANGUAGES = {
     en: {
-        name: 'English', hint: 'English', title: 'Word problems', colon: ':',
+        title: 'Word problems', colon: ':',
         levels: { easy: 'easy', medium: 'medium', hard: 'hard', extra: 'extra hard' },
         labels: { date: 'Date', name: 'Name', test: 'Test', answer: 'Answer', answers: 'Answers', working: 'Answers with working', page: 'page' },
     },
     zh: {
-        name: '中文', hint: 'Chinese', title: '应用题', colon: '：',
+        title: '应用题', colon: '：',
         levels: { easy: '简单', medium: '中等', hard: '较难', extra: '很难' },
         labels: { date: '日期', name: '姓名', test: '试卷', answer: '答', answers: '答案', working: '答案和解题过程', page: '页' },
     },
     es: {
-        name: 'Español', hint: 'Spanish', title: 'Problemas', colon: ':',
+        title: 'Problemas', colon: ':',
         levels: { easy: 'fácil', medium: 'medio', hard: 'difícil', extra: 'muy difícil' },
         labels: { date: 'Fecha', name: 'Nombre', test: 'Hoja', answer: 'Respuesta', answers: 'Respuestas', working: 'Respuestas con solución', page: 'página' },
     },
     hi: {
-        name: 'हिन्दी', hint: 'Hindi', title: 'इबारती सवाल', colon: ':',
+        title: 'इबारती सवाल', colon: ':',
         levels: { easy: 'आसान', medium: 'मध्यम', hard: 'कठिन', extra: 'बहुत कठिन' },
         labels: { date: 'तारीख', name: 'नाम', test: 'टेस्ट', answer: 'उत्तर', answers: 'उत्तर', working: 'हल के साथ उत्तर', page: 'पेज' },
     },
     ro: {
-        name: 'Română', hint: 'Romanian', title: 'Probleme cu text', colon: ':',
+        title: 'Probleme cu text', colon: ':',
         levels: { easy: 'ușor', medium: 'mediu', hard: 'greu', extra: 'foarte greu' },
         labels: { date: 'Data', name: 'Nume', test: 'Fișa', answer: 'Răspuns', answers: 'Răspunsuri', working: 'Răspunsuri cu rezolvare', page: 'pagina' },
+    },
+    de: {
+        title: 'Textaufgaben', colon: ':',
+        levels: { easy: 'leicht', medium: 'mittel', hard: 'schwer', extra: 'sehr schwer' },
+        labels: { date: 'Datum', name: 'Name', test: 'Blatt', answer: 'Antwort', answers: 'Lösungen', working: 'Lösungen mit Rechenweg', page: 'Seite' },
     },
 };
 
@@ -45,10 +50,6 @@ export const wordType = {
     onePerPage: true,
     defaultCount: 1,
     fields: [
-        {
-            name: 'language', label: 'Language', kind: 'choice', default: 'en',
-            options: Object.entries(LANGUAGES).map(([code, { name, hint }]) => ({ value: code, label: name, hint })),
-        },
         {
             name: 'difficulty', label: 'Difficulty', kind: 'choice', default: 'easy',
             options: [
@@ -77,10 +78,6 @@ export const wordType = {
     title(settings) {
         const words = LANGUAGES[settings.language];
         return words.title + ' (' + words.levels[settings.difficulty] + ')';
-    },
-
-    labels(settings) {
-        return LANGUAGES[settings.language].labels;
     },
 
     // Loads `count` different problems, picked at random.

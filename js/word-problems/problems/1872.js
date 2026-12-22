@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile', 'Pixurile și caietele împreună'],
         unit: 'obiecte',
     },
+    de: {
+        text: 'In einem Regal liegen 30 Hefte. Es gibt 50 Stifte mehr als Hefte. Wie viele Stifte und Hefte sind es insgesamt?',
+        steps: ['Stifte', 'Stifte und Hefte zusammen'],
+        unit: 'Dinge',
+    },
 };

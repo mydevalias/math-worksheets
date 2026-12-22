@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe pâini', 'Banii pe torturi', 'Banii dintr-o zi', 'Cât plătește într-o zi', 'Cât îi rămâne pe zi', 'Numărul de zile'],
         unit: 'zile',
     },
+    de: {
+        text: 'Ein Bäcker verkauft jeden Tag 40 Brote für je 2 Euro und 6 Kuchen für je 12 Euro. Jeden Tag bezahlt der Bäcker 20 Euro Miete und 2 Euro für Strom. Wie viele Tage dauert es, bis er 1040 Euro für einen neuen Ofen hat?',
+        steps: ['Geld für das Brot', 'Geld für die Kuchen', 'Geld an einem Tag', 'Was der Bäcker am Tag bezahlt', 'Geld, das jeden Tag übrig bleibt', 'Anzahl der Tage'],
+        unit: 'Tage',
+    },
 };

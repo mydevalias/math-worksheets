@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile albastre', 'Pixurile negre', 'Pixurile roșii', 'Toate pixurile'],
         unit: 'pixuri',
     },
+    de: {
+        text: 'Sam hat 8 Bleistifte. Er hat doppelt so viele blaue Kugelschreiber wie Bleistifte, 10 mehr schwarze als blaue Kugelschreiber und 2 rote Kugelschreiber weniger als Bleistifte. Wie viele Kugelschreiber hat er? (Bleistifte sind keine Kugelschreiber.)',
+        steps: ['Blaue Kugelschreiber', 'Schwarze Kugelschreiber', 'Rote Kugelschreiber', 'Alle Kugelschreiber'],
+        unit: 'Kugelschreiber',
+    },
 };

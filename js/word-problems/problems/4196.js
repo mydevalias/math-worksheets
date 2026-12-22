@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile din iulie', 'Cărțile din august', 'Toate cele trei luni'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Emma liest im Juni 8 Bücher. Im Juli liest sie doppelt so viele. Im August liest sie 3 weniger als im Juli. Wie viele Bücher liest sie in den drei Monaten?',
+        steps: ['Bücher im Juli', 'Bücher im August', 'Alle drei Monate zusammen'],
+        unit: 'Bücher',
+    },
 };

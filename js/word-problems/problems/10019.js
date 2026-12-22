@@ -26,4 +26,9 @@ export default {
         steps: ['Înainte de bomboane', 'Înainte de mâncare', 'Înainte de joc', 'Înainte de bilet'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva gibt 1/4 ihres Geldes für eine Karte aus. Vom Rest gibt sie die Hälfte für ein Spiel aus. Dann gibt sie 1/3 von dem, was übrig ist, für Essen aus und 4 Euro für Süßigkeiten. Jetzt hat sie 16 Euro. Wie viel hatte sie am Anfang?',
+        steps: ['Vor den Süßigkeiten', 'Vor dem Essen', 'Vor dem Spiel', 'Vor der Karte'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul celor 3 pachete', 'Prețul unui pachet'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo kauft 3 Packungen Karten. Er bezahlt mit 20 Euro und bekommt 11 Euro zurück. Wie viel kostet eine Packung?',
+        steps: ['Preis der 3 Packungen', 'Preis einer Packung'],
+        unit: 'Euro',
+    },
 };

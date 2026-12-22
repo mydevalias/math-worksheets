@@ -26,4 +26,9 @@ export default {
         steps: ['1% dintr-un rezervor', '100%: un rezervor plin', 'Cât lipsește din primul', 'Cât lipsește din al doilea', 'Amândouă împreună'],
         unit: 'litri',
     },
+    de: {
+        text: 'Zwei Wassertanks sind gleich groß. Im ersten Tank sind 300 Liter. Im zweiten Tank sind 450 Liter, und er ist zu 45% voll. Wie viele Liter fehlen, um beide Tanks zu füllen?',
+        steps: ['1% von einem Tank', '100%: ein voller Tank', 'Was im ersten Tank fehlt', 'Was im zweiten Tank fehlt', 'Beides zusammen'],
+        unit: 'Liter',
+    },
 };

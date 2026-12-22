@@ -26,4 +26,9 @@ export default {
         steps: ['Toate cupele', 'Cupele celor 3 băieți', 'Cupele Anei', 'Cupele mâncate în total', 'Cupele rămase'],
         unit: 'cupe',
     },
+    de: {
+        text: 'Eva hat 3 Packungen Eis mit je 10 Kugeln. Tom isst 2 Kugeln. Dann essen 3 andere Jungen je 2 Kugeln. Mia isst 2 Kugeln, und Ana isst doppelt so viele wie Mia. Wie viele Kugeln sind übrig?',
+        steps: ['Alle Kugeln', 'Kugeln für die 3 Jungen', 'Kugeln für Ana', 'Kugeln, die sie insgesamt essen', 'Kugeln, die übrig sind'],
+        unit: 'Kugeln',
+    },
 };

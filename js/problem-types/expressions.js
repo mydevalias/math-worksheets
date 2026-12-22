@@ -6,7 +6,7 @@ import { validateExpressionSettings, makeExpressionProblem } from './expression-
 // So that one problem with its number and answer blank fits on one 80-character line.
 const MAX_TEXT_LENGTH = 60;
 
-const BRACKET_LABELS = ['No brackets', '( )', '( ) [ ]', '( ) [ ] { }'];
+const BRACKET_LABELS = ['no brackets', '( )', '( ) [ ]', '( ) [ ] { }'];
 
 // The settings shared with equations.js.
 export const EXPRESSION_FIELDS = [

@@ -26,4 +26,9 @@ export default {
         steps: ['Creioanele noi dintr-una din primele 2 cutii', 'Creioanele noi din aceste două cutii', 'Creioanele noi dintr-una din celelalte 2 cutii', 'Creioanele noi din aceste două cutii', 'Adună-le, împreună cu cutia plină'],
         unit: 'creioane',
     },
+    de: {
+        text: 'Mia hat 5 Schachteln mit je 24 Wachsstiften. In 2 Schachteln sind 5/8 der Wachsstifte noch neu. In 2 anderen Schachteln ist 1/3 der Wachsstifte noch neu. In der letzten Schachtel sind alle Wachsstifte neu. Wie viele neue Wachsstifte hat Mia?',
+        steps: ['Neue Wachsstifte in einer der ersten 2 Schachteln', 'Neue Wachsstifte in diesen beiden Schachteln', 'Neue Wachsstifte in einer der nächsten 2 Schachteln', 'Neue Wachsstifte in diesen beiden Schachteln', 'Zusammen, mit der vollen Schachtel'],
+        unit: 'Wachsstifte',
+    },
 };

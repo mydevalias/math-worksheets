@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii roșii noi', 'Toți peștii roșii', 'Peștii aurii noi', 'Toți peștii aurii', 'Toți peștii', 'Jumătate din ei'],
         unit: 'pești',
     },
+    de: {
+        text: 'Leo hat 10 rote Fische und 15 Goldfische. Ein Freund bringt ihm neue Fische: 2/5 so viele rote Fische und 1/3 so viele Goldfische, wie Leo hat. Dann gibt Leo die Hälfte aller Fische seiner Schwester. Wie viele Fische behält er?',
+        steps: ['Neue rote Fische', 'Alle roten Fische', 'Neue Goldfische', 'Alle Goldfische', 'Alle Fische', 'Die Hälfte davon'],
+        unit: 'Fische',
+    },
 };

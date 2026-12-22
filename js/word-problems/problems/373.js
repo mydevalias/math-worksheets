@@ -26,4 +26,9 @@ export default {
         steps: ['Toate minutele', 'Împărțite la 10 kilometri'],
         unit: 'minute',
     },
+    de: {
+        text: 'Tom läuft 10 Kilometer. Die erste Hälfte dauert 20 Minuten und die zweite 30 Minuten. Wie viele Minuten braucht er im Durchschnitt für einen Kilometer?',
+        steps: ['Alle Minuten', 'Auf 10 Kilometer verteilt'],
+        unit: 'Minuten',
+    },
 };

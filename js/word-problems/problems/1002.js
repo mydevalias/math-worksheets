@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe orhidee', 'Banii pe plantele mici', 'Toți banii', 'Banii pentru angajați', 'Angajații și ghivecele', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Blumenladen verkauft 20 Orchideen für je 50 Euro und 15 kleine Pflanzen für je 25 Euro. Er bezahlt 2 Arbeitern je 40 Euro und kauft Töpfe für 150 Euro. Wie viel Geld bleibt übrig?',
+        steps: ['Geld für die Orchideen', 'Geld für die kleinen Pflanzen', 'Das ganze Geld', 'Geld für die Arbeiter', 'Arbeiter und Töpfe', 'Geld, das übrig bleibt'],
+        unit: 'Euro',
+    },
 };

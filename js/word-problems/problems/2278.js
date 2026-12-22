@@ -26,4 +26,9 @@ export default {
         steps: ['Toți prietenii lui', 'Prietenii băieți'],
         unit: 'băieți',
     },
+    de: {
+        text: 'Eine Woche hat 7 Tage. Leo hat doppelt so viele Freunde, wie eine Woche Tage hat. 3 davon sind Mädchen. Wie viele sind Jungen?',
+        steps: ['Alle seine Freunde', 'Freunde, die Jungen sind'],
+        unit: 'Jungen',
+    },
 };

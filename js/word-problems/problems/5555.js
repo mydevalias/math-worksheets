@@ -26,4 +26,9 @@ export default {
         steps: ['Cănile de făină', 'Ouăle și cănile împreună'],
         unit: 'lucruri',
     },
+    de: {
+        text: 'Für eine riesige Torte braucht ein Bäcker 60 Eier und halb so viele Tassen Mehl. Wie viele Eier und Tassen Mehl sind das zusammen?',
+        steps: ['Tassen Mehl', 'Eier und Tassen zusammen'],
+        unit: 'Sachen',
+    },
 };

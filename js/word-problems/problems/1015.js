@@ -26,4 +26,9 @@ export default {
         steps: ['A doua oră', 'Cele două ore împreună'],
         unit: 'km',
     },
+    de: {
+        text: 'Ana ist in der ersten Stunde 2 km gelaufen. In der zweiten Stunde ist sie doppelt so weit gelaufen. Wie weit ist sie in den 2 Stunden gelaufen?',
+        steps: ['Die zweite Stunde', 'Beide Stunden zusammen'],
+        unit: 'km',
+    },
 };

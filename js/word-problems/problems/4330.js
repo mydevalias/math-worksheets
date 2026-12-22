@@ -26,4 +26,9 @@ export default {
         steps: ['Toate portocalele', 'Diferența'],
         unit: 'portocale',
     },
+    de: {
+        text: 'An einem Apfelbaum hängen 14 Äpfel. Ein Orangenbaum hat 2 Äste mit je 12 Orangen. Wie viele Orangen gibt es mehr als Äpfel?',
+        steps: ['Alle Orangen', 'Der Unterschied'],
+        unit: 'Orangen',
+    },
 };

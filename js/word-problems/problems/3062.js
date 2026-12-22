@@ -26,4 +26,9 @@ export default {
         steps: ['Orele din a doua lună', 'Orele din ambele luni', 'Banii câștigați', 'Banii cheltuiți', 'Banii economisiți'],
         unit: 'lei',
     },
+    de: {
+        text: 'Mia verdient 10 Euro pro Stunde. Im ersten Monat arbeitet sie 35 Stunden. Im zweiten Monat arbeitet sie 5 Stunden mehr. Sie gibt 4/5 vom ganzen Geld aus und spart den Rest. Wie viel spart sie?',
+        steps: ['Stunden im zweiten Monat', 'Stunden in beiden Monaten', 'Verdientes Geld', 'Ausgegebenes Geld', 'Gespartes Geld'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Mărgelele pentru toate brățările', 'Mărgelele care lipsesc'],
         unit: 'mărgele',
     },
+    de: {
+        text: 'Ana macht für jede ihrer 6 Freundinnen ein Armband. Jedes Armband braucht 8 Perlen. Sie hat 36 Perlen. Wie viele Perlen braucht sie noch?',
+        steps: ['Perlen für alle Armbänder', 'Perlen, die fehlen'],
+        unit: 'Perlen',
+    },
 };

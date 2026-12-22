@@ -26,4 +26,9 @@ export default {
         steps: ['Cele 6 minute în secunde', 'Creioanele mașinii vechi', 'Creioanele mașinii noi', 'Diferența'],
         unit: 'creioane',
     },
+    de: {
+        text: 'Eine alte Maschine spitzt einen Bleistift in 45 Sekunden. Eine neue Maschine braucht nur 20 Sekunden. Wie viele Bleistifte spitzt die neue Maschine in 6 Minuten mehr?',
+        steps: ['Die 6 Minuten in Sekunden', 'Bleistifte der alten Maschine', 'Bleistifte der neuen Maschine', 'Der Unterschied'],
+        unit: 'Bleistifte',
+    },
 };

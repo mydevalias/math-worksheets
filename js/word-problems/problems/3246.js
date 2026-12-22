@@ -26,4 +26,9 @@ export default {
         steps: ['Toate rămurelele', 'Rămurelele cu 4 frunze', 'Rămurelele cu 5 frunze', 'Frunzele de pe primele rămurele', 'Frunzele de pe celelalte', 'Toate frunzele'],
         unit: 'frunze',
     },
+    de: {
+        text: 'Ein Baum hat 30 Äste, und jeder Ast hat 90 Zweige. 30% der Zweige haben je 4 Blätter. Alle anderen Zweige haben je 5 Blätter. Wie viele Blätter hat der Baum?',
+        steps: ['Alle Zweige', 'Zweige mit 4 Blättern', 'Zweige mit 5 Blättern', 'Blätter an den ersten Zweigen', 'Blätter an den anderen Zweigen', 'Alle Blätter'],
+        unit: 'Blätter',
+    },
 };

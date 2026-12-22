@@ -26,4 +26,9 @@ export default {
         steps: ['Rațele', 'Gâștele', 'Toate păsările'],
         unit: 'păsări',
     },
+    de: {
+        text: 'Ein Bauernhof hat 200 Hühner. Er hat doppelt so viele Enten wie Hühner und 3-mal so viele Gänse wie Enten. Wie viele Vögel sind auf dem Bauernhof?',
+        steps: ['Enten', 'Gänse', 'Alle Vögel'],
+        unit: 'Vögel',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toți pepenii', 'Vânduți ieri', 'Rămași după ziua de ieri', 'Vânduți azi', 'Rămași pentru mâine'],
         unit: 'pepeni',
     },
+    de: {
+        text: 'Eva hat 10 Kisten mit je 12 Melonen. Gestern hat sie 40% aller Melonen verkauft. Heute verkauft sie 1/4 vom Rest. Wie viele Melonen bleiben für morgen?',
+        steps: ['Alle Melonen', 'Gestern verkauft', 'Nach gestern übrig', 'Heute verkauft', 'Für morgen übrig'],
+        unit: 'Melonen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Păpușile Miei', 'Păpușile vechi ale Miei'],
         unit: 'păpuși',
     },
+    de: {
+        text: 'Nina hat 60 Puppen. Das sind doppelt so viele, wie Mia hat. 2/3 von Mias Puppen sind alt. Wie viele alte Puppen hat Mia?',
+        steps: ['Mias Puppen', 'Mias alte Puppen'],
+        unit: 'Puppen',
+    },
 };

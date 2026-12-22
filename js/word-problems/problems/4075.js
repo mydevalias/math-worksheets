@@ -26,4 +26,9 @@ export default {
         steps: ['Totul împreună', 'Restul primit'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max kauft eine Hose für 140 Euro, ein Hemd für 43 Euro und eine Krawatte für 15 Euro. Er bezahlt mit 200 Euro. Wie viel Geld bekommt er zurück?',
+        steps: ['Alles zusammen', 'Geld, das er zurückbekommt'],
+        unit: 'Euro',
+    },
 };

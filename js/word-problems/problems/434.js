@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe tablourile mari', 'Banii pe tablourile mici', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Leo verkauft seine Bilder. Ein großes kostet 100 Euro und ein kleines kostet 80 Euro. Er verkauft 5 große und 8 kleine Bilder. Wie viel Geld bekommt er?',
+        steps: ['Geld für die großen Bilder', 'Geld für die kleinen Bilder', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

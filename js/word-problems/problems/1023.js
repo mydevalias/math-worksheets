@@ -26,4 +26,9 @@ export default {
         steps: ['Scade cei 4 ani în plus', 'Vârsta Ninei', 'Vârsta Emmei'],
         unit: 'ani',
     },
+    de: {
+        text: 'Emma ist 4 Jahre älter als Nina. Zusammen sind sie 34 Jahre alt. Wie alt ist Emma?',
+        steps: ['Die 4 zusätzlichen Jahre abziehen', 'Ninas Alter', 'Emmas Alter'],
+        unit: 'Jahre',
+    },
 };

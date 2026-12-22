@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile negre', 'Dublul celor negre', 'Pixurile roșii', 'Toate pixurile'],
         unit: 'pixuri',
     },
+    de: {
+        text: 'Ben hat 2 blaue Stifte und doppelt so viele schwarze Stifte. Die Zahl der roten Stifte ist um 2 kleiner als das Doppelte der Zahl der schwarzen Stifte. Wie viele Stifte hat er insgesamt?',
+        steps: ['Schwarze Stifte', 'Das Doppelte der schwarzen Stifte', 'Rote Stifte', 'Alle Stifte'],
+        unit: 'Stifte',
+    },
 };

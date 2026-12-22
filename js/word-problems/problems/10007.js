@@ -26,4 +26,9 @@ export default {
         steps: ['Părțile lui Max în plus față de Ana', 'Banii dintr-o parte', 'Toate părțile', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ana, Ben und Max teilen Geld im Verhältnis 2 : 3 : 5. Max bekommt 72 Euro mehr als Ana. Wie viel Geld teilen sie insgesamt?',
+        steps: ['Teile, die Max mehr hat als Ana', 'Geld in einem Teil', 'Alle Teile', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

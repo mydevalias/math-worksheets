@@ -26,4 +26,9 @@ export default {
         steps: ['50% din 20 de lei', 'Prețul pentru un câine mare', 'Banii pentru câinii mici', 'Banii pentru câinii mari', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Hundesalon nimmt 20 Euro für einen kleinen Hund und 50% mehr für einen großen Hund. Heute wäscht er 6 kleine Hunde und 9 große Hunde. Wie viel Geld bekommt er?',
+        steps: ['50% von 20 Euro', 'Preis für einen großen Hund', 'Geld für die kleinen Hunde', 'Geld für die großen Hunde', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

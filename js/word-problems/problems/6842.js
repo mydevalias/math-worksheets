@@ -26,4 +26,9 @@ export default {
         steps: ['Nucile pe zi la început', 'Zilele din 2 săptămâni', 'Nucile din primele 2 săptămâni', 'Nucile pe zi mai târziu', 'Nucile din următoarele 2 săptămâni', 'Toate nucile'],
         unit: 'nuci',
     },
+    de: {
+        text: 'Ein Papagei bekommt 2 Wochen lang jeden Tag 2 große Nüsse und 3 kleine Nüsse. In den nächsten 2 Wochen bekommt er 2 große Nüsse und nur 1 kleine Nuss am Tag. Eine Woche hat 7 Tage. Wie viele Nüsse bekommt der Papagei in den 4 Wochen?',
+        steps: ['Nüsse am Tag am Anfang', 'Tage in 2 Wochen', 'Nüsse in den ersten 2 Wochen', 'Nüsse am Tag später', 'Nüsse in den nächsten 2 Wochen', 'Alle Nüsse'],
+        unit: 'Nüsse',
+    },
 };

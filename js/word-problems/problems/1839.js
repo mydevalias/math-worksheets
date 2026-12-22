@@ -26,4 +26,9 @@ export default {
         steps: ['Cuburile galbene', 'Cuburile albastre', 'Toate cuburile'],
         unit: 'cuburi',
     },
+    de: {
+        text: 'Tom hat 18 rote Klötze. Er hat 7 gelbe Klötze mehr als rote und 14 blaue Klötze mehr als rote. Wie viele Klötze hat er insgesamt?',
+        steps: ['Gelbe Klötze', 'Blaue Klötze', 'Alle Klötze'],
+        unit: 'Klötze',
+    },
 };

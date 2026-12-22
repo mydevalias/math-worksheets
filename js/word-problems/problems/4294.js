@@ -26,4 +26,9 @@ export default {
         steps: ['Filmele de 10 lei', 'Filmele de 5 lei', 'Jumătate din primul grup', 'Banii pe acestea', 'Banii pe celelalte', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden hat 200 Filme. 40% davon kosten je 10 Euro und der Rest kostet je 5 Euro. Eine Bücherei kauft die Hälfte der Filme für 10 Euro und alle Filme für 5 Euro. Wie viel bezahlt die Bücherei?',
+        steps: ['Filme für 10 Euro', 'Filme für 5 Euro', 'Die Hälfte der ersten Gruppe', 'Geld dafür', 'Geld für die anderen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

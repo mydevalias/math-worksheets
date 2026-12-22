@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele lui Leo', 'Ben și Leo împreună', 'Punctele lui Tom', 'Toți trei împreună'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Ben macht 3 Punkte. Leo macht 5 Punkte mehr als Ben. Tom macht 4 Punkte weniger als Ben und Leo zusammen. Wie viele Punkte machen die drei insgesamt?',
+        steps: ['Leos Punkte', 'Ben und Leo zusammen', 'Toms Punkte', 'Alle drei zusammen'],
+        unit: 'Punkte',
+    },
 };

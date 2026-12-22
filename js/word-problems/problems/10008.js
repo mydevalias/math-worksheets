@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele din primele 5 teste', 'Punctele fără cel mai slab', 'Cel mai slab test', 'Punctele din toate cele 6', 'Ultimul test', 'Diferența'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Der Durchschnitt von Evas ersten 5 Tests ist 78 Punkte. Ohne den schlechtesten ist der Durchschnitt der anderen 4 Tests 82. Nach einem weiteren Test ist der Durchschnitt aller 6 Tests 80. Um wie viele Punkte war der letzte Test besser als der schlechteste?',
+        steps: ['Punkte in den ersten 5 Tests', 'Punkte ohne den schlechtesten', 'Der schlechteste Test', 'Punkte in allen 6 Tests', 'Der letzte Test', 'Der Unterschied'],
+        unit: 'Punkte',
+    },
 };

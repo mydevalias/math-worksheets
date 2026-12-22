@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile citite azi', 'Paginile din cele două zile', 'Paginile rămase', 'Jumătate din ele'],
         unit: 'pagini',
     },
+    de: {
+        text: 'Mia liest ein Buch mit 120 Seiten. Gestern hat sie 12 Seiten gelesen. Heute hat sie doppelt so viele gelesen. Morgen möchte sie die Hälfte der übrigen Seiten lesen. Wie viele Seiten sind das?',
+        steps: ['Seiten von heute', 'Seiten an beiden Tagen', 'Seiten, die übrig sind', 'Die Hälfte davon'],
+        unit: 'Seiten',
+    },
 };

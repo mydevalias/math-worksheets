@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile dintr-o săptămână', '300 de pagini pe săptămână'],
         unit: 'săptămâni',
     },
+    de: {
+        text: 'Max liest in jeder Woche an 3 Tagen je 100 Seiten. Seine Bücher haben zusammen 2100 Seiten. Wie viele Wochen braucht er für alle?',
+        steps: ['Seiten in einer Woche', '300 Seiten sind eine Woche'],
+        unit: 'Wochen',
+    },
 };

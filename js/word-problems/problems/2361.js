@@ -26,4 +26,9 @@ export default {
         steps: ['Șosetele', 'Totul împreună', 'Partea peste 100 de lei', '10% din această parte', 'Cât plătește Leo'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden gibt 10% Rabatt, aber nur auf den Teil vom Preis über 100 Euro. Leo kauft Schuhe für 74 Euro, 2 Paar Socken für je 2 Euro und eine Tasche für 42 Euro. Wie viel bezahlt er?',
+        steps: ['Die Socken', 'Alles zusammen', 'Der Teil über 100 Euro', '10% von diesem Teil', 'Was Leo bezahlt'],
+        unit: 'Euro',
+    },
 };

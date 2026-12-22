@@ -26,4 +26,9 @@ export default {
         steps: ['Fetele', 'Băieții', 'Băieții care vor', 'Fetele care vor', 'Toate bezelele'],
         unit: 'bezele',
     },
+    de: {
+        text: 'In einem Ferienlager sind 96 Kinder. Ein Drittel sind Mädchen und die anderen sind Jungen. 50% der Jungen und 75% der Mädchen möchten je ein Marshmallow. Wie viele Marshmallows brauchen sie?',
+        steps: ['Mädchen', 'Jungen', 'Jungen, die eins möchten', 'Mädchen, die eins möchten', 'Alle Marshmallows'],
+        unit: 'Marshmallows',
+    },
 };

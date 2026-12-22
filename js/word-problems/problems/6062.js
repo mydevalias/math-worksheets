@@ -26,4 +26,9 @@ export default {
         steps: ['Bilele albastre', 'Roșii și albastre împreună', 'Bilele galbene'],
         unit: 'bile',
     },
+    de: {
+        text: 'Sam hat 85 Murmeln. 14 sind rot. Es gibt 3-mal so viele blaue wie rote. Die anderen sind gelb. Wie viele sind gelb?',
+        steps: ['Blaue Murmeln', 'Rote und blaue zusammen', 'Gelbe Murmeln'],
+        unit: 'Murmeln',
+    },
 };

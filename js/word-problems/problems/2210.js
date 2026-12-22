@@ -26,4 +26,9 @@ export default {
         steps: ['Rechinii', 'Pisicile de mare și rechinii împreună'],
         unit: 'pești',
     },
+    de: {
+        text: 'Ein Aquarium hat 28 Rochen und doppelt so viele Haie. Wie viele Rochen und Haie sind es zusammen?',
+        steps: ['Haie', 'Rochen und Haie zusammen'],
+        unit: 'Fische',
+    },
 };

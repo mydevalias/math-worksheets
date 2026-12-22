@@ -26,4 +26,9 @@ export default {
         steps: ['Orele din cele 5 zile', 'Orele din celelalte 2 zile', 'Orele din săptămână'],
         unit: 'ore',
     },
+    de: {
+        text: 'An 5 Tagen der Woche schläft Tom je 6 Stunden. An den anderen 2 Tagen schläft er je 10 Stunden. Wie viele Stunden schläft er in einer Woche?',
+        steps: ['Stunden an den 5 Tagen', 'Stunden an den anderen 2 Tagen', 'Stunden in der Woche'],
+        unit: 'Stunden',
+    },
 };

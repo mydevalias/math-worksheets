@@ -26,4 +26,9 @@ export default {
         steps: ['Toți copiii', 'Scade băieții'],
         unit: 'fete',
     },
+    de: {
+        text: '5 Busse bringen Kinder zu einem Schulausflug. In jedem Bus sind 28 Kinder. 60 von allen Kindern sind Jungen. Wie viele sind Mädchen?',
+        steps: ['Alle Kinder', 'Die Jungen abziehen'],
+        unit: 'Mädchen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Pixurile verzi', 'Pixurile albastre', 'Toate pixurile'],
         unit: 'pixuri',
     },
+    de: {
+        text: 'Mia hat 12 rosa Stifte. Sie hat 9 grüne weniger als rosa. Sie hat 3 blaue mehr als grüne. Wie viele Stifte hat sie insgesamt?',
+        steps: ['Grüne Stifte', 'Blaue Stifte', 'Alle Stifte'],
+        unit: 'Stifte',
+    },
 };

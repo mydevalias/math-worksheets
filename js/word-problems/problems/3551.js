@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe 5 zile', 'La fel pentru 4 săptămâni', '50% din 8 lei', 'Banii pe o zi în plus', 'Zilele în plus din 4 săptămâni', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ben verdient 8 Euro am Tag und arbeitet 5 Tage in der Woche. Er arbeitet auch jede Woche einen Tag extra, und für diesen Tag bekommt er 50% mehr. Wie viel verdient er in 4 Wochen?',
+        steps: ['Geld für 5 Tage', 'Das Gleiche für 4 Wochen', '50% von 8 Euro', 'Geld für einen Extratag', 'Extratage in 4 Wochen', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

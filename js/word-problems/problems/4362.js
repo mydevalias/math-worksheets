@@ -26,4 +26,9 @@ export default {
         steps: ['Capul și picioarele unui animal', '4 pentru fiecare animal'],
         unit: 'animale',
     },
+    de: {
+        text: 'In einer Geschichte hat jedes Tier 1 Kopf und 3 Beine. Eine Gruppe dieser Tiere hat zusammen 20 Köpfe und Beine. Wie viele Tiere sind in der Gruppe?',
+        steps: ['Kopf und Beine eines Tieres', '4 für jedes Tier'],
+        unit: 'Tiere',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['După Leo', 'După tatăl lui', '30% din atât', 'După mama lui', 'După sora lui'],
         unit: 'grade',
     },
+    de: {
+        text: 'Eine Maschine zeigt 40 Grad. Leo stellt sie auf doppelt so viel. Sein Vater stellt sie 30 Grad niedriger. Dann stellt seine Mutter sie 30% niedriger. Am Ende stellt seine Schwester sie 24 Grad höher. Wie viel Grad zeigt sie jetzt?',
+        steps: ['Nach Leo', 'Nach dem Vater', '30% davon', 'Nach der Mutter', 'Nach der Schwester'],
+        unit: 'Grad',
+    },
 };

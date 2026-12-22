@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe o oră', 'Orele pentru 75 de lei'],
         unit: 'ore',
     },
+    de: {
+        text: 'Mia bekommt 45 Euro für 3 Stunden Arbeit. Wie viele Stunden muss sie für 75 Euro arbeiten?',
+        steps: ['Geld für eine Stunde', 'Stunden für 75 Euro'],
+        unit: 'Stunden',
+    },
 };

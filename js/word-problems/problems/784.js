@@ -26,4 +26,9 @@ export default {
         steps: ['Șerpii', 'Maimuțele', 'Papagalii și șerpii împreună', 'Elefanții', 'Zebrele', 'Diferența'],
         unit: 'animale',
     },
+    de: {
+        text: 'Ein Zoo hat 8 Papageien. Er hat 3-mal so viele Schlangen wie Papageien und doppelt so viele Affen wie Schlangen. Die Zahl der Elefanten ist die Hälfte der Papageien und Schlangen zusammen. Es gibt 3 Zebras weniger als Elefanten. Wie viele Affen gibt es mehr als Zebras?',
+        steps: ['Schlangen', 'Affen', 'Papageien und Schlangen zusammen', 'Elefanten', 'Zebras', 'Der Unterschied'],
+        unit: 'Tiere',
+    },
 };

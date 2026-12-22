@@ -26,4 +26,9 @@ export default {
         steps: ['Numărul de copii', 'Florile fiecărui copil', 'Florile dintr-o zi'],
         unit: 'flori',
     },
+    de: {
+        text: 'Leo und 4 Freunde pflanzen in 2 Tagen 200 Blumen. Alle pflanzen gleich viele Blumen, und an jedem Tag gleich viele. Wie viele Blumen pflanzt 1 Kind an 1 Tag?',
+        steps: ['Anzahl der Kinder', 'Blumen für jedes Kind', 'Blumen an einem Tag'],
+        unit: 'Blumen',
+    },
 };

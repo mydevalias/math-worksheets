@@ -26,4 +26,9 @@ export default {
         steps: ['Toate punctele', 'Împărțite la 3 teste'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Eva bekommt in 3 Tests 91, 90 und 92 Punkte. Wie hoch ist ihr Durchschnitt?',
+        steps: ['Alle Punkte', 'Auf 3 Tests verteilt'],
+        unit: 'Punkte',
+    },
 };

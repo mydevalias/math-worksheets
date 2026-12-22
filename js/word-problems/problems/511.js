@@ -26,4 +26,9 @@ export default {
         steps: ['Toate feliile', 'Banii pe felii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Bäcker backt 6 Kuchen und schneidet jeden in 10 Stücke. Jedes Stück kostet 3 Euro. Wie viel Geld bekommt der Bäcker für alle Stücke?',
+        steps: ['Alle Stücke', 'Geld für die Stücke'],
+        unit: 'Euro',
+    },
 };

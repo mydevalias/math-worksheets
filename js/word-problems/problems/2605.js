@@ -26,4 +26,9 @@ export default {
         steps: ['Abțibildurile pentru Sam', 'Câte dă în total', 'Câte păstrează'],
         unit: 'abțibilduri',
     },
+    de: {
+        text: 'Max hat 750 Sticker. Er gibt Ben 250. Sam gibt er 120 mehr als Ben. Wie viele Sticker behält Max?',
+        steps: ['Sticker für Sam', 'Verschenkte Sticker', 'Sticker, die er behält'],
+        unit: 'Sticker',
+    },
 };

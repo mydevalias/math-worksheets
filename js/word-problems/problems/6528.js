@@ -26,4 +26,9 @@ export default {
         steps: ['Banii de la mama', 'Toți banii'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva hat 12 Euro. Ihr Vater gibt ihr 25 Euro. Ihre Mutter gibt ihr doppelt so viel wie ihr Vater. Wie viel Geld hat Eva jetzt?',
+        steps: ['Geld von der Mutter', 'Das ganze Geld'],
+        unit: 'Euro',
+    },
 };

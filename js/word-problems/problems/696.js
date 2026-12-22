@@ -26,4 +26,9 @@ export default {
         steps: ['Toată băutura', '150 ml într-un pahar'],
         unit: 'pahare',
     },
+    de: {
+        text: 'Mia mischt 500 ml Fruchtsaft mit 100 ml Milch. Sie gießt das Getränk in Gläser zu je 150 ml. Wie viele Gläser kann sie füllen?',
+        steps: ['Das ganze Getränk', '150 ml in einem Glas'],
+        unit: 'Gläser',
+    },
 };

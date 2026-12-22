@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii lui Leo', 'Peștii lui Max'],
         unit: 'pești',
     },
+    de: {
+        text: 'Sam hat 7 Fische. Leo hat 8-mal so viele wie Sam. Max hat 4-mal so viele wie Leo. Wie viele Fische hat Max?',
+        steps: ['Leos Fische', 'Max’ Fische'],
+        unit: 'Fische',
+    },
 };

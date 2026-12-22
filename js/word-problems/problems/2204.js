@@ -26,4 +26,9 @@ export default {
         steps: ['Ouăle mâncate', 'Scade-le'],
         unit: 'ouă',
     },
+    de: {
+        text: 'Ben hatte 20 Eier. Er aß 4 Eier am Morgen und 3 am Nachmittag. Wie viele Eier sind übrig?',
+        steps: ['Eier, die er gegessen hat', 'Davon abziehen'],
+        unit: 'Eier',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate persoanele', 'Toți copiii', 'Toți părinții'],
         unit: 'părinți',
     },
+    de: {
+        text: '14 Mädchen und 11 Jungen sind mit ihren Eltern im Park. Alle zusammen bilden 3 Gruppen mit je 25 Personen. Wie viele Eltern sind im Park?',
+        steps: ['Alle Personen', 'Alle Kinder', 'Alle Eltern'],
+        unit: 'Eltern',
+    },
 };

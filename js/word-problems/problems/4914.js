@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul celor din anul 1', 'Copiii din anul 2', 'Jumătate din cei din anul 2', 'Copiii din anul 3', 'Diferența'],
         unit: 'copii',
     },
+    de: {
+        text: 'In Jahr 1 kamen 150 Kinder zu einem Wissenschaftswettbewerb. In Jahr 2 waren es 20 mehr als doppelt so viele wie in Jahr 1. In Jahr 3 waren es 40 weniger als halb so viele wie in Jahr 2. Wie viele Kinder kamen in Jahr 2 mehr als in Jahr 3?',
+        steps: ['Das Doppelte der Kinder von Jahr 1', 'Kinder in Jahr 2', 'Die Hälfte der Kinder von Jahr 2', 'Kinder in Jahr 3', 'Der Unterschied'],
+        unit: 'Kinder',
+    },
 };

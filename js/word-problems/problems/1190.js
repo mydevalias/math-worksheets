@@ -26,4 +26,9 @@ export default {
         steps: ['Punctele dintr-un meci', 'Punctele din coșurile de 2', 'Punctele din coșurile de 1', 'Acestea două împreună', 'Punctele rămase', 'Coșurile de 3 puncte'],
         unit: 'coșuri',
     },
+    de: {
+        text: 'Nina macht in 15 Basketballspielen 345 Punkte, in jedem Spiel gleich viele. In jedem Spiel wirft sie 4 Körbe zu 1 Punkt und 5 Körbe zu 2 Punkten. Alle anderen Körbe sind 3 Punkte wert. Wie viele Körbe zu 3 Punkten wirft sie in einem Spiel?',
+        steps: ['Punkte in einem Spiel', 'Punkte mit Körben zu 2', 'Punkte mit Körben zu 1', 'Diese beiden zusammen', 'Punkte, die übrig sind', 'Körbe zu 3 Punkten'],
+        unit: 'Körbe',
+    },
 };

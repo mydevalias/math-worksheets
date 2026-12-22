@@ -26,4 +26,9 @@ export default {
         steps: ['Obiectele vândute', '80% din 50 de lei', 'Prețul nou al unui obiect', 'Banii primiți', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Laden schließt und verkauft seine 2000 Sachen. Jede Sache hat 50 Euro gekostet, aber jetzt ist sie 80% billiger. Der Laden verkauft 90% der Sachen. Dann zahlt er der Bank 15000 Euro zurück. Wie viel Geld bleibt übrig?',
+        steps: ['Verkaufte Sachen', '80% von 50 Euro', 'Neuer Preis einer Sache', 'Geld, das er bekommt', 'Geld, das übrig bleibt'],
+        unit: 'Euro',
+    },
 };

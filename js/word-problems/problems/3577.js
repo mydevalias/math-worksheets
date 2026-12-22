@@ -26,4 +26,9 @@ export default {
         steps: ['Timpul Miei în secunde', 'Timpul lui Tom în secunde', 'Minutele lui Tom fără ultima tură', 'Același timp în secunde', 'Secundele pentru ultima tură'],
         unit: 'secunde',
     },
+    de: {
+        text: 'Mia und Tom schwimmen je 10 Bahnen. Mia braucht 10 Minuten. Tom ist 30 Sekunden vor Mia fertig. Er schwimmt die ersten 5 Bahnen in 2 Minuten, die nächsten 3 Bahnen in 4 Minuten und die nächste Bahn in 1 Minute. Wie viele Sekunden braucht er für die letzte Bahn?',
+        steps: ['Mias Zeit in Sekunden', 'Toms Zeit in Sekunden', 'Toms Minuten ohne die letzte Bahn', 'Das Gleiche in Sekunden', 'Sekunden für die letzte Bahn'],
+        unit: 'Sekunden',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Roșu: coșurile de 2', 'Roșu: coșurile de 3', 'Toate punctele roșilor', 'Albastru: dublul punctelor', 'Albastru: jumătate din puncte', 'Albastru: jumătate din 10 puncte', 'Toate punctele albaștrilor', 'Ambele echipe împreună'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Die rote Mannschaft wirft 25 Körbe zu 2 Punkten, 8 Körbe zu 3 Punkten und 10 Körbe zu 1 Punkt. Die blaue Mannschaft wirft doppelt so viele Körbe zu 2 und halb so viele Körbe zu 3 und zu 1. Wie viele Punkte machen beide Mannschaften zusammen?',
+        steps: ['Rot: Körbe zu 2', 'Rot: Körbe zu 3', 'Alle roten Punkte', 'Blau: doppelt so viele Punkte', 'Blau: halb so viele Punkte', 'Blau: die Hälfte von 10 Punkten', 'Alle blauen Punkte', 'Beide Mannschaften zusammen'],
+        unit: 'Punkte',
+    },
 };

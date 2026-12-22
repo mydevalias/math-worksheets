@@ -26,4 +26,9 @@ export default {
         steps: ['Mesele de luna trecută', 'Cele două luni împreună'],
         unit: 'mese',
     },
+    de: {
+        text: 'Ein Tischler hat diesen Monat 10 Tische gebaut. Letzten Monat waren es 3 weniger. Wie viele Tische hat er in beiden Monaten gebaut?',
+        steps: ['Tische im letzten Monat', 'Beide Monate zusammen'],
+        unit: 'Tische',
+    },
 };

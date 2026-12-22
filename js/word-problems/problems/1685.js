@@ -26,4 +26,9 @@ export default {
         steps: ['Jucăriile din săptămâna 2', 'Săptămânile 1 și 2 împreună', 'Jucăriile din săptămânile 3 și 4', 'Jumătate din ele în săptămâna 4'],
         unit: 'jucării',
     },
+    de: {
+        text: 'Ein Laden verkauft in 4 Wochen 100 Spielzeuge. In Woche 1 verkauft er 15 Spielzeuge. In Woche 2 verkauft er 3-mal so viele. In den Wochen 3 und 4 verkauft er jeweils gleich viele. Wie viele Spielzeuge verkauft er in Woche 4?',
+        steps: ['Spielzeuge in Woche 2', 'Wochen 1 und 2 zusammen', 'Spielzeuge für die Wochen 3 und 4', 'Die Hälfte davon in Woche 4'],
+        unit: 'Spielzeuge',
+    },
 };

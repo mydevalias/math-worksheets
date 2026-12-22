@@ -26,4 +26,9 @@ export default {
         steps: ['Procentul rămas după a doua reducere', 'Prețul înainte de a doua reducere', 'Procentul rămas după prima reducere', 'Prețul de la început'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eine Jacke wird um 20% billiger. Eine Woche später sinkt der neue Preis noch einmal um 10%. Jetzt kostet die Jacke 144 Euro. Wie viel hat sie am Anfang gekostet?',
+        steps: ['Prozent, die nach der zweiten Senkung bleiben', 'Preis vor der zweiten Senkung', 'Prozent, die nach der ersten Senkung bleiben', 'Preis am Anfang'],
+        unit: 'Euro',
+    },
 };

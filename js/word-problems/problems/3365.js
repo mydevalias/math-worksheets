@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul înainte de reducere', 'Reducerea: 40%', 'Prețul plătit'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom kauft 2 Hemden. Jedes Hemd kostet 50 Euro, aber heute ist alles 40% billiger. Wie viel bezahlt er?',
+        steps: ['Preis ohne Rabatt', 'Der Rabatt: 40%', 'Preis, den er bezahlt'],
+        unit: 'Euro',
+    },
 };

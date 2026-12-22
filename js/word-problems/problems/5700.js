@@ -26,4 +26,9 @@ export default {
         steps: ['Merele pe care le-a dat', 'Scade-le din toate merele'],
         unit: 'mere',
     },
+    de: {
+        text: 'Mia hat 60 Äpfel gekauft. Sie gab Leo 18 Äpfel und Ben 6 Äpfel. Den Rest hat sie behalten. Wie viele Äpfel hat sie behalten?',
+        steps: ['Verschenkte Äpfel', 'Von allen Äpfeln abziehen'],
+        unit: 'Äpfel',
+    },
 };

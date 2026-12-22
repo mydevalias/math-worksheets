@@ -26,4 +26,9 @@ export default {
         steps: ['1/10 din 70 de puncte', 'Matematică', 'Desen', 'Sport', 'Toate cele 4 materii'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Emma bekommt in Musik 70 Punkte. In Mathe bekommt sie 1/10 weniger als in Musik. In Kunst bekommt sie 20 Punkte mehr als in Mathe. In Sport bekommt sie 10 Punkte mehr als in Musik. Wie viele Punkte bekommt sie in den 4 Fächern?',
+        steps: ['1/10 von 70 Punkten', 'Mathe', 'Kunst', 'Sport', 'Alle 4 Fächer'],
+        unit: 'Punkte',
+    },
 };

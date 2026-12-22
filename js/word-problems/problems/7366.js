@@ -26,4 +26,9 @@ export default {
         steps: ['Prețul pizzelor', 'Banii rămași lui Max', 'Banii lui Ben acum'],
         unit: 'lei',
     },
+    de: {
+        text: 'Max hat 42 Euro. Er kauft 3 Pizzen für je 11 Euro. Den Rest seines Geldes gibt er Ben, der schon 30 Euro hat. Wie viel Geld hat Ben jetzt?',
+        steps: ['Preis der Pizzen', 'Geld, das Max übrig hat', 'Geld, das Ben jetzt hat'],
+        unit: 'Euro',
+    },
 };

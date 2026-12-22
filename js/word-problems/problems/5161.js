@@ -26,4 +26,9 @@ export default {
         steps: ['Rațele lui Ben', 'Diferența la rațe', 'Gâștele lui Ben', 'Diferența la gâște', 'Amândouă împreună'],
         unit: 'păsări',
     },
+    de: {
+        text: 'Mia kauft 20 Enten und 10 Gänse. Ben kauft 3-mal so viele Enten und 4-mal so viele Gänse wie Mia. Wie viele Vögel kauft Ben mehr als Mia?',
+        steps: ['Enten von Ben', 'Unterschied bei den Enten', 'Gänse von Ben', 'Unterschied bei den Gänsen', 'Beides zusammen'],
+        unit: 'Vögel',
+    },
 };

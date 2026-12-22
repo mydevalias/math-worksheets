@@ -26,4 +26,9 @@ export default {
         steps: ['Gogoșile făcute', 'Gogoșile mâncate de Max', 'Gogoșile mâncate de amândoi', 'Gogoșile rămase', '10 gogoși umplu o cutie'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Max backt 12 Tage lang 10 Donuts am Tag. Jeden Tag isst er 1 Donut. Am Ende isst Leo 8 Donuts. Den Rest legt Max in Schachteln zu je 10. Wie viele Schachteln füllt er?',
+        steps: ['Gebackene Donuts', 'Donuts, die Max isst', 'Donuts, die beide essen', 'Donuts, die übrig sind', '10 Donuts füllen eine Schachtel'],
+        unit: 'Schachteln',
+    },
 };

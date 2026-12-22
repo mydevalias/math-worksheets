@@ -26,4 +26,9 @@ export default {
         steps: ['Tablourile noi din 30 de zile', 'Toate tablourile'],
         unit: 'tablouri',
     },
+    de: {
+        text: 'Tom hat 20 Bilder. Jeden Tag malt er 2 neue. Wie viele Bilder hat er nach 30 Tagen?',
+        steps: ['Neue Bilder in 30 Tagen', 'Alle Bilder'],
+        unit: 'Bilder',
+    },
 };

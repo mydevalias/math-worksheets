@@ -26,4 +26,9 @@ export default {
         steps: ['Peștii albaștri', 'Peștii albaștri cu pete'],
         unit: 'pești',
     },
+    de: {
+        text: 'In einem Aquarium sind 30 Fische. Ein Drittel davon ist blau. Die Hälfte der blauen Fische hat Punkte. Wie viele blaue Fische haben Punkte?',
+        steps: ['Blaue Fische', 'Blaue Fische mit Punkten'],
+        unit: 'Fische',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Creioanele verzi', 'Creioanele roz'],
         unit: 'creioane',
     },
+    de: {
+        text: 'Eine Schachtel hat 24 Wachsstifte. 8 sind rot und 6 sind blau. Die Zahl der grünen ist 2/3 der Zahl der blauen. Die anderen sind rosa. Wie viele sind rosa?',
+        steps: ['Grüne Stifte', 'Rosa Stifte'],
+        unit: 'Stifte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate locurile', 'Locurile vândute', 'Banii pe bilete'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Theater hat 20 Reihen mit je 10 Plätzen. Eine Karte kostet 10 Euro. Nur 3/4 der Plätze sind verkauft. Wie viel Geld bekommt das Theater?',
+        steps: ['Alle Plätze', 'Verkaufte Plätze', 'Geld für die Karten'],
+        unit: 'Euro',
+    },
 };

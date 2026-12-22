@@ -2,12 +2,19 @@
 
 import { hasHelp } from '../help/topics.js';
 import { PROBLEM_TYPES, findType } from './problem-types/index.js';
-import { generateTest, buildText, buildStepsText, question, isCorrect } from './worksheet.js';
-import { firstLanguage, rememberLanguage } from './language.js';
+import { generateTest, buildText, buildStepsText, question, isCorrect, translateProblem, textWidth } from './worksheet.js';
+import { firstLanguage, showFlags } from './language.js';
+import { translate } from './texts/index.js';
 import { loadAllTests, saveTest, saveNewTest, findTest, deleteTest } from './storage.js';
 
 const DEFAULT_COUNT = 30;
 let currentTest = null;
+let language = 'en';
+
+// An English text in the language of the page.
+function say(text) {
+    return translate(text, language);
+}
 
 function byId(id) {
     return document.getElementById(id);
@@ -37,10 +44,10 @@ function makeChips(field, multiple) {
         input.checked = multiple ? field.default.includes(option.value) : option.value === field.default;
         const main = document.createElement('span');
         main.className = 'chip-main';
-        main.textContent = option.label;
+        main.textContent = say(option.label);
         const hint = document.createElement('span');
         hint.className = 'chip-hint';
-        hint.textContent = option.hint;
+        hint.textContent = say(option.hint);
         chip.append(input, main, hint);
         group.appendChild(chip);
     }
@@ -66,7 +73,8 @@ function makeFieldControl(field) {
     throw new Error('Unknown field kind: ' + field.kind);
 }
 
-function showTypeFields() {
+// `values`: what to start with instead of the defaults.
+function showTypeFields(values = {}) {
     const type = findType(byId('type').value);
     showHelpLink('typeHelp', type.id);
     const container = byId('typeFields');
@@ -78,12 +86,8 @@ function showTypeFields() {
         wrapper.className = field.kind === 'number' ? 'field' : 'field full-row';
         const title = document.createElement('span');
         title.className = 'field-label';
-        title.textContent = field.label;
-        const isLanguage = field.name === 'language';
-        const control = makeFieldControl(isLanguage ? { ...field, default: firstLanguage(field.options.map((o) => o.value)) } : field);
-        if (isLanguage) {
-            control.addEventListener('change', () => rememberLanguage(readFieldValue(field)));
-        }
+        title.textContent = say(field.label);
+        const control = makeFieldControl({ ...field, default: values[field.name] ?? field.default });
         wrapper.append(title, control);
         container.appendChild(wrapper);
     }
@@ -122,7 +126,7 @@ function readFieldValue(field) {
 
 function readSettings() {
     const type = findType(byId('type').value);
-    const settings = { type: type.id, count: Number(byId('count').value) };
+    const settings = { type: type.id, count: Number(byId('count').value), language };
     for (const field of type.fields) {
         if (isShown(field)) {
             settings[field.name] = readFieldValue(field);
@@ -142,7 +146,7 @@ async function showExamples() {
     const showError = (message) => {
         const item = document.createElement('li');
         item.className = 'example-error';
-        item.textContent = message;
+        item.textContent = say(message);
         list.replaceChildren(item);
     };
 
@@ -169,11 +173,12 @@ async function showExamples() {
     }
     list.innerHTML = '';
     for (let i = 0; i < howMany; i++) {
-        const problem = type.makeProblem(settings, sheet);
-        if (problem === null) {
+        const made = type.makeProblem(settings, sheet);
+        if (made === null) {
             showError('No problems fit these settings.');
             return;
         }
+        const problem = translateProblem(made, language);
         const item = document.createElement('li');
         item.textContent = question(problem) + ' ' + answerText(problem);
         list.appendChild(item);
@@ -191,17 +196,8 @@ function downloadText(filename, text) {
     URL.revokeObjectURL(link.href);
 }
 
-// Tests saved before the counters existed have no such fields.
-function answersSeenText(test) {
-    const checked = test.timesChecked || 0;
-    const shown = test.timesAnswersShown || 0;
-    const downloaded = test.timesAnswersDownloaded || 0;
-    return 'Answers seen: checked ' + checked + 'x, shown ' + shown + 'x, downloaded ' + downloaded + 'x';
-}
-
 function showTestHeader(test) {
-    byId('testMeta').textContent = 'Test ' + test.number + '  ·  ' + test.date + '  ·  ID: ' + test.id;
-    byId('answersSeen').textContent = answersSeenText(test);
+    byId('testMeta').textContent = say('Test') + ' ' + test.number + '  ·  ' + test.date + '  ·  ID: ' + test.id;
     byId('score').textContent = test.score === null ? '' : test.score;
 }
 
@@ -225,7 +221,7 @@ function showTest(test) {
     let longestAnswer = 0;
     for (let i = 0; i < test.problems.length; i++) {
         const p = test.problems[i];
-        longestText = Math.max(longestText, question(p).length);
+        longestText = Math.max(longestText, textWidth(question(p)));
         longestAnswer = Math.max(longestAnswer, answerText(p).length);
         const item = document.createElement('li');
         const label = document.createElement('span');
@@ -292,8 +288,7 @@ function checkAnswers() {
         }
     }
 
-    test.score = 'Correct: ' + correct + '/' + items.length + '   Wrong: ' + wrong + '   Blank: ' + blank;
-    test.timesChecked = (test.timesChecked || 0) + 1;
+    test.score = say('Correct') + ': ' + correct + '/' + items.length + '   ' + say('Wrong') + ': ' + wrong + '   ' + say('Blank') + ': ' + blank;
     showTestHeader(test);
     saveTest(test);
     showSavedList();
@@ -315,10 +310,6 @@ function showAnswers() {
             items[i].appendChild(answer);
         }
     }
-    test.timesAnswersShown = (test.timesAnswersShown || 0) + 1;
-    showTestHeader(test);
-    saveTest(test);
-    showSavedList();
 }
 
 // ---------- Saved tests ----------
@@ -330,22 +321,25 @@ function showSavedList() {
     tests.sort((x, y) => (x.date < y.date ? 1 : -1));
 
     if (tests.length === 0) {
-        list.innerHTML = '<li><small>No saved tests yet.</small></li>';
+        const note = document.createElement('small');
+        note.textContent = say('No saved tests yet.');
+        const item = document.createElement('li');
+        item.appendChild(note);
+        list.appendChild(item);
         return;
     }
     for (const test of tests) {
         const item = document.createElement('li');
-        item.textContent = 'Test ' + test.number + ' — ' + test.date + ' — ' + test.title + (test.score ? ' — ' + test.score : '') +
-            ' — ' + answersSeenText(test) + ' ';
+        item.textContent = say('Test') + ' ' + test.number + ' — ' + test.date + ' — ' + test.title + (test.score ? ' — ' + test.score : '') + ' ';
         const id = document.createElement('small');
         id.textContent = test.id;
         const openButton = document.createElement('button');
-        openButton.textContent = 'Open';
+        openButton.textContent = say('Open');
         openButton.onclick = () => showTest(test);
         const deleteButton = document.createElement('button');
-        deleteButton.textContent = 'Delete';
+        deleteButton.textContent = say('Delete');
         deleteButton.onclick = () => {
-            if (confirm('Delete this test?')) {
+            if (confirm(say('Delete this test?'))) {
                 deleteTest(test.id);
                 showSavedList();
             }
@@ -357,16 +351,49 @@ function showSavedList() {
     }
 }
 
+// ---------- Language ----------
+
+// The texts in index.html are English; each is kept to translate it again later.
+function showPageTexts() {
+    document.documentElement.lang = language;
+    for (const element of document.querySelectorAll('[data-translate]')) {
+        element.dataset.english ??= element.textContent;
+        element.textContent = say(element.dataset.english);
+    }
+    document.title = say('Math worksheet generator');
+    byId('findId').placeholder = say('Test number (e.g. 12) or ID');
+    for (const option of byId('type').options) {
+        option.textContent = say(findType(option.value).name);
+    }
+}
+
+// The settings that were picked stay. An open test keeps the language it was made in,
+// like the sheet that was printed.
+function changeLanguage(code) {
+    const picked = readSettings();
+    language = code;
+    showFlags(byId('languages'), language, changeLanguage);
+    showPageTexts();
+    showTypeFields(picked);
+    byId('error').textContent = '';
+    if (currentTest) {
+        showTestHeader(currentTest);
+    }
+    showSavedList();
+}
+
 // ---------- Start ----------
 
 function init() {
+    language = firstLanguage();
+    showFlags(byId('languages'), language, changeLanguage);
     const typeSelect = byId('type');
     for (const type of PROBLEM_TYPES) {
         const option = document.createElement('option');
         option.value = type.id;
-        option.textContent = type.name;
         typeSelect.appendChild(option);
     }
+    showPageTexts();
     let previousType = findType(typeSelect.value);
     typeSelect.onchange = () => {
         const type = findType(typeSelect.value);
@@ -390,7 +417,7 @@ function init() {
                 sheet = await type.loadSheet(settings, settings.count);
             } catch (e) {
                 console.error(e);
-                byId('error').textContent = LOAD_ERROR;
+                byId('error').textContent = say(LOAD_ERROR);
                 return;
             }
         }
@@ -406,17 +433,9 @@ function init() {
         downloadText('test-' + currentTest.number + '.txt', buildText(currentTest, false));
     };
     byId('downloadAnswers').onclick = () => {
-        currentTest.timesAnswersDownloaded = (currentTest.timesAnswersDownloaded || 0) + 1;
-        saveTest(currentTest);
-        showTestHeader(currentTest);
-        showSavedList();
         downloadText('test-' + currentTest.number + '-answers.txt', buildText(currentTest, true));
     };
     byId('downloadSteps').onclick = () => {
-        currentTest.timesAnswersDownloaded = (currentTest.timesAnswersDownloaded || 0) + 1;
-        saveTest(currentTest);
-        showTestHeader(currentTest);
-        showSavedList();
         downloadText('test-' + currentTest.number + '-working.txt', buildStepsText(currentTest));
     };
     byId('check').onclick = checkAnswers;
@@ -424,7 +443,7 @@ function init() {
 
     byId('findButton').onclick = () => {
         const test = findTest(byId('findId').value);
-        byId('error').textContent = test ? '' : 'No saved test with that number or ID in this browser.';
+        byId('error').textContent = test ? '' : say('No saved test with that number or ID in this browser.');
         if (test) {
             showTest(test);
         }

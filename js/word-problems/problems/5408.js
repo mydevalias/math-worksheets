@@ -26,4 +26,9 @@ export default {
         steps: ['Orele din a doua zi', 'Orele din a treia zi', 'Toate orele', 'Orele în minute'],
         unit: 'minute',
     },
+    de: {
+        text: 'Eva lernt für einen Test. Am ersten Tag lernt sie 2 Stunden. Am zweiten Tag lernt sie doppelt so lange. Am dritten Tag lernt sie 1 Stunde weniger als am zweiten Tag. Wie viele Minuten lernt sie insgesamt?',
+        steps: ['Stunden am zweiten Tag', 'Stunden am dritten Tag', 'Alle Stunden', 'Die Stunden in Minuten'],
+        unit: 'Minuten',
+    },
 };

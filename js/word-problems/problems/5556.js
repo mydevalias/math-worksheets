@@ -26,4 +26,9 @@ export default {
         steps: ['Stelele de la vest', 'Est și vest împreună'],
         unit: 'stele',
     },
+    de: {
+        text: 'Nina zählt östlich von ihrem Haus 120 Sterne. Westlich zählt sie 6-mal so viele. Wie viele Sterne zählt sie insgesamt?',
+        steps: ['Sterne im Westen', 'Osten und Westen zusammen'],
+        unit: 'Sterne',
+    },
 };

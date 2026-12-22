@@ -26,4 +26,9 @@ export default {
         steps: ['Viețile câinelui', 'Viețile șoarecelui'],
         unit: 'vieți',
     },
+    de: {
+        text: 'In einem Computerspiel hat die Katze 9 Leben. Der Hund hat 3 Leben weniger als die Katze. Die Maus hat 7 Leben mehr als der Hund. Wie viele Leben hat die Maus?',
+        steps: ['Leben des Hundes', 'Leben der Maus'],
+        unit: 'Leben',
+    },
 };

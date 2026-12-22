@@ -26,4 +26,9 @@ export default {
         steps: ['Pungile de după-amiază', 'Pungile de seară', 'Pungile dintr-o zi', 'Pungile din 7 zile'],
         unit: 'pungi',
     },
+    de: {
+        text: 'Ein Café braucht jeden Morgen 3 Beutel Kaffee. Am Nachmittag braucht es 3-mal so viele wie am Morgen. Am Abend braucht es doppelt so viele wie am Morgen. Wie viele Beutel braucht es in 7 Tagen?',
+        steps: ['Beutel am Nachmittag', 'Beutel am Abend', 'Beutel an einem Tag', 'Beutel in 7 Tagen'],
+        unit: 'Beutel',
+    },
 };

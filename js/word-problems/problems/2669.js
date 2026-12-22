@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul numărului de porci', 'Vacile', 'Caprele', 'Toate animalele'],
         unit: 'animale',
     },
+    de: {
+        text: 'Ein Bauernhof hat 10 Schweine. Die Zahl der Kühe ist um 3 kleiner als das Doppelte der Zahl der Schweine. Es gibt 6 Ziegen mehr als Kühe. Wie viele Tiere sind auf dem Bauernhof?',
+        steps: ['Das Doppelte der Schweine', 'Kühe', 'Ziegen', 'Alle Tiere'],
+        unit: 'Tiere',
+    },
 };

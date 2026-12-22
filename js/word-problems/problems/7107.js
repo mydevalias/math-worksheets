@@ -26,4 +26,9 @@ export default {
         steps: ['Cămășile lui Leo', 'Cămășile lui Ben'],
         unit: 'cămăși',
     },
+    de: {
+        text: 'Max hat 4 neue Hemden. Leo hat 3 mehr als Max. Ben hat 8 mehr als Leo. Wie viele neue Hemden hat Ben?',
+        steps: ['Leos Hemden', 'Bens Hemden'],
+        unit: 'Hemden',
+    },
 };

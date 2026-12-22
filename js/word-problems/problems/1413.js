@@ -26,4 +26,9 @@ export default {
         steps: ['Primii 3 boboci', 'Următorii 3 boboci', 'Acești 6 boboci împreună', 'Mama', 'Unul dintre ultimii boboci', 'Câți sunt ultimii boboci', 'Ultimii boboci împreună', 'Toți melcii'],
         unit: 'melci',
     },
+    de: {
+        text: 'Eine Entenmutter hat 8 Küken. 3 Küken finden je 5 Schnecken. 3 andere Küken finden je 9 Schnecken. Die Mutter findet 3-mal so viele Schnecken wie diese 6 Küken zusammen. Jedes der letzten Küken findet halb so viele wie die Mutter. Wie viele Schnecken finden alle zusammen?',
+        steps: ['Die ersten 3 Küken', 'Die nächsten 3 Küken', 'Diese 6 Küken zusammen', 'Die Mutter', 'Eines der letzten Küken', 'Wie viele Küken noch fehlen', 'Die letzten Küken zusammen', 'Alle Schnecken'],
+        unit: 'Schnecken',
+    },
 };

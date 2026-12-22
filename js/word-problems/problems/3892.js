@@ -26,4 +26,9 @@ export default {
         steps: ['Albastre, mov și portocalii', 'Bomboanele roșii'],
         unit: 'bomboane',
     },
+    de: {
+        text: 'In einem Glas sind 200 Bonbons. 14 sind blau, 26 sind lila und 40 sind orange. Alle anderen sind rot. Wie viele sind rot?',
+        steps: ['Blaue, lila und orange Bonbons', 'Rote Bonbons'],
+        unit: 'Bonbons',
+    },
 };

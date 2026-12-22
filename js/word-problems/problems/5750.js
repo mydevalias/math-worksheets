@@ -26,4 +26,9 @@ export default {
         steps: ['Toate feliile', 'Împărțite la 12'],
         unit: 'felii',
     },
+    de: {
+        text: '12 Freunde teilen sich 3 Pizzen gerecht. Jede Pizza hat 8 Stücke. Wie viele Stücke bekommt jeder?',
+        steps: ['Alle Stücke', 'Auf 12 verteilt'],
+        unit: 'Stücke',
+    },
 };

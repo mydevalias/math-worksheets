@@ -26,4 +26,9 @@ export default {
         steps: ['Căpșunile culese de Ben', 'Mia culege jumătate din ele', 'Toate căpșunile', 'Borcanele de gem', 'Banii pe borcane'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ana pflückt 16 Erdbeeren. Ben pflückt 20 mehr als Ana. Das sind doppelt so viele, wie Mia pflückt. Aus allen kochen sie Marmelade. Ein Glas braucht 7 Erdbeeren und kostet 4 Euro. Wie viel Geld bekommen sie für alle Gläser?',
+        steps: ['Erdbeeren von Ben', 'Mia pflückt die Hälfte davon', 'Alle Erdbeeren', 'Gläser Marmelade', 'Geld für die Gläser'],
+        unit: 'Euro',
+    },
 };

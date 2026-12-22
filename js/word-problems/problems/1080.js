@@ -26,4 +26,9 @@ export default {
         steps: ['Plățile lunare', 'Cu banii plătiți acum', 'Diferența'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Fernseher kostet 400 Euro, wenn man sofort bezahlt. Oder man bezahlt jetzt 120 Euro und dann 12 Monate lang 30 Euro im Monat. Wie viel spart man, wenn man sofort bezahlt?',
+        steps: ['Die Raten für alle Monate', 'Mit dem Geld, das man jetzt bezahlt', 'Der Unterschied'],
+        unit: 'Euro',
+    },
 };

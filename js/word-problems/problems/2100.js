@@ -26,4 +26,9 @@ export default {
         steps: ['Cărțile Miei', 'Cărțile lui Tom'],
         unit: 'cărți',
     },
+    de: {
+        text: 'Eva hat 24 Bücher. Das sind 3-mal so viele, wie Mia hat. Mia hat doppelt so viele Bücher wie Tom. Wie viele Bücher hat Tom?',
+        steps: ['Mias Bücher', 'Toms Bücher'],
+        unit: 'Bücher',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Episoadele rămase în fiecare sezon', 'Episoadele rămase din primul serial', 'Episoadele rămase din al doilea serial', 'Ambele seriale împreună'],
         unit: 'episoade',
     },
+    de: {
+        text: 'Max hat zwei Fernsehserien auf seinem Computer gespeichert. Eine hat 12 Staffeln und die andere 14 Staffeln. Jede Staffel hatte 16 Folgen. Dann ging der Computer kaputt, und von jeder Staffel gingen 2 Folgen verloren. Wie viele Folgen sind noch da?',
+        steps: ['Folgen, die von jeder Staffel bleiben', 'Folgen, die von der ersten Serie bleiben', 'Folgen, die von der zweiten Serie bleiben', 'Beide Serien zusammen'],
+        unit: 'Folgen',
+    },
 };

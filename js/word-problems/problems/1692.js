@@ -26,4 +26,9 @@ export default {
         steps: ['Toate fructele', 'Fructele rămase'],
         unit: 'fructe',
     },
+    de: {
+        text: 'In einer Schale sind 3 Orangen und 6 Zitronen. Tom nimmt 3 von den Früchten. Wie viele Früchte sind noch da?',
+        steps: ['Alle Früchte', 'Früchte, die übrig sind'],
+        unit: 'Früchte',
+    },
 };

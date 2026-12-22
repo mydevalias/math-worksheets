@@ -26,4 +26,9 @@ export default {
         steps: ['Perechile roșii', 'Perechile albastre', 'Perechile albe', 'Toți banii', 'Peste țintă'],
         unit: 'lei',
     },
+    de: {
+        text: 'Mia möchte Schuhe für 1000 Euro verkaufen. Sie verkauft 8 rote Paare für je 60 Euro, 6 blaue Paare für je 45 Euro und 9 weiße Paare für je 35 Euro. Wie viele Euro bekommt sie mehr als ihr Ziel?',
+        steps: ['Die roten Paare', 'Die blauen Paare', 'Die weißen Paare', 'Das ganze Geld', 'Mehr als ihr Ziel'],
+        unit: 'Euro',
+    },
 };

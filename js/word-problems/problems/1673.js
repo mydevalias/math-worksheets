@@ -26,4 +26,9 @@ export default {
         steps: ['Vârsta lui Ben peste 2 ani', 'Vârsta mamei peste 2 ani', 'Vârsta mamei acum'],
         unit: 'ani',
     },
+    de: {
+        text: 'Ben ist 8 Jahre alt. In 2 Jahren ist seine Mutter 4-mal so alt wie Ben. Wie alt ist seine Mutter jetzt?',
+        steps: ['Bens Alter in 2 Jahren', 'Alter der Mutter in 2 Jahren', 'Alter der Mutter jetzt'],
+        unit: 'Jahre',
+    },
 };

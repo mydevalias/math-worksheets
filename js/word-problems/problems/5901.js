@@ -26,4 +26,9 @@ export default {
         steps: ['Nucile de vândut', '5 nuci într-un copac'],
         unit: 'copaci',
     },
+    de: {
+        text: 'Ein Bauer braucht 90 Euro. Eine Kokosnuss bringt 3 Euro, und jeder Baum trägt 5 Kokosnüsse. Wie viele Bäume braucht der Bauer?',
+        steps: ['Kokosnüsse, die er verkaufen muss', '5 Kokosnüsse an einem Baum'],
+        unit: 'Bäume',
+    },
 };

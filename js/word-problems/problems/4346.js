@@ -26,4 +26,9 @@ export default {
         steps: ['Cât costă toate biletele', 'Biletele adulților', 'Biletele copiilor', 'Un bilet pentru un copil', 'Câți copii sunt'],
         unit: 'copii',
     },
+    de: {
+        text: 'Eine Familie geht ins Kino. Eine Karte für Erwachsene kostet 9 Euro. Eine Karte für Kinder kostet 2 Euro weniger. Es sind 2 Erwachsene. Sie bezahlen mit 40 Euro und bekommen 1 Euro zurück. Wie viele Kinder sind es?',
+        steps: ['Was alle Karten kosten', 'Karten für die Erwachsenen', 'Karten für die Kinder', 'Eine Karte für ein Kind', 'Wie viele Kinder'],
+        unit: 'Kinder',
+    },
 };

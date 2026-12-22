@@ -26,4 +26,9 @@ export default {
         steps: ['Toate colierele', 'Banii primiți', 'Banii pentru târg', 'Banii ca să le facă', 'Banii câștigați'],
         unit: 'lei',
     },
+    de: {
+        text: 'Tom verkauft auf einem Markt 2 Tage lang 25 Halsketten am Tag. Er verkauft jede für 40 Euro. Eine zu machen kostet ihn 30 Euro. Er muss dem Markt 10% von dem Geld geben, das er bekommt. Wie viel Gewinn macht er?',
+        steps: ['Alle Halsketten', 'Geld, das er bekommt', 'Geld für den Markt', 'Geld, um sie zu machen', 'Sein Gewinn'],
+        unit: 'Euro',
+    },
 };

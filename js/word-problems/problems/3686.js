@@ -26,4 +26,9 @@ export default {
         steps: ['Stelele pentru toate borcanele', 'Stelele de făcut'],
         unit: 'stele',
     },
+    de: {
+        text: 'Leo will 4 Gläser mit Papiersternen füllen. In jedes Glas passen 85 Sterne. Er hat schon 33 Sterne gebastelt. Wie viele muss er noch basteln?',
+        steps: ['Sterne für alle Gläser', 'Sterne, die noch fehlen'],
+        unit: 'Sterne',
+    },
 };

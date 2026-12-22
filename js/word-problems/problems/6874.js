@@ -26,4 +26,9 @@ export default {
         steps: ['Dublul celor de busuioc', 'Plantele de mentă', 'Menta și busuiocul împreună'],
         unit: 'plante',
     },
+    de: {
+        text: 'In einem Garten stehen 5 Basilikumpflanzen. Es gibt 2 Minzpflanzen mehr als doppelt so viele wie Basilikumpflanzen. Wie viele Pflanzen sind es insgesamt?',
+        steps: ['Doppelt so viele wie Basilikum', 'Minzpflanzen', 'Minze und Basilikum zusammen'],
+        unit: 'Pflanzen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Toate cutiile mici', 'Toate lumânările'],
         unit: 'lumânări',
     },
+    de: {
+        text: 'In eine große Kiste passen 4 kleine Schachteln. Ein Laden hat 50 volle große Kisten. In jeder kleinen Schachtel sind 40 Kerzen. Wie viele Kerzen hat der Laden?',
+        steps: ['Alle kleinen Schachteln', 'Alle Kerzen'],
+        unit: 'Kerzen',
+    },
 };

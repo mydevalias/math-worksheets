@@ -26,4 +26,9 @@ export default {
         steps: ['Bomboanele mâncate', 'Bomboanele rămase'],
         unit: 'bomboane',
     },
+    de: {
+        text: '2 Brüder sammeln zusammen 68 Bonbons. Jeder isst 4 Bonbons. Wie viele Bonbons bleiben übrig?',
+        steps: ['Bonbons, die sie essen', 'Bonbons, die übrig bleiben'],
+        unit: 'Bonbons',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Banii pe jucărie', 'Banii economisiți'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma bekommt 30 Euro. Ein Drittel gibt sie für ein Spielzeug aus und 8 Euro für Süßigkeiten. Den Rest spart sie. Wie viel spart sie?',
+        steps: ['Geld für das Spielzeug', 'Geld, das sie spart'],
+        unit: 'Euro',
+    },
 };

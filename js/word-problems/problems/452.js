@@ -26,4 +26,9 @@ export default {
         steps: ['Becurile nefolosite', 'Jumătate din ele'],
         unit: 'becuri',
     },
+    de: {
+        text: 'Ben kauft 40 kleine Lampen. Er benutzt 16 und gibt die Hälfte vom Rest einem Freund. Wie viele Lampen hat er noch?',
+        steps: ['Lampen, die er nicht benutzt', 'Die Hälfte davon'],
+        unit: 'Lampen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Albastru: punctele din victorie', 'Albastru: punctele din egaluri', 'Toate punctele albaștrilor', 'Roșu: punctele din victorii', 'Roșu: punctele din egaluri', 'Toate punctele roșilor', 'Diferența'],
         unit: 'puncte',
     },
+    de: {
+        text: 'Im Fußball gibt ein Sieg 3 Punkte und ein Unentschieden 1 Punkt. Die blaue Mannschaft hat 1 Sieg und 3 Unentschieden. Die rote Mannschaft hat 2 Siege und 2 Unentschieden. Wie viele Punkte hat die rote Mannschaft mehr?',
+        steps: ['Blau: Punkte für den Sieg', 'Blau: Punkte für die Unentschieden', 'Alle blauen Punkte', 'Rot: Punkte für die Siege', 'Rot: Punkte für die Unentschieden', 'Alle roten Punkte', 'Der Unterschied'],
+        unit: 'Punkte',
+    },
 };

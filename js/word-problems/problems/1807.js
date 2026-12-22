@@ -26,4 +26,9 @@ export default {
         steps: ['Orele în care stă pe loc', 'Toată călătoria'],
         unit: 'ore',
     },
+    de: {
+        text: 'Ein Bus fährt 5 Stunden. Wegen Schnee steht er noch doppelt so lange. Wie viele Stunden dauert die ganze Reise?',
+        steps: ['Stunden, die er steht', 'Die ganze Reise'],
+        unit: 'Stunden',
+    },
 };

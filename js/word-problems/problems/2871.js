@@ -26,4 +26,9 @@ export default {
         steps: ['Trandafirii cumpărați', 'Trandafirii pentru Ana', 'Trandafirii pentru Eva', 'Amândouă împreună'],
         unit: 'trandafiri',
     },
+    de: {
+        text: 'Emma hat 300 Euro und kauft für das ganze Geld Rosen für je 2 Euro. Sie gibt Ana 1/3 der Rosen und Eva 1/2 von allen Rosen. Wie viele Rosen verschenkt sie?',
+        steps: ['Gekaufte Rosen', 'Rosen für Ana', 'Rosen für Eva', 'Beide zusammen'],
+        unit: 'Rosen',
+    },
 };

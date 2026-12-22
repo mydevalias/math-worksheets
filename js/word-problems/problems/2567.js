@@ -26,4 +26,9 @@ export default {
         steps: ['Banii fratelui ei', 'Amândoi împreună'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ana hat 48 Euro, und ihr Bruder hat halb so viel. Wie viel Geld haben sie zusammen?',
+        steps: ['Geld des Bruders', 'Beide zusammen'],
+        unit: 'Euro',
+    },
 };

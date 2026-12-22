@@ -26,4 +26,9 @@ export default {
         steps: ['Scaunele din rânduri', 'Toate scaunele'],
         unit: 'scaune',
     },
+    de: {
+        text: 'Für eine Hochzeit gibt es 7 Reihen mit je 12 Stühlen. Dann werden hinten noch 11 Stühle dazugestellt. Wie viele Stühle sind es jetzt?',
+        steps: ['Stühle in den Reihen', 'Alle Stühle'],
+        unit: 'Stühle',
+    },
 };

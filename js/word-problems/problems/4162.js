@@ -26,4 +26,9 @@ export default {
         steps: ['Toate florile', 'Florile tăiate', 'Florile rămase'],
         unit: 'flori',
     },
+    de: {
+        text: 'Auf einem Feld sind 50 Reihen mit je 400 Blumen. Ein Bauer schneidet 60% der Blumen ab. Wie viele Blumen bleiben übrig?',
+        steps: ['Alle Blumen', 'Abgeschnittene Blumen', 'Blumen, die übrig bleiben'],
+        unit: 'Blumen',
+    },
 };

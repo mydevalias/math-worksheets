@@ -26,4 +26,9 @@ export default {
         steps: ['A doua zi', 'A treia zi', 'A patra zi', 'A cincea zi', 'Toate cele 5 zile'],
         unit: 'lei',
     },
+    de: {
+        text: 'Emma verkauft 5 Tage lang Eis. Am ersten Tag nimmt sie 10 Euro ein. An jedem weiteren Tag sind es 4 Euro mehr als am Tag davor. Wie viel Geld nimmt sie in den 5 Tagen ein?',
+        steps: ['Der zweite Tag', 'Der dritte Tag', 'Der vierte Tag', 'Der fünfte Tag', 'Alle 5 Tage zusammen'],
+        unit: 'Euro',
+    },
 };

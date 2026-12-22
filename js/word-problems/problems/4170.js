@@ -26,4 +26,9 @@ export default {
         steps: ['Prunele', 'Toate fructele', 'Fructele culese de Leo', 'Fructele rămase'],
         unit: 'fructe',
     },
+    de: {
+        text: 'An einem Apfelbaum hängen 180 Äpfel. Das sind 3-mal so viele wie die Pflaumen an einem Pflaumenbaum. Leo pflückt 3/5 von allen diesen Früchten. Wie viele Früchte hängen noch an den Bäumen?',
+        steps: ['Pflaumen', 'Alle Früchte', 'Früchte, die Leo pflückt', 'Früchte, die übrig sind'],
+        unit: 'Früchte',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Pietrele roșii', 'Albe și roșii împreună'],
         unit: 'pietre',
     },
+    de: {
+        text: 'Nina sammelt Steine. Sie hat 20 weiße Steine und halb so viele rote. Wie viele Steine hat sie insgesamt?',
+        steps: ['Rote Steine', 'Weiße und rote zusammen'],
+        unit: 'Steine',
+    },
 };

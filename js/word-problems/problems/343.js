@@ -26,4 +26,9 @@ export default {
         steps: ['Minutele în care joacă', 'Celelalte minute'],
         unit: 'minute',
     },
+    de: {
+        text: 'Ein Fußballspiel dauert 90 Minuten. Leo spielt 20 Minuten, macht Pause und spielt dann noch 35 Minuten. Wie viele Minuten spielt er nicht?',
+        steps: ['Minuten, die er spielt', 'Die anderen Minuten'],
+        unit: 'Minuten',
+    },
 };

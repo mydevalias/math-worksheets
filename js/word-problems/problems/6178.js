@@ -26,4 +26,9 @@ export default {
         steps: ['Mâncate după școală', 'Rămase după școală', 'Mâncate după cină', 'Rămase după cină', 'Rămase la sfârșit'],
         unit: 'negrese',
     },
+    de: {
+        text: 'Eine Mutter backt 16 Brownies. Ihre Kinder essen nach der Schule 25% davon. Nach dem Abendessen isst die Familie 50% vom Rest. In der Nacht isst die Mutter noch 1. Wie viele Brownies sind übrig?',
+        steps: ['Nach der Schule gegessen', 'Nach der Schule übrig', 'Nach dem Abendessen gegessen', 'Nach dem Abendessen übrig', 'Am Ende übrig'],
+        unit: 'Brownies',
+    },
 };

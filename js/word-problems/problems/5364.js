@@ -26,4 +26,9 @@ export default {
         steps: ['De câte ori bea', '2 ore de fiecare dată'],
         unit: 'ore',
     },
+    de: {
+        text: 'Ein Elefantenbaby trinkt alle 2 Stunden 500 Milliliter Milch. In wie vielen Stunden trinkt es 3000 Milliliter?',
+        steps: ['Wie oft es trinkt', 'Jedes Mal 2 Stunden'],
+        unit: 'Stunden',
+    },
 };

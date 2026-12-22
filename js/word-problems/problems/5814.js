@@ -26,4 +26,9 @@ export default {
         steps: ['Telefoanele făcute de o mașină', 'Mașinile pentru 50 de telefoane'],
         unit: 'mașini',
     },
+    de: {
+        text: '2 Maschinen bauen 10 Telefone pro Minute. Wie viele Maschinen braucht man für 50 Telefone pro Minute?',
+        steps: ['Telefone von einer Maschine', 'Maschinen für 50 Telefone'],
+        unit: 'Maschinen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Vânduți dintr-o tavă', 'Rămași dintr-o tavă', 'Puși în cutie dintr-o tavă', 'Pentru prieteni dintr-o tavă', 'Pentru prieteni din toate tăvile'],
         unit: 'biscuiți',
     },
+    de: {
+        text: 'Ana backt 10 Bleche mit je 20 Keksen. Von jedem Blech verkauft sie 3/4 der Kekse. Sie legt 3/5 vom Rest in eine Dose und gibt die anderen Freunden. Wie viele Kekse gibt sie Freunden?',
+        steps: ['Von einem Blech verkauft', 'Von einem Blech übrig', 'Von einem Blech in die Dose', 'Von einem Blech für Freunde', 'Von allen Blechen für Freunde'],
+        unit: 'Kekse',
+    },
 };

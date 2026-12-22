@@ -26,4 +26,9 @@ export default {
         steps: ['Paginile din a doua zi', 'Cele două zile împreună', 'Paginile din a treia zi'],
         unit: 'pagini',
     },
+    de: {
+        text: 'Leo liest ein Buch mit 100 Seiten in 3 Tagen. Am ersten Tag liest er 35 Seiten. Am zweiten Tag liest er 5 Seiten weniger. Wie viele Seiten muss er am dritten Tag lesen?',
+        steps: ['Seiten am zweiten Tag', 'Beide Tage zusammen', 'Seiten am dritten Tag'],
+        unit: 'Seiten',
+    },
 };

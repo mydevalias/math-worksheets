@@ -26,4 +26,9 @@ export default {
         steps: ['De câte ori încap 3 ore în 24 de ore', 'De fiecare dată curăță 2 acvarii'],
         unit: 'acvarii',
     },
+    de: {
+        text: 'Nina arbeitet in einer Tierhandlung. Sie kann 2 Aquarien in 3 Stunden putzen. Diese Woche arbeitet sie 24 Stunden. Wie viele Aquarien kann sie putzen?',
+        steps: ['Wie oft 3 Stunden in 24 Stunden passen', 'Jedes Mal putzt sie 2 Aquarien'],
+        unit: 'Aquarien',
+    },
 };

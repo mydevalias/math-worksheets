@@ -26,4 +26,9 @@ export default {
         steps: ['Căpșunile lui Leo', 'Căpșunile Anei', 'Căpșunile părinților', 'Toate căpșunile', 'Împărțite la 4'],
         unit: 'căpșuni',
     },
+    de: {
+        text: 'Leo füllt 3 Körbe mit je 15 Erdbeeren. Ana pflückt 8-mal so viele Erdbeeren wie Leo. Ihre Eltern pflücken zusammen 93 weniger als Ana. Die 4 teilen alle Erdbeeren gerecht. Wie viele bekommt jeder?',
+        steps: ['Erdbeeren von Leo', 'Erdbeeren von Ana', 'Erdbeeren der Eltern', 'Alle Erdbeeren', 'Durch 4 geteilt'],
+        unit: 'Erdbeeren',
+    },
 };

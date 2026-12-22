@@ -26,4 +26,9 @@ export default {
         steps: ['Copacii din primele 2 zile', '20% din copacii lui Tom', 'Copacii unui frate pe zi', 'Copacii celor doi frați pe zi', 'Toți trei într-o zi', 'Toți trei în 3 zile', 'Toți copacii'],
         unit: 'copaci',
     },
+    de: {
+        text: 'Tom pflanzt 20 Bäume am Tag. Die ersten 2 Tage arbeitet er allein. An den nächsten 3 Tagen helfen ihm seine 2 Brüder. Jeder Bruder pflanzt am Tag 20% weniger Bäume als Tom. Wie viele Bäume pflanzen sie insgesamt?',
+        steps: ['Bäume an den ersten 2 Tagen', '20% von Toms Bäumen', 'Bäume, die ein Bruder am Tag pflanzt', 'Bäume, die beide Brüder am Tag pflanzen', 'Alle drei an einem Tag', 'Alle drei in 3 Tagen', 'Alle Bäume'],
+        unit: 'Bäume',
+    },
 };

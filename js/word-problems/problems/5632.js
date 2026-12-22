@@ -26,4 +26,9 @@ export default {
         steps: ['Cursurile de azi', 'Orele de azi'],
         unit: 'ore',
     },
+    de: {
+        text: 'Mia hat 4 Kurse am Tag. Jeder Kurs dauert 2 Stunden. Heute fällt 1 Kurs aus. Wie viele Stunden Unterricht hat sie heute?',
+        steps: ['Kurse heute', 'Stunden heute'],
+        unit: 'Stunden',
+    },
 };

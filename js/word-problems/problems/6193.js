@@ -26,4 +26,9 @@ export default {
         steps: ['Merele primite de Tom', 'Merele Evei', 'Merele lui Ben', 'Toate merele', 'Merele rămase'],
         unit: 'mere',
     },
+    de: {
+        text: 'Tom und Mia teilen sich 18 Äpfel gerecht. Eva hat doppelt so viele Äpfel, wie Tom bekommt. Ben hat 5 Äpfel weniger als Eva. Die vier Kinder geben alle Äpfel ihrer Mutter. Sie nimmt 40 Äpfel für einen Kuchenverkauf. Wie viele Äpfel sind übrig?',
+        steps: ['Äpfel von Tom', 'Äpfel von Eva', 'Äpfel von Ben', 'Alle Äpfel', 'Äpfel, die übrig sind'],
+        unit: 'Äpfel',
+    },
 };

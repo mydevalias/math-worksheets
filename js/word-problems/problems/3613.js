@@ -26,4 +26,9 @@ export default {
         steps: ['Toți elevii', 'Toate cartonașele', 'Numărul de pachete', 'Prețul pachetelor'],
         unit: 'lei',
     },
+    de: {
+        text: 'Ein Lehrer hat 6 Klassen mit je 30 Kindern. Jedes Kind bekommt 10 Karten. Eine Packung hat 50 Karten und kostet 3 Euro. Wie viel kosten alle Karten?',
+        steps: ['Alle Kinder', 'Alle Karten', 'Anzahl der Packungen', 'Preis der Packungen'],
+        unit: 'Euro',
+    },
 };

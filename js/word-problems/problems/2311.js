@@ -26,4 +26,9 @@ export default {
         steps: ['Jumătate din cartea Miei', 'Paginile cărții lui Ben'],
         unit: 'pagini',
     },
+    de: {
+        text: 'Mias Buch hat 400 Seiten. Bens Buch hat 20 Seiten weniger als die Hälfte von Mias Buch. Wie viele Seiten hat Bens Buch?',
+        steps: ['Die Hälfte von Mias Buch', 'Seiten in Bens Buch'],
+        unit: 'Seiten',
+    },
 };

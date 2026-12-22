@@ -26,4 +26,9 @@ export default {
         steps: ['Locurile dintr-un autobuz', 'Locurile din toate'],
         unit: 'elevi',
     },
+    de: {
+        text: 'Ein Schulbus hat 10 Reihen mit je 4 Sitzen. Die Schule hat 6 Busse. Wie viele Kinder können in allen Bussen sitzen?',
+        steps: ['Sitze in einem Bus', 'Sitze in allen Bussen'],
+        unit: 'Kinder',
+    },
 };

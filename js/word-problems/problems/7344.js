@@ -26,4 +26,9 @@ export default {
         steps: ['Toate bucățile', 'Împarte banii la numărul de bucăți'],
         unit: 'lei',
     },
+    de: {
+        text: 'Eva backt 2 Bleche Kuchen und schneidet jedes Blech in 8 Stücke. Sie verkauft alle Stücke und bekommt 32 Euro. Wie viel kostet ein Stück?',
+        steps: ['Alle Stücke', 'Das Geld auf die Stücke verteilen'],
+        unit: 'Euro',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Cutiile din depozitul mic', 'Ambele depozite împreună'],
         unit: 'cutii',
     },
+    de: {
+        text: 'Eine große Halle hat 400 Kisten. Das sind doppelt so viele wie in einer kleinen Halle. Wie viele Kisten sind in beiden Hallen zusammen?',
+        steps: ['Kisten in der kleinen Halle', 'Beide Hallen zusammen'],
+        unit: 'Kisten',
+    },
 };

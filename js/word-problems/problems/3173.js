@@ -26,4 +26,9 @@ export default {
         steps: ['Cât plătesc împreună', 'Prețul unei pungi'],
         unit: 'lei',
     },
+    de: {
+        text: '3 Freunde kaufen zusammen 5 Tüten Nüsse. Jeder Freund bezahlt 5 Euro. Wie viel kostet eine Tüte?',
+        steps: ['Geld, das sie zusammen bezahlen', 'Preis einer Tüte'],
+        unit: 'Euro',
+    },
 };

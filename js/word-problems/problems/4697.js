@@ -26,4 +26,9 @@ export default {
         steps: ['Persoanele din primul tren', 'Persoanele din al doilea tren', 'Ambele trenuri împreună'],
         unit: 'persoane',
     },
+    de: {
+        text: 'Zwei Züge haben je 150 Plätze. Im ersten Zug sind 60% der Plätze besetzt. Im zweiten Zug sind 70% besetzt. Wie viele Leute sitzen in den zwei Zügen?',
+        steps: ['Leute im ersten Zug', 'Leute im zweiten Zug', 'Beide Züge zusammen'],
+        unit: 'Leute',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Orele pe care ar trebui să le doarmă', 'Orele din nopțile de școală', 'Orele din celelalte nopți', 'Orele pe care le doarme', 'Orele care lipsesc'],
         unit: 'ore',
     },
+    de: {
+        text: 'Tom sollte 8 Stunden pro Nacht schlafen, 7 Nächte in der Woche. Aber er schläft in den 5 Schulnächten nur je 5 Stunden und in den anderen 2 Nächten je 6 Stunden. Wie viele Stunden Schlaf fehlen ihm in einer Woche?',
+        steps: ['Stunden, die er schlafen sollte', 'Stunden in den Schulnächten', 'Stunden in den anderen Nächten', 'Stunden, die er wirklich schläft', 'Stunden, die fehlen'],
+        unit: 'Stunden',
+    },
 };

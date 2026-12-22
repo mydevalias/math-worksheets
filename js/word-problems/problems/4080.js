@@ -26,4 +26,9 @@ export default {
         steps: ['Pâinea', 'Laptele', 'Totul împreună', 'Banii rămași'],
         unit: 'lei',
     },
+    de: {
+        text: 'Mia hat 47 Euro. Sie kauft 4 Brote und 2 Flaschen Milch. Ein Brot kostet 2 Euro, und eine Flasche Milch kostet auch 2 Euro. Wie viel Geld bleibt ihr?',
+        steps: ['Das Brot', 'Die Milch', 'Alles zusammen', 'Geld, das bleibt'],
+        unit: 'Euro',
+    },
 };

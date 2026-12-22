@@ -26,4 +26,9 @@ export default {
         steps: ['Oamenii veniți în primul an', 'Populația după primul an', 'Oamenii plecați în al doilea an', 'Populația după al doilea an', 'Mai puțini decât la început'],
         unit: 'oameni',
     },
+    de: {
+        text: 'Eine Stadt hat 20000 Einwohner. Im ersten Jahr wächst die Zahl um 10%. Im zweiten Jahr sinkt sie um 10%. Wie viele Menschen leben dort jetzt weniger als am Anfang?',
+        steps: ['Menschen, die im ersten Jahr dazukommen', 'Einwohner nach dem ersten Jahr', 'Menschen, die im zweiten Jahr weggehen', 'Einwohner nach dem zweiten Jahr', 'Weniger als am Anfang'],
+        unit: 'Menschen',
+    },
 };

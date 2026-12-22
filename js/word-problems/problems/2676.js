@@ -26,4 +26,9 @@ export default {
         steps: ['Monedele lui Tom', 'Amândoi împreună'],
         unit: 'monede',
     },
+    de: {
+        text: 'Ben hat für seine Arbeit 300 Münzen bekommen. Tom hat 60 Münzen mehr bekommen als Ben. Wie viele Münzen haben die beiden Jungen insgesamt bekommen?',
+        steps: ['Münzen von Tom', 'Beide zusammen'],
+        unit: 'Münzen',
+    },
 };

@@ -26,4 +26,9 @@ export default {
         steps: ['Sarea din prima apă', 'Sarea din a doua apă', 'Toată sarea', 'Greutatea amestecului', 'Procentul de sare'],
         unit: '%',
     },
+    de: {
+        text: 'Nina mischt 300 Gramm Salzwasser mit 20% Salz und 200 Gramm Salzwasser mit 5% Salz. Wie viel Prozent der Mischung sind Salz?',
+        steps: ['Salz im ersten Wasser', 'Salz im zweiten Wasser', 'Das ganze Salz', 'Gewicht der Mischung', 'Salz in Prozent'],
+        unit: '%',
+    },
 };

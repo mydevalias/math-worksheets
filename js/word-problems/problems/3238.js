@@ -26,4 +26,9 @@ export default {
         steps: ['Clătitele de care au nevoie', 'Clătitele care lipsesc'],
         unit: 'clătite',
     },
+    de: {
+        text: 'Tom hat 12 Pfannkuchen gemacht. In seiner Familie sind 8 Leute, und jeder möchte 2 Pfannkuchen. Wie viele Pfannkuchen muss er noch machen?',
+        steps: ['Pfannkuchen, die sie brauchen', 'Pfannkuchen, die fehlen'],
+        unit: 'Pfannkuchen',
+    },
 };
