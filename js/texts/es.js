@@ -152,4 +152,5 @@ export default {
     'and': 'y',
     'so': 'así que',
     'check': 'comprobación',
+    'Show more': 'Mostrar más',
 };

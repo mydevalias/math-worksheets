@@ -152,4 +152,5 @@ export default {
     'and': 'și',
     'so': 'deci',
     'check': 'verificare',
+    'Show more': 'Arată mai multe',
 };

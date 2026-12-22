@@ -314,6 +314,10 @@ function showAnswers() {
 
 // ---------- Saved tests ----------
 
+// The list shows the newest tests first, a few at a time.
+const SAVED_PAGE_SIZE = 10;
+let savedShown = SAVED_PAGE_SIZE;
+
 function showSavedList() {
     const list = byId('savedList');
     list.innerHTML = '';
@@ -328,7 +332,7 @@ function showSavedList() {
         list.appendChild(item);
         return;
     }
-    for (const test of tests) {
+    for (const test of tests.slice(0, savedShown)) {
         const item = document.createElement('li');
         item.textContent = say('Test') + ' ' + test.number + ' — ' + test.date + ' — ' + test.title + (test.score ? ' — ' + test.score : '') + ' ';
         const id = document.createElement('small');
@@ -347,6 +351,19 @@ function showSavedList() {
         item.appendChild(id);
         item.appendChild(openButton);
         item.appendChild(deleteButton);
+        list.appendChild(item);
+    }
+    if (tests.length > savedShown) {
+        const moreButton = document.createElement('button');
+        moreButton.className = 'more';
+        moreButton.textContent = say('Show more') + ' (' + (tests.length - savedShown) + ')';
+        moreButton.onclick = () => {
+            savedShown += SAVED_PAGE_SIZE;
+            showSavedList();
+        };
+        const item = document.createElement('li');
+        item.className = 'more-item';
+        item.appendChild(moreButton);
         list.appendChild(item);
     }
 }

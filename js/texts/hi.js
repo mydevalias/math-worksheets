@@ -152,4 +152,5 @@ export default {
     'and': 'और',
     'so': 'तो',
     'check': 'जाँच',
+    'Show more': 'और दिखाओ',
 };

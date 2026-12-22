@@ -152,4 +152,5 @@ export default {
     'and': '和',
     'so': '所以',
     'check': '验算',
+    'Show more': '显示更多',
 };

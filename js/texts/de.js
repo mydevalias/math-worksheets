@@ -152,4 +152,5 @@ export default {
     'and': 'und',
     'so': 'also',
     'check': 'Probe',
+    'Show more': 'Mehr anzeigen',
 };
