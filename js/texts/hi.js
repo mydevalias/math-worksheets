@@ -153,4 +153,11 @@ export default {
     'so': 'तो',
     'check': 'जाँच',
     'Show more': 'और दिखाओ',
+    'Brain teasers': 'दिमागी पहेलियाँ',
+    'trick questions: read them carefully': 'चालाकी वाले सवाल: ध्यान से पढ़ो',
+    'classic puzzles': 'पुरानी मशहूर पहेलियाँ',
+    'classic puzzles that take longer': 'पुरानी मशहूर पहेलियाँ जिनमें ज़्यादा समय लगता है',
+    'There are # easy brain teasers. Pick # or fewer.': 'आसान पहेलियाँ # हैं। # या कम चुनो।',
+    'There are # medium brain teasers. Pick # or fewer.': 'मध्यम पहेलियाँ # हैं। # या कम चुनो।',
+    'There are # hard brain teasers. Pick # or fewer.': 'कठिन पहेलियाँ # हैं। # या कम चुनो।',
 };

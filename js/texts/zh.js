@@ -153,4 +153,11 @@ export default {
     'so': '所以',
     'check': '验算',
     'Show more': '显示更多',
+    'Brain teasers': '智力题',
+    'trick questions: read them carefully': '脑筋急转弯：仔细读题',
+    'classic puzzles': '经典趣题',
+    'classic puzzles that take longer': '需要多想一会儿的经典趣题',
+    'There are # easy brain teasers. Pick # or fewer.': '简单的智力题有 # 道。请选 # 道或更少。',
+    'There are # medium brain teasers. Pick # or fewer.': '中等的智力题有 # 道。请选 # 道或更少。',
+    'There are # hard brain teasers. Pick # or fewer.': '较难的智力题有 # 道。请选 # 道或更少。',
 };

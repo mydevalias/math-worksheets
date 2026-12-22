@@ -20,10 +20,11 @@ import { patternsType } from './patterns.js';
 import { unitsType } from './units.js';
 import { romanType } from './roman.js';
 import { wordType } from './word.js';
+import { puzzlesType } from './puzzles.js';
 
 export const PROBLEM_TYPES = [
     simpleType, missingType, expressionsType, equationsType,
-    remainderType, fractionsType, roundingType, compareType, patternsType, unitsType, romanType, wordType,
+    remainderType, fractionsType, roundingType, compareType, patternsType, unitsType, romanType, wordType, puzzlesType,
 ];
 
 export function findType(id) {

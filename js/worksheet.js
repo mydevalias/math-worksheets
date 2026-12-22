@@ -44,7 +44,8 @@ export function isCorrect(problem, typed) {
         return false;
     }
     if (typeof problem.answer === 'number') {
-        return Number(cleaned) === problem.answer;
+        // Many languages write 2.5 as 2,5.
+        return Number(cleaned.replace(',', '.')) === problem.answer;
     }
     return cleaned === String(problem.answer).toUpperCase().replace(/\s+/g, '');
 }
@@ -306,7 +307,8 @@ export function buildStepsText(test) {
         if (isOnePerPage(test)) {
             const p = test.problems[i];
             const answer = p.answerLabel + ' ' + p.answer + ' ' + p.answerUnit;
-            blocks.push([...wrappedProblem(test, i), '', ...[...p.steps, answer].map((line) => '   ' + line), '', '']);
+            const lines = [...p.steps, answer].flatMap((line) => wrapText(line, PAGE_WIDTH - 3));
+            blocks.push([...wrappedProblem(test, i), '', ...lines.map((line) => '   ' + line), '', '']);
             continue;
         }
         const first = problemLine(test, i, true).trimEnd();

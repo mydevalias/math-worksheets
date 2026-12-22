@@ -45,6 +45,8 @@ Numbers go up by one for every new test and are never given twice, even after a 
 - **Roman numerals:** `47 = XLVII` and back.
 - **Word problems:** a random problem from a growing set, in English, Chinese, Spanish, Hindi,
   Romanian or German. Each one is printed on its own A4 page, with room to work and a line for the answer.
+- **Brain teasers:** trick questions (easy) and classic puzzles (medium and hard), one per A4 page, in the
+  same six languages.
 
 ### How the order-of-operations problems are made
 
@@ -79,6 +81,16 @@ each level has; the page loads that list and then only the problems it picks. To
 put its number in the index. The tests check that every language is there, uses the same numbers, and has a
 step for each sum.
 
+### Brain teasers
+
+The easy ones are trick questions written for this page (the candles, the snail in the well, the
+fence posts). The medium and hard ones are retold from two books by Henry Ernest Dudeney,
+[Amusements in Mathematics](https://www.gutenberg.org/ebooks/16713) (1917) and
+[The Canterbury Puzzles](https://www.gutenberg.org/ebooks/27635) (1907), both public domain and on
+Project Gutenberg. They are retold in plain words, with metric units and the local currency; puzzles that
+need a picture or old British money are left out. Each puzzle is one file in `js/puzzles/problems/`, which
+names its source, with the answer and the words in every language; `js/puzzles/index.js` lists them by level.
+
 ## Help for children
 
 `help/` explains the harder types (order of operations, equations, division with remainder, fractions,
@@ -108,5 +120,6 @@ sheet fits one A4 page, and how tests are numbered, saved and found.
 - `js/language.js`, `flags/`: the flags, and the language that was picked.
 - `js/texts/`: the words of the page in every language except English, which is in the code itself.
 - `js/word-problems/`: the word problems, one file each, and their index.
+- `js/puzzles/`: the brain teasers, one file each, and their index.
 - `js/problem-types/`: one file per problem type, listed in `index.js`;
   `expression-builder.js` builds the order-of-operations problems and equations.

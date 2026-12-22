@@ -153,4 +153,11 @@ export default {
     'so': 'deci',
     'check': 'verificare',
     'Show more': 'Arată mai multe',
+    'Brain teasers': 'Probleme de istețime',
+    'trick questions: read them carefully': 'întrebări-capcană: citește-le cu atenție',
+    'classic puzzles': 'probleme clasice',
+    'classic puzzles that take longer': 'probleme clasice care cer mai mult timp',
+    'There are # easy brain teasers. Pick # or fewer.': 'Există # probleme de istețime ușoare. Alege cel mult #.',
+    'There are # medium brain teasers. Pick # or fewer.': 'Există # probleme de istețime medii. Alege cel mult #.',
+    'There are # hard brain teasers. Pick # or fewer.': 'Există # probleme de istețime grele. Alege cel mult #.',
 };

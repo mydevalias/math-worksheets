@@ -153,4 +153,11 @@ export default {
     'so': 'also',
     'check': 'Probe',
     'Show more': 'Mehr anzeigen',
+    'Brain teasers': 'Knobelaufgaben',
+    'trick questions: read them carefully': 'Fangfragen: lies genau',
+    'classic puzzles': 'klassische Rätsel',
+    'classic puzzles that take longer': 'klassische Rätsel, die länger dauern',
+    'There are # easy brain teasers. Pick # or fewer.': 'Es gibt # leichte Knobelaufgaben. Wähle # oder weniger.',
+    'There are # medium brain teasers. Pick # or fewer.': 'Es gibt # mittlere Knobelaufgaben. Wähle # oder weniger.',
+    'There are # hard brain teasers. Pick # or fewer.': 'Es gibt # schwere Knobelaufgaben. Wähle # oder weniger.',
 };

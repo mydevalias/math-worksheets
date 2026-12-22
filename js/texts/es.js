@@ -153,4 +153,11 @@ export default {
     'so': 'así que',
     'check': 'comprobación',
     'Show more': 'Mostrar más',
+    'Brain teasers': 'Acertijos',
+    'trick questions: read them carefully': 'preguntas trampa: léelas con atención',
+    'classic puzzles': 'acertijos clásicos',
+    'classic puzzles that take longer': 'acertijos clásicos que llevan más tiempo',
+    'There are # easy brain teasers. Pick # or fewer.': 'Hay # acertijos fáciles. Elige # o menos.',
+    'There are # medium brain teasers. Pick # or fewer.': 'Hay # acertijos de nivel medio. Elige # o menos.',
+    'There are # hard brain teasers. Pick # or fewer.': 'Hay # acertijos difíciles. Elige # o menos.',
 };
