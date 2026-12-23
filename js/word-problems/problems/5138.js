@@ -22,8 +22,8 @@ export default {
         unit: 'बसें',
     },
     ro: {
-        text: '3 clase mari de elevi merg la zoo: 109, 115 și 118 elevi. Cu fiecare clasă merg 4 profesori și 2 părinți. Un autobuz are 72 de locuri. De câte autobuze au nevoie?',
-        steps: ['Toți elevii', 'Adulții pentru o clasă', 'Toți adulții', 'Toate persoanele', '72 de persoane într-un autobuz'],
+        text: 'Elevii din 3 ani de studiu merg la zoo: 109, 115 și 118 elevi. Cu fiecare an de studiu merg 4 profesori și 2 părinți. Un autobuz are 72 de locuri. De câte autobuze au nevoie?',
+        steps: ['Toți elevii', 'Adulții pentru un an de studiu', 'Toți adulții', 'Toate persoanele', '72 de persoane într-un autobuz'],
         unit: 'autobuze',
     },
     de: {

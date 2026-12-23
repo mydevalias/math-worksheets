@@ -27,8 +27,8 @@ export default {
         unit: 'plante',
     },
     de: {
-        text: 'In einem Garten stehen 5 Basilikumpflanzen. Es gibt 2 Minzpflanzen mehr als doppelt so viele wie Basilikumpflanzen. Wie viele Pflanzen sind es insgesamt?',
-        steps: ['Doppelt so viele wie Basilikum', 'Minzpflanzen', 'Minze und Basilikum zusammen'],
+        text: 'In einem Garten stehen 5 Basilikumpflanzen. Die Zahl der Minzpflanzen ist um 2 größer als das Doppelte der Basilikumpflanzen. Wie viele Pflanzen sind es insgesamt?',
+        steps: ['Das Doppelte der Basilikumpflanzen', 'Minzpflanzen', 'Minze und Basilikum zusammen'],
         unit: 'Pflanzen',
     },
 };

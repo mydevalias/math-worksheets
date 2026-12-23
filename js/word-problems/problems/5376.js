@@ -12,7 +12,7 @@ export default {
         unit: '辆玩具车',
     },
     es: {
-        text: 'Ana tiene 1 coche de juguete. Tom tiene 6 más que Ana. Leo tiene 3 veces los de Tom. ¿Cuántos coches de juguete tiene Leo?',
+        text: 'Ana tiene 1 coche de juguete. Tom tiene 6 más que Ana. Leo tiene 3 veces más que Tom. ¿Cuántos coches de juguete tiene Leo?',
         steps: ['Coches de Tom', 'Coches de Leo'],
         unit: 'coches',
     },

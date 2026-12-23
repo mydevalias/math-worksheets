@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Emma pune 300 de lei la o bancă ce îi dă în fiecare an 15% din acești bani. Nina pune 500 de lei la altă bancă ce îi dă în fiecare an 10% din acești bani. Cu câți lei primește Nina mai mult decât Emma în 2 ani?',
+        text: 'Emma pune 300 de lei la o bancă care îi dă în fiecare an 15% din acești bani. Nina pune 500 de lei la altă bancă care îi dă în fiecare an 10% din acești bani. Cu câți lei primește Nina mai mult decât Emma în 2 ani?',
         steps: ['Emma într-un an', 'Emma în 2 ani', 'Nina într-un an', 'Nina în 2 ani', 'Diferența'],
         unit: 'lei',
     },

@@ -12,7 +12,7 @@ export default {
         unit: '个椒盐卷饼',
     },
     es: {
-        text: 'Ben compra 12 pretzels. Mia compra la mitad que Ben. Ana compra 3 veces los de Mia. ¿Cuántos pretzels compra Ana?',
+        text: 'Ben compra 12 pretzels. Mia compra la mitad que Ben. Ana compra 3 veces más que Mia. ¿Cuántos pretzels compra Ana?',
         steps: ['Pretzels de Mia', 'Pretzels de Ana'],
         unit: 'pretzels',
     },

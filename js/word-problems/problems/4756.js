@@ -12,7 +12,7 @@ export default {
         unit: '块石头',
     },
     es: {
-        text: 'Nina colecciona piedras. Tiene 20 piedras blancas y la mitad de rojas. ¿Cuántas piedras tiene en total?',
+        text: 'Nina colecciona piedras. Tiene 20 piedras blancas y la mitad de piedras rojas. ¿Cuántas piedras tiene en total?',
         steps: ['Piedras rojas', 'Blancas y rojas juntas'],
         unit: 'piedras',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'पत्थर',
     },
     ro: {
-        text: 'Nina adună pietre. Are 20 de pietre albe și jumătate pe atât de roșii. Câte pietre are în total?',
+        text: 'Nina adună pietre. Are 20 de pietre albe și de două ori mai puține pietre roșii. Câte pietre are în total?',
         steps: ['Pietrele roșii', 'Albe și roșii împreună'],
         unit: 'pietre',
     },

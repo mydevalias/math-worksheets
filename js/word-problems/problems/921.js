@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Pentru o petrecere mare, Emma cumpără 10 băuturi cu câte 2 lei, 5 prăjituri cu câte 10 lei și 100 de înghețate cu câte 5 lei. Câți lei cheltuie?',
+        text: 'Pentru o petrecere mare, Emma cumpără 10 băuturi cu câte 2 lei, 5 prăjituri cu câte 10 lei și 100 de înghețate cu câte 5 lei. Câți lei cheltuiește?',
         steps: ['Banii pe băuturi', 'Banii pe prăjituri', 'Banii pe înghețate', 'Toți banii'],
         unit: 'lei',
     },

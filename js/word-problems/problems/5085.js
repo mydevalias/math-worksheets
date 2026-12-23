@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Într-o săptămână slabă, un magazin vinde de 800 de lei. Asta este jumătate din cât vinde într-o săptămână bună. Câți lei primește în 5 săptămâni bune și 3 slabe?',
+        text: 'Într-o săptămână slabă, un magazin vinde marfă de 800 de lei. Este jumătate din cât vinde într-o săptămână bună. Câți lei primește în 5 săptămâni bune și 3 slabe?',
         steps: ['O săptămână bună', '5 săptămâni bune', '3 săptămâni slabe', 'Toți banii'],
         unit: 'lei',
     },

@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Max lee 100 páginas en 3 días de cada semana. Sus libros tienen juntos 2100 páginas. ¿Cuántas semanas necesita para leerlos todos?',
-        steps: ['Páginas en una semana', '300 páginas son una semana'],
+        steps: ['Páginas en una semana', '300 páginas por semana'],
         unit: 'semanas',
     },
     hi: {
@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Max liest in jeder Woche an 3 Tagen je 100 Seiten. Seine Bücher haben zusammen 2100 Seiten. Wie viele Wochen braucht er für alle?',
-        steps: ['Seiten in einer Woche', '300 Seiten sind eine Woche'],
+        steps: ['Seiten in einer Woche', '300 Seiten pro Woche'],
         unit: 'Wochen',
     },
 };

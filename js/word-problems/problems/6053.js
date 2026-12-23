@@ -12,7 +12,7 @@ export default {
         unit: '只',
     },
     es: {
-        text: 'Una granja tiene 200 gallinas. Tiene el doble de patos que de gallinas y el número de gansos es 3 veces el de patos. ¿Cuántas aves hay en la granja?',
+        text: 'Una granja tiene 200 gallinas. Tiene el doble de patos que de gallinas y 3 veces más gansos que patos. ¿Cuántas aves hay en la granja?',
         steps: ['Patos', 'Gansos', 'Todas las aves'],
         unit: 'aves',
     },

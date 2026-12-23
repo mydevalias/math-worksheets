@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Mia tiene 5 cajas con 24 ceras cada una. En 2 cajas, 5/8 de las ceras están nuevas. En otras 2 cajas, 1/3 de las ceras están nuevas. En la última caja, todas están nuevas. ¿Cuántas ceras nuevas tiene Mia?',
-        steps: ['Ceras nuevas en una de las 2 primeras cajas', 'Ceras nuevas en esas dos cajas', 'Ceras nuevas en una de las otras 2 cajas', 'Ceras nuevas en esas dos cajas', 'Súmalas, con la caja llena'],
+        steps: ['Ceras nuevas en una de las 2 primeras cajas', 'Ceras nuevas en esas dos cajas', 'Ceras nuevas en una de las otras 2 cajas', 'Ceras nuevas en esas dos cajas', 'Súmalas junto con la caja llena'],
         unit: 'ceras',
     },
     hi: {
@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Mia hat 5 Schachteln mit je 24 Wachsstiften. In 2 Schachteln sind 5/8 der Wachsstifte noch neu. In 2 anderen Schachteln ist 1/3 der Wachsstifte noch neu. In der letzten Schachtel sind alle Wachsstifte neu. Wie viele neue Wachsstifte hat Mia?',
-        steps: ['Neue Wachsstifte in einer der ersten 2 Schachteln', 'Neue Wachsstifte in diesen beiden Schachteln', 'Neue Wachsstifte in einer der nächsten 2 Schachteln', 'Neue Wachsstifte in diesen beiden Schachteln', 'Zusammen, mit der vollen Schachtel'],
+        steps: ['Neue Wachsstifte in einer der ersten 2 Schachteln', 'Neue Wachsstifte in diesen beiden Schachteln', 'Neue Wachsstifte in einer der nächsten 2 Schachteln', 'Neue Wachsstifte in diesen beiden Schachteln', 'Alles zusammen, mit der vollen Schachtel'],
         unit: 'Wachsstifte',
     },
 };

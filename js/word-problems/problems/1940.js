@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Jumătate din banii lui Tom înseamnă 43 de lei. Îi dă 8 lei Miei și de 3 ori mai mult Evei. Câți lei îi rămân lui Tom?',
+        text: 'Jumătate din banii lui Tom sunt 43 de lei. Îi dă 8 lei Miei și de 3 ori mai mult Evei. Câți lei îi rămân lui Tom?',
         steps: ['Toți banii lui Tom', 'Banii pentru Eva', 'Banii pe care îi dă', 'Banii rămași'],
         unit: 'lei',
     },

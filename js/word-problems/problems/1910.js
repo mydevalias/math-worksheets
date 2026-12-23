@@ -12,7 +12,7 @@ export default {
         unit: '个孩子',
     },
     es: {
-        text: '40 niños corren una carrera. El 10% son muy rápidos. 3 veces esa cantidad son rápidos. De todos los demás, 1/6 son lentos. ¿Cuántos niños son lentos?',
+        text: '40 niños corren una carrera. El 10% son muy rápidos. 3 veces más son rápidos. De todos los demás, 1/6 son lentos. ¿Cuántos niños son lentos?',
         steps: ['Niños muy rápidos', 'Niños rápidos', 'Todos los demás', 'Niños lentos'],
         unit: 'niños',
     },

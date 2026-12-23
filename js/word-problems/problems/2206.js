@@ -12,7 +12,7 @@ export default {
         unit: '个苹果',
     },
     es: {
-        text: 'Ben recoge 36 manzanas. Mia recoge 3 veces esa cantidad. Mia regala la mitad de las suyas. Ben vende un tercio de las suyas. ¿Cuántas manzanas les quedan entre los dos?',
+        text: 'Ben recoge 36 manzanas. Mia recoge 3 veces más. Mia regala la mitad de las suyas. Ben vende un tercio de las suyas. ¿Cuántas manzanas les quedan entre los dos?',
         steps: ['Manzanas de Mia', 'Manzanas que le quedan a Mia', 'Manzanas que vende Ben', 'Manzanas que le quedan a Ben', 'Los dos juntos'],
         unit: 'manzanas',
     },

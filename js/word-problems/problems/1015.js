@@ -27,7 +27,7 @@ export default {
         unit: 'km',
     },
     de: {
-        text: 'Ana ist in der ersten Stunde 2 km gelaufen. In der zweiten Stunde ist sie doppelt so weit gelaufen. Wie weit ist sie in den 2 Stunden gelaufen?',
+        text: 'Ana ist in der ersten Stunde 2 km gegangen. In der zweiten Stunde ist sie doppelt so weit gegangen. Wie weit ist sie in den 2 Stunden gegangen?',
         steps: ['Die zweite Stunde', 'Beide Stunden zusammen'],
         unit: 'km',
     },

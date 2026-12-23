@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Emma primește 30 de lei. Cheltuie o treime pe o jucărie și 8 lei pe bomboane. Restul îl economisește. Câți lei economisește?',
+        text: 'Emma primește 30 de lei. Cheltuiește o treime pe o jucărie și 8 lei pe bomboane. Restul îl economisește. Câți lei economisește?',
         steps: ['Banii pe jucărie', 'Banii economisiți'],
         unit: 'lei',
     },

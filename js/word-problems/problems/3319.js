@@ -12,7 +12,7 @@ export default {
         unit: '个水果',
     },
     es: {
-        text: 'Ayer un mono del zoo comió 3 manzanas, 1 plátano y 4 naranjas. Hoy come 4 manzanas más que ayer, 10 veces los plátanos de ayer y el doble de naranjas que de manzanas come hoy. ¿Cuántas frutas come en los dos días?',
+        text: 'Ayer un mono del zoo comió 3 manzanas, 1 plátano y 4 naranjas. Hoy come 4 manzanas más que ayer, 10 veces más plátanos que ayer, y de naranjas, el doble de las manzanas que come hoy. ¿Cuántas frutas come en los dos días?',
         steps: ['Frutas de ayer', 'Manzanas de hoy', 'Plátanos de hoy', 'Naranjas de hoy', 'Frutas de hoy', 'Los dos días juntos'],
         unit: 'frutas',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'फल',
     },
     ro: {
-        text: 'Ieri, o maimuță de la zoo a mâncat 3 mere, 1 banană și 4 portocale. Azi mănâncă cu 4 mere mai mult decât ieri, de 10 ori mai multe banane decât ieri și de două ori mai multe portocale decât mere azi. Câte fructe mănâncă în cele două zile?',
+        text: 'Ieri, o maimuță de la zoo a mâncat 3 mere, 1 banană și 4 portocale. Azi mănâncă cu 4 mere mai mult decât ieri, de 10 ori mai multe banane decât ieri și de două ori mai multe portocale decât merele pe care le mănâncă azi. Câte fructe mănâncă în cele două zile?',
         steps: ['Fructele de ieri', 'Merele de azi', 'Bananele de azi', 'Portocalele de azi', 'Fructele de azi', 'Cele două zile împreună'],
         unit: 'fructe',
     },

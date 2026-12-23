@@ -12,8 +12,8 @@ export default {
         unit: '条鱼',
     },
     es: {
-        text: 'Leo pescó 2 peces. Su papá pescó 3 veces esa cantidad. ¿Cuántos peces más que Leo pescó su papá?',
-        steps: ['Peces de su papá', 'La diferencia'],
+        text: 'Leo pescó 2 peces. Su padre pescó 3 veces más. ¿Cuántos peces más que Leo pescó su padre?',
+        steps: ['Peces de su padre', 'La diferencia'],
         unit: 'peces',
     },
     hi: {
@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'Leo a prins 2 pești. Tatăl lui a prins de 3 ori mai mulți. Cu câți pești a prins tatăl mai mult decât Leo?',
-        steps: ['Peștii prinși de tată', 'Diferența'],
+        steps: ['Peștii prinși de tatăl lui', 'Diferența'],
         unit: 'pești',
     },
     de: {

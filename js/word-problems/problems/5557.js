@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Ana kauft einen Computer für 400 Euro und einen Drucker für 40 Euro. Sie hat noch 10 Euro übrig. Wie viel Geld hatte sie am Anfang?',
-        steps: ['Computer und Drucker zusammen', 'Das übrige Geld dazu'],
+        steps: ['Computer und Drucker zusammen', 'Das übrige Geld dazurechnen'],
         unit: 'Euro',
     },
 };

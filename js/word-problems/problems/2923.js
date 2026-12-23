@@ -12,7 +12,7 @@ export default {
         unit: '片叶子',
     },
     es: {
-        text: 'Nina recoge 12 hojas de menta para un té. Eso es el doble que de salvia. Recoge 5 hojas de salvia menos que de albahaca. ¿Cuántas hojas recoge en total?',
+        text: 'Nina recoge 12 hojas de menta para un té. Es el doble que las de salvia. Recoge 5 hojas de salvia menos que de albahaca. ¿Cuántas hojas recoge en total?',
         steps: ['Hojas de salvia', 'Hojas de albahaca', 'Todas las hojas'],
         unit: 'hojas',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'पत्तियाँ',
     },
     ro: {
-        text: 'Nina culege 12 frunze de mentă pentru ceai. Asta înseamnă de două ori mai multe decât cele de salvie. Culege cu 5 frunze de salvie mai puține decât de busuioc. Câte frunze culege în total?',
+        text: 'Nina culege 12 frunze de mentă pentru ceai. Sunt de două ori mai multe decât frunzele de salvie. Frunzele de salvie sunt cu 5 mai puține decât cele de busuioc. Câte frunze culege în total?',
         steps: ['Frunzele de salvie', 'Frunzele de busuioc', 'Toate frunzele'],
         unit: 'frunze',
     },

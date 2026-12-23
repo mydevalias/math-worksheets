@@ -12,7 +12,7 @@ export default {
         unit: '秒',
     },
     es: {
-        text: 'Las patatas deben estar 5 minutos en el horno. Llevan 45 segundos. ¿Cuántos segundos faltan?',
+        text: 'Las patatas fritas deben estar 5 minutos en el horno. Llevan 45 segundos. ¿Cuántos segundos faltan?',
         steps: ['Los 5 minutos en segundos', 'Segundos que faltan'],
         unit: 'segundos',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'सेकंड',
     },
     ro: {
-        text: 'Cartofii trebuie să stea 5 minute în cuptor. Stau deja de 45 de secunde. Câte secunde mai sunt?',
+        text: 'Cartofii trebuie să stea 5 minute în cuptor. Au stat deja 45 de secunde. Câte secunde mai sunt?',
         steps: ['Cele 5 minute în secunde', 'Secundele rămase'],
         unit: 'secunde',
     },

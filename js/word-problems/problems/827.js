@@ -12,7 +12,7 @@ export default {
         unit: '元',
     },
     es: {
-        text: 'En medio año Max toma 20 clases. Cada clase cuesta 50 euros. ¿Cuánto paga por 2 medios años si siempre toma 20 clases?',
+        text: 'Max toma 20 clases cada medio año. Cada clase cuesta 50 euros. ¿Cuánto paga en un año entero, es decir, en 2 medios años?',
         steps: ['Precio de medio año', 'Precio de 2 medios años'],
         unit: 'euros',
     },
@@ -22,12 +22,12 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Într-o jumătate de an Max ia 20 de lecții. O lecție costă 50 de lei. Câți lei plătește pentru 2 jumătăți de an dacă ia mereu 20 de lecții?',
+        text: 'Max ia 20 de lecții în fiecare jumătate de an. O lecție costă 50 de lei. Câți lei plătește într-un an întreg, adică în 2 jumătăți de an?',
         steps: ['Prețul pentru o jumătate de an', 'Prețul pentru 2 jumătăți'],
         unit: 'lei',
     },
     de: {
-        text: 'In einem halben Jahr nimmt Max 20 Stunden Unterricht. Jede Stunde kostet 50 Euro. Wie viel bezahlt er für 2 halbe Jahre, wenn er immer 20 Stunden nimmt?',
+        text: 'Max nimmt jedes halbe Jahr 20 Stunden Unterricht. Jede Stunde kostet 50 Euro. Wie viel bezahlt er in einem ganzen Jahr, also in 2 halben Jahren?',
         steps: ['Preis für ein halbes Jahr', 'Preis für 2 halbe Jahre'],
         unit: 'Euro',
     },

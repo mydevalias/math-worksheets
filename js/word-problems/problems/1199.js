@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Tom are 200 de lei și cheltuie 4/5 din ei. Câți lei îi rămân?',
+        text: 'Tom are 200 de lei și cheltuiește 4/5 din ei. Câți lei îi rămân?',
         steps: ['Banii cheltuiți', 'Banii rămași'],
         unit: 'lei',
     },

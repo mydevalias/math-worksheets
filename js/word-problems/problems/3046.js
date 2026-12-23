@@ -12,9 +12,9 @@ export default {
         unit: '张票',
     },
     es: {
-        text: 'Un colegio tiene 30 rollos de 100 boletos cada uno. La primera clase compra el 30% de los boletos. La segunda compra el 50% del resto. La tercera compra 100 boletos. ¿Cuántos boletos quedan?',
-        steps: ['Todos los boletos', 'Boletos de la primera clase', 'Boletos que quedan entonces', 'Boletos de la segunda clase', 'Boletos que quedan al final'],
-        unit: 'boletos',
+        text: 'Un colegio tiene 30 rollos de 100 papeletas cada uno. La primera clase compra el 30% de las papeletas. La segunda compra el 50% del resto. La tercera compra 100 papeletas. ¿Cuántas papeletas quedan?',
+        steps: ['Todas las papeletas', 'Papeletas de la primera clase', 'Papeletas que quedan entonces', 'Papeletas de la segunda clase', 'Papeletas que quedan al final'],
+        unit: 'papeletas',
     },
     hi: {
         text: 'एक स्कूल के पास 100-100 टिकटों के 30 बंडल हैं। पहली कक्षा 30% टिकट खरीदती है। दूसरी कक्षा बाकी का 50% खरीदती है। तीसरी कक्षा 100 टिकट खरीदती है। कितने टिकट बचे?',

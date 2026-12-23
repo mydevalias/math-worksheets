@@ -12,7 +12,7 @@ export default {
         unit: '颗糖',
     },
     es: {
-        text: 'Ana tiene 40 caramelos y Leo tiene 60. Cada uno compra 4 veces los caramelos que ya tiene. Luego los juntan todos y se los reparten por igual. ¿Cuántos recibe cada uno?',
+        text: 'Ana tiene 40 caramelos y Leo tiene 60. Cada uno compra 4 veces más caramelos de los que ya tiene. Luego los juntan todos y se los reparten por igual. ¿Cuántos recibe cada uno?',
         steps: ['Caramelos que compra Ana', 'Todos los de Ana', 'Caramelos que compra Leo', 'Todos los de Leo', 'Los dos juntos', 'Repartidos entre dos'],
         unit: 'caramelos',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'टॉफ़ियाँ',
     },
     ro: {
-        text: 'Ana are 40 de bomboane, iar Leo are 60. Fiecare cumpără de 4 ori câte bomboane are deja. Apoi pun toate bomboanele la un loc și le împart egal. Câte bomboane primește fiecare?',
+        text: 'Ana are 40 de bomboane, iar Leo are 60. Fiecare cumpără de 4 ori mai multe bomboane decât are deja. Apoi pun toate bomboanele la un loc și le împart egal. Câte bomboane primește fiecare?',
         steps: ['Bomboanele cumpărate de Ana', 'Toate bomboanele Anei', 'Bomboanele cumpărate de Leo', 'Toate bomboanele lui Leo', 'Amândoi împreună', 'Împărțite la doi'],
         unit: 'bomboane',
     },

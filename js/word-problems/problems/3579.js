@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Eva tiene 18 pegatinas más que Nina. Juntas tienen 48 pegatinas. ¿Cuántas pegatinas tiene Nina?',
-        steps: ['Sin las que sobran, las dos tienen lo mismo', 'Nina tiene la mitad'],
+        steps: ['Sin las que Eva tiene de más, las dos tendrían lo mismo', 'Nina tiene la mitad'],
         unit: 'pegatinas',
     },
     hi: {
@@ -23,12 +23,12 @@ export default {
     },
     ro: {
         text: 'Eva are cu 18 abțibilduri mai mult decât Nina. Împreună au 48 de abțibilduri. Câte abțibilduri are Nina?',
-        steps: ['Fără cele în plus, amândouă au la fel', 'Nina are jumătate din ele'],
+        steps: ['Fără cele pe care Eva le are în plus, amândouă ar avea la fel', 'Nina are jumătate din ele'],
         unit: 'abțibilduri',
     },
     de: {
         text: 'Eva hat 18 Sticker mehr als Nina. Zusammen haben sie 48 Sticker. Wie viele Sticker hat Nina?',
-        steps: ['Ohne die zusätzlichen haben beide gleich viele', 'Nina hat die Hälfte davon'],
+        steps: ['Ohne Evas zusätzliche Sticker hätten beide gleich viele', 'Nina hat die Hälfte davon'],
         unit: 'Sticker',
     },
 };

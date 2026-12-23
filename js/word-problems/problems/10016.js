@@ -22,8 +22,8 @@ export default {
         unit: 'बच्चे',
     },
     ro: {
-        text: 'Într-o clasă sunt 40 de elevi. 24 joacă fotbal, 19 înoată, iar 5 nu fac niciuna. Unii le fac pe amândouă. Câți elevi joacă fotbal, dar nu înoată?',
-        steps: ['Elevii care fac cel puțin un sport', 'Cele două grupe adunate', 'Elevii care le fac pe amândouă', 'Elevii care joacă doar fotbal'],
+        text: 'Într-o clasă sunt 40 de elevi. 24 joacă fotbal, 19 înoată, iar 5 nu fac niciunul dintre aceste sporturi. Unii le fac pe amândouă. Câți elevi joacă fotbal, dar nu înoată?',
+        steps: ['Elevii care fac cel puțin un sport', 'Cele două grupuri adunate', 'Elevii care le fac pe amândouă', 'Elevii care joacă doar fotbal'],
         unit: 'elevi',
     },
     de: {

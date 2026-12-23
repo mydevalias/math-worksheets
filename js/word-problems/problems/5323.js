@@ -12,7 +12,7 @@ export default {
         unit: '条鱼',
     },
     es: {
-        text: 'Sam tiene 7 peces. Leo tiene 8 veces los peces de Sam. Max tiene 4 veces los de Leo. ¿Cuántos peces tiene Max?',
+        text: 'Sam tiene 7 peces. Leo tiene 8 veces más peces que Sam. Max tiene 4 veces más peces que Leo. ¿Cuántos peces tiene Max?',
         steps: ['Peces de Leo', 'Peces de Max'],
         unit: 'peces',
     },

@@ -12,9 +12,9 @@ export default {
         unit: '张票',
     },
     es: {
-        text: 'En el parque, la noria cuesta 2 boletos, el tren cuesta 5 boletos y el tobogán cuesta 1 boleto. Mia quiere subir 2 veces a la noria, 3 veces al tren y 7 veces al tobogán. Tiene 20 boletos. ¿Cuántos boletos más necesita?',
-        steps: ['Boletos para la noria', 'Boletos para el tren', 'Boletos para el tobogán', 'Todos los boletos', 'Boletos que faltan'],
-        unit: 'boletos',
+        text: 'En el parque de atracciones, la noria cuesta 2 fichas, el tren cuesta 5 fichas y el tobogán cuesta 1 ficha. Mia quiere subir 2 veces a la noria, 3 veces al tren y 7 veces al tobogán. Tiene 20 fichas. ¿Cuántas fichas más necesita?',
+        steps: ['Fichas para la noria', 'Fichas para el tren', 'Fichas para el tobogán', 'Todas las fichas', 'Fichas que faltan'],
+        unit: 'fichas',
     },
     hi: {
         text: 'मेले में बड़े झूले के 2 टिकट, रेलगाड़ी के 5 टिकट और फिसलपट्टी का 1 टिकट लगता है। मिया 2 बार झूले पर, 3 बार रेलगाड़ी पर और 7 बार फिसलपट्टी पर जाना चाहती है। उसके पास 20 टिकट हैं। उसे और कितने टिकट चाहिए?',

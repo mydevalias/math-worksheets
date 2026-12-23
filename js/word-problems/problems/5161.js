@@ -12,8 +12,8 @@ export default {
         unit: '只',
     },
     es: {
-        text: 'Mia compra 20 patos y 10 gansos. Ben compra 3 veces los patos y 4 veces los gansos de Mia. ¿Cuántas aves más que Mia compra Ben?',
-        steps: ['Patos de Ben', 'Diferencia de patos', 'Gansos de Ben', 'Diferencia de gansos', 'Las dos juntas'],
+        text: 'Mia compra 20 patos y 10 gansos. Ben compra 3 veces más patos y 4 veces más gansos que Mia. ¿Cuántas aves más que Mia compra Ben?',
+        steps: ['Patos de Ben', 'Diferencia de patos', 'Gansos de Ben', 'Diferencia de gansos', 'Las dos diferencias juntas'],
         unit: 'aves',
     },
     hi: {

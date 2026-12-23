@@ -22,7 +22,7 @@ export default {
         unit: '%',
     },
     ro: {
-        text: 'O școală are 1000 de elevi. La fiecare 3 băieți sunt 2 fete. La două treimi din băieți și la o cincime din fete le place baschetul. La ce procent din toți elevii nu le place baschetul?',
+        text: 'O școală are 1000 de elevi. La fiecare 3 băieți sunt 2 fete. La două treimi din băieți și la o cincime din fete le place baschetul. Ce procent din toți elevii sunt cei cărora nu le place baschetul?',
         steps: ['Băieții și fetele, în părți egale', 'Elevii dintr-o parte', 'Băieții', 'Fetele', 'Băieții cărora le place', 'Fetele cărora le place', 'Toți cei cărora le place', 'Toți cei cărora nu le place', 'Ca procent din 1000'],
         unit: '%',
     },

@@ -12,7 +12,7 @@ export default {
         unit: '颗糖',
     },
     es: {
-        text: 'Emma compra 6 caramelos. Nina compra el doble que Emma. Eso es 3 veces lo que compra Ben. ¿Cuántos caramelos compra Ben?',
+        text: 'Emma compra 6 caramelos. Nina compra el doble que Emma. Son 3 veces más de lo que compra Ben. ¿Cuántos caramelos compra Ben?',
         steps: ['Caramelos de Nina', 'Caramelos de Ben'],
         unit: 'caramelos',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'टॉफ़ियाँ',
     },
     ro: {
-        text: 'Emma cumpără 6 bomboane. Nina cumpără de două ori mai multe decât Emma. Asta înseamnă de 3 ori mai multe decât cumpără Ben. Câte bomboane cumpără Ben?',
+        text: 'Emma cumpără 6 bomboane. Nina cumpără de două ori mai multe decât Emma. Sunt de 3 ori mai multe decât cumpără Ben. Câte bomboane cumpără Ben?',
         steps: ['Bomboanele Ninei', 'Bomboanele lui Ben'],
         unit: 'bomboane',
     },

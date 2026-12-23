@@ -22,7 +22,7 @@ export default {
         unit: 'मछलियाँ',
     },
     ro: {
-        text: 'Un acvariu are 28 de pisici de mare și de două ori mai mulți rechini. Câți sunt în total?',
+        text: 'Un acvariu are 28 de pisici de mare și de două ori mai mulți rechini. Câte pisici de mare și rechini sunt în total?',
         steps: ['Rechinii', 'Pisicile de mare și rechinii împreună'],
         unit: 'pești',
     },

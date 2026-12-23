@@ -22,7 +22,7 @@ export default {
         unit: 'सेब',
     },
     ro: {
-        text: 'O ladă are 56 de fructe. Un sfert sunt portocale. Piersicile sunt jumătate din câte portocale sunt, iar merele sunt de 5 ori mai multe decât piersicile. Câte mere sunt?',
+        text: 'O ladă are 56 de fructe. Un sfert sunt portocale. Piersicile sunt de două ori mai puține decât portocalele, iar merele sunt de 5 ori mai multe decât piersicile. Câte mere sunt?',
         steps: ['Portocalele', 'Piersicile', 'Merele'],
         unit: 'mere',
     },

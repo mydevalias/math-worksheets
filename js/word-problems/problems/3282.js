@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Un perro come 1 taza de comida por la mañana y 1 por la noche. Una bolsa tiene 32 tazas. ¿Cuántos días dura la bolsa?',
-        steps: ['Tazas en un día', '2 tazas son un día'],
+        steps: ['Tazas en un día', '2 tazas al día'],
         unit: 'días',
     },
     hi: {
@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Ein Hund frisst morgens 1 Becher Futter und abends 1 Becher. Ein Sack hat 32 Becher Futter. Wie viele Tage reicht der Sack?',
-        steps: ['Becher an einem Tag', '2 Becher sind ein Tag'],
+        steps: ['Becher an einem Tag', '2 Becher pro Tag'],
         unit: 'Tage',
     },
 };

@@ -12,7 +12,7 @@ export default {
         unit: '公斤',
     },
     es: {
-        text: 'Una tienda vende 50 kilogramos de pescado esta semana. La semana siguiente vende 3 veces eso. ¿Cuántos kilogramos vende en las dos semanas?',
+        text: 'Una tienda vende 50 kilogramos de pescado esta semana. La semana siguiente vende 3 veces más. ¿Cuántos kilogramos vende en las dos semanas?',
         steps: ['Pescado de la semana siguiente', 'Las dos semanas juntas'],
         unit: 'kilogramos',
     },

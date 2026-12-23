@@ -22,9 +22,9 @@ export default {
         unit: 'मशीनें',
     },
     ro: {
-        text: '2 mașini fac 10 telefoane pe minut. De câte mașini este nevoie ca să se facă 50 de telefoane pe minut?',
-        steps: ['Telefoanele făcute de o mașină', 'Mașinile pentru 50 de telefoane'],
-        unit: 'mașini',
+        text: '2 utilaje fac 10 telefoane pe minut. De câte utilaje este nevoie ca să se facă 50 de telefoane pe minut?',
+        steps: ['Telefoanele făcute de un utilaj', 'Utilajele pentru 50 de telefoane'],
+        unit: 'utilaje',
     },
     de: {
         text: '2 Maschinen bauen 10 Telefone pro Minute. Wie viele Maschinen braucht man für 50 Telefone pro Minute?',

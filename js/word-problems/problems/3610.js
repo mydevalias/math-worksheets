@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Un autobús escolar tiene 10 filas de 4 asientos. El colegio tiene 6 autobuses. ¿Cuántos alumnos pueden sentarse en todos los autobuses?',
-        steps: ['Asientos en un autobús', 'Asientos en todos'],
+        steps: ['Asientos en un autobús', 'Asientos en todos los autobuses'],
         unit: 'alumnos',
     },
     hi: {
@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'Un autobuz școlar are 10 rânduri cu câte 4 locuri. Școala are 6 autobuze. Câți elevi pot sta în toate autobuzele?',
-        steps: ['Locurile dintr-un autobuz', 'Locurile din toate'],
+        steps: ['Locurile dintr-un autobuz', 'Locurile din toate autobuzele'],
         unit: 'elevi',
     },
     de: {

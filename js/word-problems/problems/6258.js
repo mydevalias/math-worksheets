@@ -12,7 +12,7 @@ export default {
         unit: '袋咖啡豆',
     },
     es: {
-        text: 'Una cafetería usa 3 bolsas de café cada mañana. Por la tarde usa 3 veces lo de la mañana. Por la noche usa el doble que por la mañana. ¿Cuántas bolsas usa en 7 días?',
+        text: 'Una cafetería usa 3 bolsas de café cada mañana. Por la tarde usa el triple que por la mañana. Por la noche usa el doble que por la mañana. ¿Cuántas bolsas usa en 7 días?',
         steps: ['Bolsas por la tarde', 'Bolsas por la noche', 'Bolsas en un día', 'Bolsas en 7 días'],
         unit: 'bolsas',
     },

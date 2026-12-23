@@ -12,7 +12,7 @@ export default {
         unit: '个演员',
     },
     es: {
-        text: 'En un espectáculo, 5 actores actúan 15 minutos. Luego vienen 5 actores nuevos, y así todo el tiempo. ¿Cuántos actores actúan en 60 minutos?',
+        text: 'En un espectáculo, 5 actores actúan 15 minutos. Luego vienen 5 actores nuevos, y así sucesivamente. ¿Cuántos actores actúan en 60 minutos?',
         steps: ['Grupos en 60 minutos', 'Todos los actores'],
         unit: 'actores',
     },

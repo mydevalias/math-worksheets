@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Un museo vende 40 entradas por 146 euros en total. La entrada de niño cuesta 2 euros y la de adulto 5 euros. ¿Cuánto dinero viene de las entradas de adulto?',
-        steps: ['Dinero si todas fueran de niño', 'Dinero que falta', 'Precio de más de una de adulto', 'Entradas de adulto', 'Dinero de las entradas de adulto'],
+        steps: ['Dinero si todas fueran de niño', 'Dinero que falta', 'Lo que cuesta de más una entrada de adulto', 'Entradas de adulto', 'Dinero de las entradas de adulto'],
         unit: 'euros',
     },
     hi: {

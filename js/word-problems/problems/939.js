@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'La fotbal, o victorie aduce 3 puncte, iar un egal aduce 1 punct. Echipa albastră are 1 victorie și 3 egaluri. Echipa roșie are 2 victorii și 2 egaluri. Cu câte puncte are mai mult echipa roșie?',
-        steps: ['Albastru: punctele din victorie', 'Albastru: punctele din egaluri', 'Toate punctele albaștrilor', 'Roșu: punctele din victorii', 'Roșu: punctele din egaluri', 'Toate punctele roșilor', 'Diferența'],
+        steps: ['Echipa albastră: punctele din victorie', 'Echipa albastră: punctele din egaluri', 'Toate punctele echipei albastre', 'Echipa roșie: punctele din victorii', 'Echipa roșie: punctele din egaluri', 'Toate punctele echipei roșii', 'Diferența'],
         unit: 'puncte',
     },
     de: {

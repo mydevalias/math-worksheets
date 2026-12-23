@@ -27,7 +27,7 @@ export default {
         unit: 'elevi',
     },
     de: {
-        text: 'Es gibt 81 Schüler. Zwei Drittel davon tragen ein gestreiftes Hemd, die anderen ein einfarbiges Hemd. Die Zahl der Schüler mit kurzer Hose ist um 19 größer als die Zahl mit einfarbigem Hemd. Wie viele Schüler tragen mehr gestreifte Hemden als kurze Hosen?',
+        text: 'Es gibt 81 Schüler. Zwei Drittel davon tragen ein gestreiftes Hemd, die anderen ein einfarbiges Hemd. Die Zahl der Schüler mit kurzer Hose ist um 19 größer als die Zahl mit einfarbigem Hemd. Wie viele Schüler mehr tragen ein gestreiftes Hemd als eine kurze Hose?',
         steps: ['Ein Drittel: einfarbige Hemden', 'Zwei Drittel: gestreifte Hemden', 'Schüler mit kurzer Hose', 'Der Unterschied'],
         unit: 'Schüler',
     },

@@ -12,7 +12,7 @@ export default {
         unit: '天',
     },
     es: {
-        text: '6 obreros pueden construir un muro en 15 días. Después de 5 días, 2 obreros se van. Todos trabajan igual de rápido. ¿Cuántos días dura todo el muro?',
+        text: '6 obreros pueden construir un muro en 15 días. Después de 5 días, 2 obreros se van. Todos trabajan igual de rápido. ¿En cuántos días está terminado todo el muro?',
         steps: ['Días de trabajo para un solo obrero', 'Trabajo hecho en los primeros 5 días', 'Trabajo que queda', 'Obreros que se quedan', 'Días para el resto', 'Días para todo el muro'],
         unit: 'días',
     },
@@ -22,12 +22,12 @@ export default {
         unit: 'दिन',
     },
     ro: {
-        text: '6 muncitori pot construi un zid în 15 zile. După 5 zile, 2 muncitori pleacă. Toți lucrează la fel de repede. Câte zile durează tot zidul?',
+        text: '6 muncitori pot construi un zid în 15 zile. După 5 zile, 2 muncitori pleacă. Toți lucrează la fel de repede. În câte zile este gata tot zidul?',
         steps: ['Zilele pentru un singur muncitor', 'Munca din primele 5 zile', 'Munca rămasă', 'Muncitorii care rămân', 'Zilele pentru rest', 'Zilele pentru tot zidul'],
         unit: 'zile',
     },
     de: {
-        text: '6 Arbeiter können eine Mauer in 15 Tagen bauen. Nach 5 Tagen gehen 2 Arbeiter weg. Alle arbeiten gleich schnell. Wie viele Tage dauert die ganze Mauer?',
+        text: '6 Arbeiter können eine Mauer in 15 Tagen bauen. Nach 5 Tagen gehen 2 Arbeiter weg. Alle arbeiten gleich schnell. Nach wie vielen Tagen ist die ganze Mauer fertig?',
         steps: ['Arbeitstage für einen Arbeiter allein', 'Arbeit in den ersten 5 Tagen', 'Arbeit, die übrig ist', 'Arbeiter, die bleiben', 'Tage für den Rest', 'Tage für die ganze Mauer'],
         unit: 'Tage',
     },

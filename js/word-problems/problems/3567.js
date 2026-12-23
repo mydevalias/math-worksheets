@@ -12,7 +12,7 @@ export default {
         unit: '个学生',
     },
     es: {
-        text: '60 alumnos van de excursión. 10 compran la comida. 3 veces esa cantidad la traen de casa. Los demás no comen. ¿Cuántos alumnos no comen?',
+        text: '60 alumnos van de excursión. 10 compran la comida. 3 veces más la traen de casa. Los demás no comen. ¿Cuántos alumnos no comen?',
         steps: ['Alumnos que traen comida', 'Alumnos que comen', 'Alumnos que no comen'],
         unit: 'alumnos',
     },

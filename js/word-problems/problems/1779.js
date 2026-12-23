@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Nina bezahlt 53 Euro für Mehl, Zucker und Eier. Sie backt 25 Krapfen und verkauft jeden für 3 Euro. Wie viel mehr bekommt sie, als sie bezahlt hat?',
-        steps: ['Geld für die Krapfen', 'Geld, das sie gewinnt'],
+        steps: ['Geld für die Krapfen', 'Ihr Gewinn'],
         unit: 'Euro',
     },
 };

@@ -12,7 +12,7 @@ export default {
         unit: '岁',
     },
     es: {
-        text: 'Una madre tiene 4 veces la edad de su hijo. Dentro de 20 años tendrá solo el doble de la edad de él. ¿Cuántos años tiene la madre ahora?',
+        text: 'Una madre tiene 4 veces la edad de su hijo. Dentro de 20 años tendrá solo el doble de la edad que él tenga entonces. ¿Cuántos años tiene la madre ahora?',
         steps: ['El doble de los 20 años del hijo', 'Sin los 20 años de la madre', '4 veces su edad menos 2 veces su edad', 'Edad del hijo ahora', 'Edad de la madre ahora'],
         unit: 'años',
     },
@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'O mamă are de 4 ori vârsta fiului ei. Peste 20 de ani va avea doar de două ori vârsta lui de atunci. Câți ani are mama acum?',
-        steps: ['Dublul celor 20 de ani ai fiului', 'Fără cei 20 de ani ai mamei', 'De 4 ori vârsta lui minus de 2 ori', 'Vârsta fiului acum', 'Vârsta mamei acum'],
+        steps: ['Dublul celor 20 de ani ai fiului', 'Fără cei 20 de ani ai mamei', 'De 4 ori vârsta lui minus de 2 ori vârsta lui', 'Vârsta fiului acum', 'Vârsta mamei acum'],
         unit: 'ani',
     },
     de: {

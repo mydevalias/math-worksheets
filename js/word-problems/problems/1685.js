@@ -12,7 +12,7 @@ export default {
         unit: '个玩具',
     },
     es: {
-        text: 'Una tienda vende 100 juguetes en 4 semanas. En la semana 1 vende 15. En la semana 2 vende 3 veces esa cantidad. En las semanas 3 y 4 vende lo mismo cada semana. ¿Cuántos juguetes vende en la semana 4?',
+        text: 'Una tienda vende 100 juguetes en 4 semanas. En la semana 1 vende 15. En la semana 2 vende el triple. En las semanas 3 y 4 vende lo mismo cada semana. ¿Cuántos juguetes vende en la semana 4?',
         steps: ['Juguetes de la semana 2', 'Semanas 1 y 2 juntas', 'Juguetes de las semanas 3 y 4', 'La mitad de esos en la semana 4'],
         unit: 'juguetes',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'खिलौने',
     },
     ro: {
-        text: 'Un magazin vinde 100 de jucării în 4 săptămâni. În săptămâna 1 vinde 15 jucării. În săptămâna 2 vinde de 3 ori mai multe. În săptămânile 3 și 4 vinde la fel de multe. Câte jucării vinde în săptămâna 4?',
+        text: 'Un magazin vinde 100 de jucării în 4 săptămâni. În săptămâna 1 vinde 15 jucării. În săptămâna 2 vinde de 3 ori mai multe. În săptămânile 3 și 4 vinde același număr de jucării în fiecare săptămână. Câte jucării vinde în săptămâna 4?',
         steps: ['Jucăriile din săptămâna 2', 'Săptămânile 1 și 2 împreună', 'Jucăriile din săptămânile 3 și 4', 'Jumătate din ele în săptămâna 4'],
         unit: 'jucării',
     },

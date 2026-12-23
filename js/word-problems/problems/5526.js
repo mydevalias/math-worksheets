@@ -27,7 +27,7 @@ export default {
         unit: 'mere',
     },
     de: {
-        text: 'Emma hatte 20 Äpfel. Sie gab 4 einer Freundin und kaufte dann 6 dazu. Wie viele Äpfel hat sie jetzt?',
+        text: 'Emma hatte 20 Äpfel. Sie gab einer Freundin 4 davon und kaufte dann 6 dazu. Wie viele Äpfel hat sie jetzt?',
         steps: ['Nachdem sie 4 verschenkt hat', 'Nachdem sie 6 gekauft hat'],
         unit: 'Äpfel',
     },

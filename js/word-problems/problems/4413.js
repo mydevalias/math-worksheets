@@ -12,7 +12,7 @@ export default {
         unit: '片',
     },
     es: {
-        text: '3 amigos se reparten por igual un puzle de 300 piezas. Ben ha puesto 25 de las suyas. Leo ha puesto el doble que Ben. Max ha puesto 3 veces las de Ben. Nadie ha puesto más de las que recibió. ¿Cuántas piezas de todo el puzle faltan por poner?',
+        text: '3 amigos se reparten por igual un puzle de 300 piezas. Ben ha puesto 25 de las suyas. Leo ha puesto el doble que Ben. Max ha puesto el triple que Ben. Nadie ha puesto más de las que recibió. ¿Cuántas piezas de todo el puzle faltan por poner?',
         steps: ['Piezas de cada amigo', 'Piezas que ha puesto Leo', 'Piezas que ha puesto Max', 'Todas las piezas puestas', 'Piezas que faltan'],
         unit: 'piezas',
     },

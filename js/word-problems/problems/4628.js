@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Eva vrea să cumpere cadouri. Împrumută 20 de lei de la fratele ei, 40 de lei de la tata și 30 de lei de la mama. Bunica îi dă 70 de lei, iar ea are 100 de lei. Cheltuie 3/4 din toți banii. Câți lei îi rămân?',
+        text: 'Eva vrea să cumpere cadouri. Împrumută 20 de lei de la fratele ei, 40 de lei de la tata și 30 de lei de la mama. Bunica îi dă 70 de lei, iar ea are 100 de lei. Cheltuiește 3/4 din toți banii. Câți lei îi rămân?',
         steps: ['Banii împrumutați', 'Toți banii', 'Banii cheltuiți', 'Banii rămași'],
         unit: 'lei',
     },

@@ -22,8 +22,8 @@ export default {
         unit: 'मोती',
     },
     ro: {
-        text: 'Emma face un lanț. La fiecare 3 mărgele roșii pune 2 albastre. Folosește 30 de mărgele roșii. Câte mărgele albastre folosește?',
-        steps: ['Grupele de 3 roșii', '2 albastre la fiecare grupă'],
+        text: 'Emma face un colier. La fiecare 3 mărgele roșii pune 2 albastre. Folosește 30 de mărgele roșii. Câte mărgele albastre folosește?',
+        steps: ['Grupurile de câte 3 roșii', '2 albastre la fiecare grup'],
         unit: 'mărgele',
     },
     de: {

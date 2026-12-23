@@ -12,8 +12,8 @@ export default {
         unit: '元',
     },
     es: {
-        text: '4 amigos van en coche a un lago que está a 450 kilómetros y vuelven a casa. El coche gasta 6 litros de gasolina cada 100 kilómetros y un litro cuesta 2 euros. La carretera cuesta 28 euros más por todo el viaje. Lo reparten todo por igual. ¿Cuánto paga cada uno?',
-        steps: ['Kilómetros de ida y vuelta', 'Cuántas veces 100 kilómetros', 'Litros de gasolina', 'Dinero de la gasolina', 'Gasolina y carretera juntas', 'Repartido entre 4'],
+        text: '4 amigos van en coche a un lago que está a 450 kilómetros y vuelven a casa. El coche gasta 6 litros de gasolina cada 100 kilómetros y un litro cuesta 2 euros. Los peajes cuestan además 28 euros por todo el viaje. Lo reparten todo por igual. ¿Cuánto paga cada uno?',
+        steps: ['Kilómetros de ida y vuelta', 'Cuántas veces 100 kilómetros', 'Litros de gasolina', 'Dinero de la gasolina', 'Gasolina y peajes juntos', 'Repartido entre 4'],
         unit: 'euros',
     },
     hi: {
@@ -22,13 +22,13 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: '4 prieteni merg cu mașina la un lac aflat la 450 de kilometri și se întorc acasă. Mașina consumă 6 litri de benzină la 100 de kilometri, iar un litru costă 2 lei. Drumul mai costă 28 de lei pentru toată călătoria. Împart totul în mod egal. Cât plătește fiecare?',
-        steps: ['Kilometrii dus-întors', 'De câte ori 100 de kilometri', 'Litrii de benzină', 'Banii pentru benzină', 'Benzina și drumul împreună', 'Împărțit la 4'],
+        text: '4 prieteni merg cu mașina la un lac aflat la 450 de kilometri și se întorc acasă. Mașina consumă 6 litri de benzină la 100 de kilometri, iar un litru costă 2 lei. Taxele de drum mai costă 28 de lei pentru toată călătoria. Împart totul în mod egal. Cât plătește fiecare?',
+        steps: ['Kilometrii dus-întors', 'De câte ori 100 de kilometri', 'Litrii de benzină', 'Banii pentru benzină', 'Benzina și taxele împreună', 'Împărțit la 4'],
         unit: 'lei',
     },
     de: {
-        text: '4 Freunde fahren mit dem Auto zu einem 450 Kilometer entfernten See und wieder nach Hause. Das Auto braucht 6 Liter Benzin für 100 Kilometer, und ein Liter kostet 2 Euro. Die Straße kostet für die ganze Fahrt noch 28 Euro. Sie teilen alles gerecht. Wie viel bezahlt jeder?',
-        steps: ['Kilometer hin und zurück', 'Wie oft 100 Kilometer', 'Liter Benzin', 'Geld für Benzin', 'Benzin und Straße zusammen', 'Durch 4 geteilt'],
+        text: '4 Freunde fahren mit dem Auto zu einem 450 Kilometer entfernten See und wieder nach Hause. Das Auto braucht 6 Liter Benzin für 100 Kilometer, und ein Liter kostet 2 Euro. Die Maut kostet für die ganze Fahrt noch 28 Euro. Sie teilen alles gerecht. Wie viel bezahlt jeder?',
+        steps: ['Kilometer hin und zurück', 'Wie oft 100 Kilometer', 'Liter Benzin', 'Geld für Benzin', 'Benzin und Maut zusammen', 'Durch 4 geteilt'],
         unit: 'Euro',
     },
 };

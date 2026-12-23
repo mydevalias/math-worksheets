@@ -12,7 +12,7 @@ export default {
         unit: '元',
     },
     es: {
-        text: 'Ana recoge 16 fresas. Ben recoge 20 más que Ana. Eso es el doble de las que recoge Mia. Con todas hacen mermelada. Un bote necesita 7 fresas y cuesta 4 euros. ¿Cuánto dinero reciben por todos los botes?',
+        text: 'Ana recoge 16 fresas. Ben recoge 20 más que Ana. Eso es el doble de las que recoge Mia. Con todas hacen mermelada. Para un bote hacen falta 7 fresas, y cada bote cuesta 4 euros. ¿Cuánto dinero reciben por todos los botes?',
         steps: ['Fresas que recoge Ben', 'Mia recoge la mitad', 'Todas las fresas', 'Botes de mermelada', 'Dinero por los botes'],
         unit: 'euros',
     },
@@ -22,12 +22,12 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Ana culege 16 căpșuni. Ben culege cu 20 mai multe decât Ana. Asta înseamnă de două ori mai multe decât culege Mia. Din toate fac gem. Pentru un borcan trebuie 7 căpșuni, iar borcanul costă 4 lei. Câți lei primesc pe toate borcanele?',
+        text: 'Ana culege 16 căpșuni. Ben culege cu 20 mai multe decât Ana. Sunt de două ori mai multe decât culege Mia. Din toate fac gem. Pentru un borcan sunt necesare 7 căpșuni, iar un borcan costă 4 lei. Câți lei primesc pe toate borcanele?',
         steps: ['Căpșunile culese de Ben', 'Mia culege jumătate din ele', 'Toate căpșunile', 'Borcanele de gem', 'Banii pe borcane'],
         unit: 'lei',
     },
     de: {
-        text: 'Ana pflückt 16 Erdbeeren. Ben pflückt 20 mehr als Ana. Das sind doppelt so viele, wie Mia pflückt. Aus allen kochen sie Marmelade. Ein Glas braucht 7 Erdbeeren und kostet 4 Euro. Wie viel Geld bekommen sie für alle Gläser?',
+        text: 'Ana pflückt 16 Erdbeeren. Ben pflückt 20 mehr als Ana. Das sind doppelt so viele, wie Mia pflückt. Aus allen kochen sie Marmelade. Für ein Glas braucht man 7 Erdbeeren, und ein Glas kostet 4 Euro. Wie viel Geld bekommen sie für alle Gläser?',
         steps: ['Erdbeeren von Ben', 'Mia pflückt die Hälfte davon', 'Alle Erdbeeren', 'Gläser Marmelade', 'Geld für die Gläser'],
         unit: 'Euro',
     },

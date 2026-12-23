@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Tom vinde coliere la un târg, câte 25 pe zi, timp de 2 zile. Vinde un colier cu 40 de lei. Ca să facă unul, cheltuie 30 de lei. Trebuie să dea târgului 10% din banii primiți. Câți lei câștigă?',
+        text: 'Tom vinde coliere la un târg, câte 25 pe zi, timp de 2 zile. Vinde un colier cu 40 de lei. Ca să facă unul, cheltuiește 30 de lei. Trebuie să dea târgului 10% din banii primiți. Câți lei câștigă?',
         steps: ['Toate colierele', 'Banii primiți', 'Banii pentru târg', 'Banii ca să le facă', 'Banii câștigați'],
         unit: 'lei',
     },

@@ -12,7 +12,7 @@ export default {
         unit: '元',
     },
     es: {
-        text: 'Eva gana 150 euros en julio. En agosto gana 3 veces lo de julio. En septiembre gana el doble que en agosto. ¿Cuánto gana en esos tres meses?',
+        text: 'Eva gana 150 euros en julio. En agosto gana 3 veces más que en julio. En septiembre gana el doble que en agosto. ¿Cuánto gana en esos tres meses?',
         steps: ['Agosto', 'Septiembre', 'Los tres meses juntos'],
         unit: 'euros',
     },

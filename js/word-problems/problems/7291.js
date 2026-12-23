@@ -12,7 +12,7 @@ export default {
         unit: '家餐馆',
     },
     es: {
-        text: 'Un edificio alto tiene 300 locales. La mitad son viviendas. La otra mitad se reparte por igual entre oficinas y restaurantes. ¿Cuántos restaurantes hay?',
+        text: 'Un edificio alto tiene 300 espacios para alquilar. La mitad son viviendas. La otra mitad se reparte por igual entre oficinas y restaurantes. ¿Cuántos restaurantes hay?',
         steps: ['Oficinas y restaurantes juntos', 'La mitad de esos son restaurantes'],
         unit: 'restaurantes',
     },
@@ -22,12 +22,12 @@ export default {
         unit: 'रेस्तराँ',
     },
     ro: {
-        text: 'O clădire înaltă are 300 de spații. Jumătate sunt locuințe. Cealaltă jumătate se împarte egal între birouri și restaurante. Câte restaurante sunt?',
+        text: 'O clădire înaltă are 300 de spații de închiriat. Jumătate sunt locuințe. Cealaltă jumătate se împarte egal între birouri și restaurante. Câte restaurante sunt?',
         steps: ['Birourile și restaurantele împreună', 'Jumătate din ele sunt restaurante'],
         unit: 'restaurante',
     },
     de: {
-        text: 'Ein Hochhaus hat 300 Räume zu vermieten. Die Hälfte davon sind Wohnungen. Die andere Hälfte teilt sich gleichmäßig in Büros und Restaurants. Wie viele Restaurants gibt es?',
+        text: 'Ein Hochhaus hat 300 Einheiten zu vermieten. Die Hälfte davon sind Wohnungen. Die andere Hälfte sind zu gleichen Teilen Büros und Restaurants. Wie viele Restaurants gibt es?',
         steps: ['Büros und Restaurants zusammen', 'Die Hälfte davon sind Restaurants'],
         unit: 'Restaurants',
     },

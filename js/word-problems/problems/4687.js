@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Tom wäscht 20 Hemden und 8 Hosen. Er faltet 12 Hemden und 5 Hosen. Wie viele Kleidungsstücke muss er noch falten?',
-        steps: ['Hemden, die noch fehlen', 'Hosen, die noch fehlen', 'Beides zusammen'],
+        steps: ['Hemden, die er noch falten muss', 'Hosen, die er noch falten muss', 'Beides zusammen'],
         unit: 'Kleidungsstücke',
     },
 };

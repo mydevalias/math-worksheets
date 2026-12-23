@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Ana cumpără o carte de bucate cu 6 lei și o tavă care costă de două ori mai mult decât cartea. Mai cumpără 5 pungi de făină cu câte 3 lei și un șorț care costă cu 1 leu mai mult decât cartea. Câți lei cheltuie în total?',
+        text: 'Ana cumpără o carte de bucate cu 6 lei și o tavă care costă de două ori mai mult decât cartea. Mai cumpără 5 pungi de făină cu câte 3 lei și un șorț care costă cu 1 leu mai mult decât cartea. Câți lei cheltuiește în total?',
         steps: ['Tava', 'Făina', 'Șorțul', 'Totul împreună'],
         unit: 'lei',
     },

@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Ben vopsește 2 uși mari și 3 uși mici. Vopseaua pentru o ușă mare costă 20 de lei. Pentru o ușă mică, costă jumătate. Cât costă toată vopseaua?',
+        text: 'Ben vopsește 2 uși mari și 3 uși mici. Vopseaua pentru o ușă mare costă 20 de lei. Vopseaua pentru o ușă mică este de două ori mai ieftină. Cât costă toată vopseaua?',
         steps: ['Vopseaua pentru ușile mari', 'Vopseaua pentru o ușă mică', 'Vopseaua pentru ușile mici', 'Toată vopseaua'],
         unit: 'lei',
     },

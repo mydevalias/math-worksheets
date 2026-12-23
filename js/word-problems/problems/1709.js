@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'Echipa roșie înscrie 25 de coșuri de 2 puncte, 8 coșuri de 3 puncte și 10 coșuri de 1 punct. Echipa albastră înscrie de două ori mai multe coșuri de 2 și jumătate din cele de 3 și din cele de 1. Câte puncte fac ambele echipe împreună?',
-        steps: ['Roșu: coșurile de 2', 'Roșu: coșurile de 3', 'Toate punctele roșilor', 'Albastru: dublul punctelor', 'Albastru: jumătate din puncte', 'Albastru: jumătate din 10 puncte', 'Toate punctele albaștrilor', 'Ambele echipe împreună'],
+        steps: ['Echipa roșie: coșurile de 2', 'Echipa roșie: coșurile de 3', 'Toate punctele echipei roșii', 'Echipa albastră: dublul punctelor', 'Echipa albastră: jumătate din puncte', 'Echipa albastră: jumătate din 10 puncte', 'Toate punctele echipei albastre', 'Ambele echipe împreună'],
         unit: 'puncte',
     },
     de: {

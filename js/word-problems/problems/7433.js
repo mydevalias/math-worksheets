@@ -12,8 +12,8 @@ export default {
         unit: '小时',
     },
     es: {
-        text: 'Lavar un coche lleva 10 minutos, cambiar el aceite lleva 15 minutos y cambiar un juego de ruedas lleva 30 minutos. Max lava 9 coches, cambia el aceite de 6 coches y cambia 2 juegos de ruedas. ¿Cuántas horas trabaja?',
-        steps: ['Minutos para lavar', 'Minutos para el aceite', 'Minutos para las ruedas', 'Todos los minutos', 'Lo mismo en horas'],
+        text: 'Lavar un coche lleva 10 minutos, cambiar el aceite lleva 15 minutos y cambiar un juego de neumáticos lleva 30 minutos. Max lava 9 coches, cambia el aceite de 6 coches y cambia 2 juegos de neumáticos. ¿Cuántas horas trabaja?',
+        steps: ['Minutos para lavar', 'Minutos para el aceite', 'Minutos para los neumáticos', 'Todos los minutos', 'Lo mismo en horas'],
         unit: 'horas',
     },
     hi: {
@@ -22,8 +22,8 @@ export default {
         unit: 'घंटे',
     },
     ro: {
-        text: 'Spălatul unei mașini durează 10 minute, schimbatul uleiului 15 minute, iar schimbatul unui set de roți 30 de minute. Max spală 9 mașini, schimbă uleiul la 6 mașini și schimbă 2 seturi de roți. Câte ore lucrează?',
-        steps: ['Minutele de spălat', 'Minutele pentru ulei', 'Minutele pentru roți', 'Toate minutele', 'Același timp în ore'],
+        text: 'Spălatul unei mașini durează 10 minute, schimbatul uleiului 15 minute, iar schimbatul unui set de anvelope 30 de minute. Max spală 9 mașini, schimbă uleiul la 6 mașini și schimbă 2 seturi de anvelope. Câte ore lucrează?',
+        steps: ['Minutele de spălat', 'Minutele pentru ulei', 'Minutele pentru anvelope', 'Toate minutele', 'Același timp în ore'],
         unit: 'ore',
     },
     de: {

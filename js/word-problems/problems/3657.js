@@ -22,8 +22,8 @@ export default {
         unit: 'पेंसिलें',
     },
     ro: {
-        text: 'O mașină veche ascute un creion în 45 de secunde. O mașină nouă are nevoie de doar 20 de secunde. Cu câte creioane mai mult ascute mașina nouă în 6 minute?',
-        steps: ['Cele 6 minute în secunde', 'Creioanele mașinii vechi', 'Creioanele mașinii noi', 'Diferența'],
+        text: 'O ascuțitoare electrică veche ascute un creion în 45 de secunde. Una nouă are nevoie de doar 20 de secunde. Cu câte creioane mai mult ascute cea nouă în 6 minute?',
+        steps: ['Cele 6 minute în secunde', 'Creioanele ascuțite de cea veche', 'Creioanele ascuțite de cea nouă', 'Diferența'],
         unit: 'creioane',
     },
     de: {

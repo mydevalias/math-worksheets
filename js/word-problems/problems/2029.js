@@ -22,7 +22,7 @@ export default {
         unit: 'अँगूठियाँ',
     },
     ro: {
-        text: 'Un magazin cumpără 200 de inele. Asta înseamnă de două ori mai multe decât avea deja. Vinde 3/4 din toate inelele. Apoi mai cumpără 300 de inele și vinde 150. Câte inele are acum?',
+        text: 'Un magazin cumpără 200 de inele. Sunt de două ori mai multe decât avea deja. Vinde 3/4 din toate inelele. Apoi mai cumpără 300 de inele și vinde 150. Câte inele are acum?',
         steps: ['Inelele de la început', 'După ce cumpără 200', 'Inelele vândute prima dată', 'Inelele rămase', 'După ce mai cumpără 300', 'Inelele de acum'],
         unit: 'inele',
     },

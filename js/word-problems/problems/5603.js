@@ -27,7 +27,7 @@ export default {
         unit: 'pisici',
     },
     de: {
-        text: 'In einem Tierheim sind 28 Katzen und 18 Hunde. Dann finden 3 Katzen ein neues Zuhause. Wie viele Katzen sind jetzt mehr da als Hunde?',
+        text: 'In einem Tierheim sind 28 Katzen und 18 Hunde. Dann finden 3 Katzen ein neues Zuhause. Wie viele Katzen sind es jetzt mehr als Hunde?',
         steps: ['Katzen, die noch da sind', 'Der Unterschied zwischen Katzen und Hunden'],
         unit: 'Katzen',
     },

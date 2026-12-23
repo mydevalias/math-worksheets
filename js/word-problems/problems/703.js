@@ -12,7 +12,7 @@ export default {
         unit: '元',
     },
     es: {
-        text: 'Eva tiene 55 euros. Compra una camiseta de 7 euros. Luego compra un juego que cuesta 3 veces lo que la camiseta. ¿Cuánto dinero le queda?',
+        text: 'Eva tiene 55 euros. Compra una camiseta de 7 euros. Luego compra un juego que cuesta 3 veces más que la camiseta. ¿Cuánto dinero le queda?',
         steps: ['Precio del juego', 'Las dos cosas juntas', 'Dinero que queda'],
         unit: 'euros',
     },

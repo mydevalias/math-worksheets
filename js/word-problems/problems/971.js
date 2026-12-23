@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Max y 2 amigos reparten 180 cartas. Cada uno de los 2 amigos reparte 41 cartas. Max reparte el resto. ¿Cuántas cartas reparte Max?',
-        steps: ['Cartas de los amigos', 'El resto son para Max'],
+        steps: ['Cartas de los amigos', 'El resto es para Max'],
         unit: 'cartas',
     },
     hi: {

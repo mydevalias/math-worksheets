@@ -22,7 +22,7 @@ export default {
         unit: 'चीज़ें',
     },
     ro: {
-        text: 'Pentru un tort uriaș un brutar are nevoie de 60 de ouă și de jumătate pe atâtea căni de făină. Câte ouă și căni de făină sunt în total?',
+        text: 'Pentru un tort uriaș un brutar are nevoie de 60 de ouă și de două ori mai puține căni de făină. Câte ouă și căni de făină sunt în total?',
         steps: ['Cănile de făină', 'Ouăle și cănile împreună'],
         unit: 'lucruri',
     },

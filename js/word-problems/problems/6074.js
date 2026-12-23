@@ -22,7 +22,7 @@ export default {
         unit: 'बत्तियाँ',
     },
     ro: {
-        text: 'O școală are 35 de lămpi la parter, iar 3/5 dintre ele sunt stricate. La etaj sunt stricate 10 lămpi. Asta înseamnă 1/3 din toate lămpile de la etaj. Câte lămpi mai funcționează în total, la parter și la etaj?',
+        text: 'O școală are 35 de lămpi la parter, iar 3/5 dintre ele sunt stricate. La etaj sunt stricate 10 lămpi. Acestea sunt 1/3 din toate lămpile de la etaj. Câte lămpi mai funcționează în total, la parter și la etaj?',
         steps: ['Stricate la parter', 'Bune la parter', 'Toate lămpile de la etaj', 'Bune la etaj', 'Parterul și etajul împreună'],
         unit: 'lămpi',
     },

@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Un colegio compra 2 paquetes de papel de 240 hojas cada uno. Usa 80 hojas al día. ¿Cuántos días dura el papel?',
-        steps: ['Todas las hojas', '80 hojas son un día'],
+        steps: ['Todas las hojas', '80 hojas al día'],
         unit: 'días',
     },
     hi: {
@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Eine Schule kauft 2 Packungen Papier mit je 240 Blatt. Sie braucht 80 Blatt am Tag. Wie viele Tage reicht das Papier?',
-        steps: ['Alle Blätter', '80 Blatt sind ein Tag'],
+        steps: ['Alle Blätter', '80 Blatt für einen Tag'],
         unit: 'Tage',
     },
 };

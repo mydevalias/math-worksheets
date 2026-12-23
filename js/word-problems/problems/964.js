@@ -22,7 +22,7 @@ export default {
         unit: 'बच्चे',
     },
     ro: {
-        text: 'La o petrecere sunt 80 de invitați. 40 dintre ei sunt bărbați. Femeile sunt jumătate cât bărbații. Ceilalți sunt copii. Apoi mai vin 10 copii. Câți copii sunt acum la petrecere?',
+        text: 'La o petrecere sunt 80 de invitați. 40 dintre ei sunt bărbați. Femeile sunt de două ori mai puține decât bărbații. Ceilalți sunt copii. Apoi mai vin 10 copii. Câți copii sunt acum la petrecere?',
         steps: ['Femeile', 'Bărbații și femeile împreună', 'Copiii de la început', 'Copiii de acum'],
         unit: 'copii',
     },

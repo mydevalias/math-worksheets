@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Mia câștigă 10 lei pe oră. În prima lună lucrează 35 de ore. În a doua lună lucrează cu 5 ore mai mult. Cheltuie 4/5 din toți banii și economisește restul. Câți lei economisește?',
+        text: 'Mia câștigă 10 lei pe oră. În prima lună lucrează 35 de ore. În a doua lună lucrează cu 5 ore mai mult. Cheltuiește 4/5 din toți banii și economisește restul. Câți lei economisește?',
         steps: ['Orele din a doua lună', 'Orele din ambele luni', 'Banii câștigați', 'Banii cheltuiți', 'Banii economisiți'],
         unit: 'lei',
     },

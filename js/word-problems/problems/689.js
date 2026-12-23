@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Ben atrapa 180 peces pequeños. Suelta el 75%. ¿Con cuántos peces se queda?',
-        steps: ['Peces que suelta', 'Peces que se queda'],
+        steps: ['Peces que suelta', 'Peces con los que se queda'],
         unit: 'peces',
     },
     hi: {

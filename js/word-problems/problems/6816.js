@@ -22,7 +22,7 @@ export default {
         unit: 'जानवर',
     },
     ro: {
-        text: 'O grădină zoologică are 4 case pentru tigri. În spatele fiecăreia sunt 2 case pentru zebre. Casele girafelor sunt de 3 ori mai multe decât ale zebrelor. O casă de tigri are 4 tigri, una de zebre are 10 zebre, iar una de girafe are 2 girafe. Câte astfel de animale sunt?',
+        text: 'O grădină zoologică are 4 case pentru tigri. În spatele fiecăreia sunt 2 case pentru zebre. Casele girafelor sunt de 3 ori mai multe decât ale zebrelor. O casă de tigri are 4 tigri, una de zebre are 10 zebre, iar una de girafe are 2 girafe. Câte astfel de animale are grădina zoologică?',
         steps: ['Casele zebrelor', 'Casele girafelor', 'Tigrii', 'Zebrele', 'Girafele', 'Toate animalele'],
         unit: 'animale',
     },

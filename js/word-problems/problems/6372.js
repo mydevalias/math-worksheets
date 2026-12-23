@@ -22,7 +22,7 @@ export default {
         unit: 'दिन',
     },
     ro: {
-        text: 'Un brutar vinde în fiecare zi 40 de pâini cu câte 2 lei și 6 torturi cu câte 12 lei. Zilnic plătește 20 de lei chirie și 2 lei lumină. În câte zile strânge 1040 de lei pentru un cuptor nou?',
+        text: 'Un brutar vinde în fiecare zi 40 de pâini cu câte 2 lei și 6 torturi cu câte 12 lei. Zilnic plătește 20 de lei chirie și 2 lei pentru curent. În câte zile strânge 1040 de lei pentru un cuptor nou?',
         steps: ['Banii pe pâini', 'Banii pe torturi', 'Banii dintr-o zi', 'Cât plătește într-o zi', 'Cât îi rămâne pe zi', 'Numărul de zile'],
         unit: 'zile',
     },

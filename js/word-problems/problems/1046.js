@@ -12,7 +12,7 @@ export default {
         unit: '只袜子',
     },
     es: {
-        text: 'Ben tiene 6 calcetines negros y 4 veces esa cantidad de calcetines blancos. Pierde la mitad de los blancos. ¿Cuántos calcetines blancos más que negros tiene ahora?',
+        text: 'Ben tiene 6 calcetines negros y 4 veces más calcetines blancos. Pierde la mitad de los blancos. ¿Cuántos calcetines blancos más que negros tiene ahora?',
         steps: ['Calcetines blancos al principio', 'Calcetines blancos que quedan', 'La diferencia'],
         unit: 'calcetines',
     },

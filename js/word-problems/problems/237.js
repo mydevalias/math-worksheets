@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Max are 5000 de lei. Cumpără o motocicletă cu 2800 de lei. Cheltuie jumătate din rest pe o excursie. Apoi îi dă surorii lui un sfert din ce a rămas. Câți lei are acum?',
+        text: 'Max are 5000 de lei. Cumpără o motocicletă cu 2800 de lei. Cheltuiește jumătate din rest pe o excursie. Apoi îi dă surorii lui un sfert din ce a rămas. Câți lei are acum?',
         steps: ['După motocicletă', 'După excursie', 'Banii pentru sora lui', 'Banii pe care îi are acum'],
         unit: 'lei',
     },

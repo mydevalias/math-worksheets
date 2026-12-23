@@ -12,8 +12,8 @@ export default {
         unit: '个男孩',
     },
     es: {
-        text: 'En un campamento hay 100 menores. Por cada 3 niños hay 2 niñas. ¿Cuántos niños más que niñas hay?',
-        steps: ['Niños y niñas en partes iguales', 'Menores en una parte', 'Niños: 3 partes', 'Niñas: 2 partes', 'La diferencia'],
+        text: 'En un campamento hay 100 niños y niñas. Por cada 3 niños hay 2 niñas. ¿Cuántos niños más que niñas hay?',
+        steps: ['Niños y niñas en partes iguales', 'Niños y niñas en una parte', 'Niños: 3 partes', 'Niñas: 2 partes', 'La diferencia'],
         unit: 'niños',
     },
     hi: {

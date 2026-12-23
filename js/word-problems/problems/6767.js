@@ -12,7 +12,7 @@ export default {
         unit: '首歌',
     },
     es: {
-        text: 'Ana tiene 30 canciones. Ben tiene 15 canciones menos que Ana. Mia tiene 6 veces las de Ben. Leo tiene 5 veces las de Mia. ¿Cuántas canciones tienen los cuatro en total?',
+        text: 'Ana tiene 30 canciones. Ben tiene 15 canciones menos que Ana. Mia tiene 6 veces más que Ben. Leo tiene 5 veces más que Mia. ¿Cuántas canciones tienen los cuatro en total?',
         steps: ['Canciones de Ben', 'Canciones de Mia', 'Canciones de Leo', 'Los cuatro juntos'],
         unit: 'canciones',
     },

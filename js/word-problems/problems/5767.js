@@ -12,7 +12,7 @@ export default {
         unit: '条鱼',
     },
     es: {
-        text: 'Ana tiene 3 peceras con 12 peces cada una. Tom tiene la mitad de peces que Ana. Eva tiene un tercio de los de Tom. Leo tiene 4 veces los de Eva. ¿Cuántos peces tienen los cuatro en total?',
+        text: 'Ana tiene 3 peceras con 12 peces cada una. Tom tiene la mitad de peces que Ana. Eva tiene un tercio de los de Tom. Leo tiene 4 veces más que Eva. ¿Cuántos peces tienen los cuatro en total?',
         steps: ['Peces de Ana', 'Peces de Tom', 'Peces de Eva', 'Peces de Leo', 'Los cuatro juntos'],
         unit: 'peces',
     },

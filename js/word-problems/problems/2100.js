@@ -12,7 +12,7 @@ export default {
         unit: '本书',
     },
     es: {
-        text: 'Eva tiene 24 libros. Eso es 3 veces los que tiene Mia. Mia tiene el doble de libros que Tom. ¿Cuántos libros tiene Tom?',
+        text: 'Eva tiene 24 libros. Son 3 veces más que los que tiene Mia. Mia tiene el doble de libros que Tom. ¿Cuántos libros tiene Tom?',
         steps: ['Libros de Mia', 'Libros de Tom'],
         unit: 'libros',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'किताबें',
     },
     ro: {
-        text: 'Eva are 24 de cărți. Asta înseamnă de 3 ori mai multe decât are Mia. Mia are de două ori mai multe cărți decât Tom. Câte cărți are Tom?',
+        text: 'Eva are 24 de cărți. Sunt de 3 ori mai multe decât are Mia. Mia are de două ori mai multe cărți decât Tom. Câte cărți are Tom?',
         steps: ['Cărțile Miei', 'Cărțile lui Tom'],
         unit: 'cărți',
     },

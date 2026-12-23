@@ -22,7 +22,7 @@ export default {
         unit: 'टॉफ़ियाँ',
     },
     ro: {
-        text: '3 prieteni au 30 de bomboane acre. Mia mănâncă 12. Ben mănâncă jumătate cât Mia. Eva mănâncă cu 3 mai puține decât Ben. Restul le împart egal. Câte dintre acestea primește fiecare?',
+        text: '3 prieteni au 30 de bomboane acre. Mia mănâncă 12. Ben mănâncă de două ori mai puține decât Mia. Eva mănâncă cu 3 mai puține decât Ben. Restul le împart egal. Câte dintre acestea primește fiecare?',
         steps: ['Câte mănâncă Ben', 'Câte mănâncă Eva', 'Toți trei împreună', 'Bomboanele rămase', 'Împărțite la 3'],
         unit: 'bomboane',
     },

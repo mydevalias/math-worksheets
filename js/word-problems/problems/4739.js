@@ -22,7 +22,7 @@ export default {
         unit: 'फल',
     },
     ro: {
-        text: 'Într-o pădure sunt 2000 de conuri de brad. Cerbii mănâncă 20% din ele. Veverițele mănâncă de două ori mai multe decât cerbii. Oamenii iau acasă 25% din rest. Câte conuri rămân în pădure?',
+        text: 'Într-o pădure sunt 2000 de conuri de pin. Cerbii mănâncă 20% din ele. Veverițele mănâncă de două ori mai multe decât cerbii. Oamenii iau acasă 25% din rest. Câte conuri rămân în pădure?',
         steps: ['Mâncate de cerbi', 'Mâncate de veverițe', 'Rămase după animale', 'Luate de oameni', 'Rămase în pădure'],
         unit: 'conuri',
     },

@@ -22,7 +22,7 @@ export default {
         unit: 'कार्ड',
     },
     ro: {
-        text: 'Mia are cu 40 de cartonașe mai puțin decât 150. Asta înseamnă de două ori mai multe decât are Leo. Leo are cu 9 cartonașe mai mult decât Ben. Câte cartonașe au cei trei în total?',
+        text: 'Mia are cu 40 de cartonașe mai puțin decât 150. Sunt de două ori mai multe decât are Leo. Leo are cu 9 cartonașe mai mult decât Ben. Câte cartonașe au cei trei în total?',
         steps: ['Cartonașele Miei', 'Leo are jumătate din ele', 'Cartonașele lui Ben', 'Toți trei împreună'],
         unit: 'cartonașe',
     },

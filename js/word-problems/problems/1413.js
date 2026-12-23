@@ -12,7 +12,7 @@ export default {
         unit: '只蜗牛',
     },
     es: {
-        text: 'Una pata tiene 8 patitos. 3 patitos encuentran 5 caracoles cada uno. Otros 3 encuentran 9 caracoles cada uno. La madre encuentra 3 veces lo que encuentran esos 6 patitos juntos. Cada uno de los últimos patitos encuentra la mitad que la madre. ¿Cuántos caracoles encuentran entre todos?',
+        text: 'Una pata tiene 8 patitos. 3 patitos encuentran 5 caracoles cada uno. Otros 3 encuentran 9 caracoles cada uno. La madre encuentra el triple de lo que encuentran esos 6 patitos juntos. Cada uno de los últimos patitos encuentra la mitad que la madre. ¿Cuántos caracoles encuentran entre todos?',
         steps: ['Los 3 primeros patitos', 'Los 3 siguientes', 'Esos 6 juntos', 'La madre', 'Uno de los últimos patitos', 'Cuántos son los últimos', 'Los últimos juntos', 'Todos los caracoles'],
         unit: 'caracoles',
     },
@@ -28,7 +28,7 @@ export default {
     },
     de: {
         text: 'Eine Entenmutter hat 8 Küken. 3 Küken finden je 5 Schnecken. 3 andere Küken finden je 9 Schnecken. Die Mutter findet 3-mal so viele Schnecken wie diese 6 Küken zusammen. Jedes der letzten Küken findet halb so viele wie die Mutter. Wie viele Schnecken finden alle zusammen?',
-        steps: ['Die ersten 3 Küken', 'Die nächsten 3 Küken', 'Diese 6 Küken zusammen', 'Die Mutter', 'Eines der letzten Küken', 'Wie viele Küken noch fehlen', 'Die letzten Küken zusammen', 'Alle Schnecken'],
+        steps: ['Die ersten 3 Küken', 'Die nächsten 3 Küken', 'Diese 6 Küken zusammen', 'Die Mutter', 'Eines der letzten Küken', 'Wie viele letzte Küken es gibt', 'Die letzten Küken zusammen', 'Alle Schnecken'],
         unit: 'Schnecken',
     },
 };

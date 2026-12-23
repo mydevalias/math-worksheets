@@ -12,7 +12,7 @@ export default {
         unit: '只',
     },
     es: {
-        text: 'Una granja tiene 184 ovejas. Eso es el doble que de cabras. El granjero vende 1/4 de las ovejas y 3/4 de las cabras. ¿Cuántos animales quedan?',
+        text: 'Una granja tiene 184 ovejas. Es el doble del número de cabras. El granjero vende 1/4 de las ovejas y 3/4 de las cabras. ¿Cuántos animales quedan?',
         steps: ['Cabras', 'Ovejas vendidas', 'Ovejas que quedan', 'Cabras vendidas', 'Cabras que quedan', 'Todos los animales que quedan'],
         unit: 'animales',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'जानवर',
     },
     ro: {
-        text: 'O fermă are 184 de oi. Asta înseamnă de două ori mai multe oi decât capre. Fermierul vinde 1/4 din oi și 3/4 din capre. Câte animale rămân?',
+        text: 'O fermă are 184 de oi. Sunt de două ori mai multe oi decât capre. Fermierul vinde 1/4 din oi și 3/4 din capre. Câte animale rămân?',
         steps: ['Caprele', 'Oile vândute', 'Oile rămase', 'Caprele vândute', 'Caprele rămase', 'Toate animalele rămase'],
         unit: 'animale',
     },

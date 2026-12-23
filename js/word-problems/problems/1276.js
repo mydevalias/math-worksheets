@@ -13,7 +13,7 @@ export default {
     },
     es: {
         text: 'Para una alfombrilla Ana necesita 20 pajitas rojas, 30 amarillas y la mitad de verdes que de amarillas. ¿Cuántas pajitas necesita para 10 alfombrillas?',
-        steps: ['Pajitas verdes', 'Pajitas para una', 'Pajitas para 10'],
+        steps: ['Pajitas verdes', 'Pajitas para una alfombrilla', 'Pajitas para 10 alfombrillas'],
         unit: 'pajitas',
     },
     hi: {
@@ -22,7 +22,7 @@ export default {
         unit: 'तिनके',
     },
     ro: {
-        text: 'Pentru un covoraș, Ana are nevoie de 20 de paie roșii, 30 galbene și jumătate pe atât de verzi cât galbene. De câte paie are nevoie pentru 10 covorașe?',
+        text: 'Pentru un covoraș, Ana are nevoie de 20 de paie roșii, 30 galbene și de două ori mai puține paie verzi decât galbene. De câte paie are nevoie pentru 10 covorașe?',
         steps: ['Paiele verzi', 'Paiele pentru un covoraș', 'Paiele pentru 10 covorașe'],
         unit: 'paie',
     },

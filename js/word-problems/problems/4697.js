@@ -22,7 +22,7 @@ export default {
         unit: 'लोग',
     },
     ro: {
-        text: 'Două trenuri au câte 150 de locuri. În primul tren sunt ocupate 60% din locuri. În al doilea sunt ocupate 70%. Câte persoane stau pe scaune în cele două trenuri?',
+        text: 'Două trenuri au câte 150 de locuri. În primul tren sunt ocupate 60% din locuri. În al doilea sunt ocupate 70%. Câte persoane sunt așezate în cele două trenuri?',
         steps: ['Persoanele din primul tren', 'Persoanele din al doilea tren', 'Ambele trenuri împreună'],
         unit: 'persoane',
     },

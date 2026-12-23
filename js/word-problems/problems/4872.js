@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'O fermă are 80 de păsări: 1/4 sunt cocoși, iar restul sunt găini. Doar 3/4 din găini fac ouă. Câte păsări, cocoși și găini, nu fac ouă?',
-        steps: ['Cocoșii', 'Găinile', 'Găinile care fac ouă', 'Găinile care nu fac ouă', 'Toate care nu fac ouă'],
+        steps: ['Cocoșii', 'Găinile', 'Găinile care fac ouă', 'Găinile care nu fac ouă', 'Toate păsările care nu fac ouă'],
         unit: 'păsări',
     },
     de: {

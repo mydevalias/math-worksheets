@@ -12,7 +12,7 @@ export default {
         unit: '场比赛',
     },
     es: {
-        text: 'Un equipo jugó 56 partidos. Perdió 12 y empató la mitad de esos. Ganó todos los demás. ¿Cuántos partidos ganó?',
+        text: 'Un equipo jugó 56 partidos. Perdió 12 partidos y empató la mitad de esa cantidad. Ganó todos los demás. ¿Cuántos partidos ganó?',
         steps: ['Partidos empatados', 'Partidos que no ganó', 'Réstalos del total'],
         unit: 'partidos',
     },
@@ -22,8 +22,8 @@ export default {
         unit: 'मैच',
     },
     ro: {
-        text: 'O echipă a jucat 56 de meciuri. A pierdut 12 și a făcut egal la jumătate din câte a pierdut. Pe toate celelalte le-a câștigat. Câte meciuri a câștigat?',
-        steps: ['Meciurile egale', 'Meciurile pe care nu le-a câștigat', 'Scade-le din toate meciurile'],
+        text: 'O echipă a jucat 56 de meciuri. A pierdut 12 meciuri, iar jumătate din acest număr le-a terminat la egalitate. Pe toate celelalte le-a câștigat. Câte meciuri a câștigat?',
+        steps: ['Meciurile terminate la egalitate', 'Meciurile pe care nu le-a câștigat', 'Scade-le din toate meciurile'],
         unit: 'meciuri',
     },
     de: {

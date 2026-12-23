@@ -27,7 +27,7 @@ export default {
         unit: 'litri',
     },
     de: {
-        text: 'Ein Bauer hat 3 Lastwagen. Jeder trägt 3 Tanks mit je 150 Litern Wasser. Wie viele Liter tragen alle Lastwagen zusammen?',
+        text: 'Ein Bauer hat 3 Lastwagen. Jeder transportiert 3 Tanks mit je 150 Litern Wasser. Wie viele Liter transportieren alle Lastwagen zusammen?',
         steps: ['Liter auf einem Lastwagen', 'Liter auf allen Lastwagen'],
         unit: 'Liter',
     },

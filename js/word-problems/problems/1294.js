@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'Un bunic cumpără 3 perechi de pantaloni scurți cu câte 15 lei. O bunică cumpără 5 cămăși cu câte 17 lei. Azi persoanele în vârstă plătesc cu 10% mai puțin. Câți lei plătesc împreună?',
-        steps: ['Pantalonii', 'Cămășile', 'Amândouă împreună', 'Reducerea: 10%', 'Cât plătesc'],
+        steps: ['Pantalonii', 'Cămășile', 'Amândoi împreună', 'Reducerea: 10%', 'Cât plătesc'],
         unit: 'lei',
     },
     de: {

@@ -12,7 +12,7 @@ export default {
         unit: '分',
     },
     es: {
-        text: 'En un juego, Mia consigue 3 puntos. Leo consigue 3 veces los puntos de Mia. Ben consigue 5 puntos más que Leo. ¿Cuántos puntos consiguen los tres en total?',
+        text: 'En un juego, Mia consigue 3 puntos. Leo consigue el triple de puntos que Mia. Ben consigue 5 puntos más que Leo. ¿Cuántos puntos consiguen los tres en total?',
         steps: ['Puntos de Leo', 'Puntos de Ben', 'Los tres juntos'],
         unit: 'puntos',
     },

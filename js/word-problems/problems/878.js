@@ -12,7 +12,7 @@ export default {
         unit: '颗草莓',
     },
     es: {
-        text: 'Leo llena 3 cestas con 15 fresas cada una. Ana recoge 8 veces las fresas de Leo. Sus padres juntos recogen 93 menos que Ana. Los 4 se reparten todas las fresas por igual. ¿Cuántas recibe cada uno?',
+        text: 'Leo llena 3 cestas con 15 fresas cada una. Ana recoge 8 veces más fresas que Leo. Sus padres juntos recogen 93 menos que Ana. Los 4 se reparten todas las fresas por igual. ¿Cuántas recibe cada uno?',
         steps: ['Fresas de Leo', 'Fresas de Ana', 'Fresas de los padres', 'Todas las fresas', 'Repartidas entre 4'],
         unit: 'fresas',
     },

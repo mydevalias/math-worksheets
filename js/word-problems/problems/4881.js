@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Tom și Leo mănâncă în oraș. Fiecare ia un burger de 3 lei și un milkshake de 5 lei. Împart o porție de cartofi de 8 lei. Asta înseamnă 80% din banii pe care îi au împreună. Tom are 20 de lei. Câți lei are Leo?',
+        text: 'Tom și Leo mănâncă în oraș. Fiecare ia un burger de 3 lei și un milkshake de 5 lei. Împart o porție de cartofi de 8 lei. Aceasta reprezintă 80% din banii pe care îi au împreună. Tom are 20 de lei. Câți lei are Leo?',
         steps: ['Mâncarea unui băiat', 'Mâncarea amândurora', 'Adună cartofii', 'Toți banii lor: 100%', 'Banii lui Leo'],
         unit: 'lei',
     },

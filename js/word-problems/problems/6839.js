@@ -22,7 +22,7 @@ export default {
         unit: 'दिन',
     },
     ro: {
-        text: 'O corabie trebuia să navigheze 5 zile, dar din cauza vremii rele drumul durează cu 60% mai mult. Apoi face un al doilea drum de 3 zile. Câte zile stă corabia pe mare în total?',
+        text: 'O navă trebuia să navigheze 5 zile, dar din cauza vremii rele drumul durează cu 60% mai mult. Apoi face un al doilea drum de 3 zile. Câte zile stă nava pe mare în total?',
         steps: ['60% din 5 zile', 'Primul drum', 'Ambele drumuri împreună'],
         unit: 'zile',
     },

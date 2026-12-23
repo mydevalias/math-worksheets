@@ -12,7 +12,7 @@ export default {
         unit: '条虫子',
     },
     es: {
-        text: 'Una pájara tiene 6 crías. Cada cría come 3 gusanos al día. El padre atrapa 9 gusanos. La madre atrapa 13, pero le roban 2. ¿Cuántos gusanos más necesitan para alimentar a las crías 3 días?',
+        text: 'Una mamá pájaro tiene 6 crías. Cada cría come 3 gusanos al día. El padre atrapa 9 gusanos. La madre atrapa 13, pero le roban 2. ¿Cuántos gusanos más necesitan para alimentar a las crías 3 días?',
         steps: ['Gusanos para un día', 'Gusanos para 3 días', 'Los que le quedan a la madre', 'Los que tienen los dos', 'Gusanos que faltan'],
         unit: 'gusanos',
     },

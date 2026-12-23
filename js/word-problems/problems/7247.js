@@ -22,7 +22,7 @@ export default {
         unit: 'बार',
     },
     ro: {
-        text: 'Un clopot mare bate de 20 de ori pe zi în 6 zile din săptămână. Duminica bate de două ori mai mult decât într-o zi obișnuită. Un clopot mic bate în cele 6 zile jumătate cât cel mare. Duminica bate de două ori mai mult decât cel mare duminica. De câte ori bate mai mult clopotul mare în toată săptămâna?',
+        text: 'Un clopot mare bate de 20 de ori pe zi în 6 zile din săptămână. Duminica bate de două ori mai mult decât într-o zi obișnuită. Un clopot mic bate în cele 6 zile de două ori mai rar decât cel mare. Duminica bate de două ori mai mult decât cel mare duminica. De câte ori bate mai mult clopotul mare în toată săptămâna?',
         steps: ['Cel mare în cele 6 zile', 'Cel mare duminica', 'Cel mare în săptămână', 'Cel mic în cele 6 zile', 'Cel mic duminica', 'Cel mic în săptămână', 'Diferența'],
         unit: 'ori',
     },

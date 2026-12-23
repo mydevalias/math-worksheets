@@ -12,7 +12,7 @@ export default {
         unit: '元',
     },
     es: {
-        text: 'Tom tiene 40 euros. Ben tiene 4 euros más que la mitad del dinero de Tom. Leo tiene 3 veces lo que tiene Ben. ¿Cuánto dinero tienen Ben y Leo juntos?',
+        text: 'Tom tiene 40 euros. Ben tiene 4 euros más que la mitad del dinero de Tom. Leo tiene 3 veces más que Ben. ¿Cuánto dinero tienen Ben y Leo juntos?',
         steps: ['La mitad del dinero de Tom', 'Dinero de Ben', 'Dinero de Leo', 'Ben y Leo juntos'],
         unit: 'euros',
     },

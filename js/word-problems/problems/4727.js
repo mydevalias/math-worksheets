@@ -12,7 +12,7 @@ export default {
         unit: '本书',
     },
     es: {
-        text: 'Una tienda vende 7 libros el martes. El miércoles vende 3 veces lo del martes. El jueves vende 3 veces lo del miércoles. ¿Cuántos libros vende en estos días?',
+        text: 'Una tienda vende 7 libros el martes. El miércoles vende 3 veces más que el martes. El jueves vende 3 veces más que el miércoles. ¿Cuántos libros vende en estos días?',
         steps: ['Libros del miércoles', 'Libros del jueves', 'Todos los días juntos'],
         unit: 'libros',
     },

@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Eva are 400 de lei. Îi dă mamei 1/4 din ei, cheltuie 1/8 din ei pe haine și dă 1/5 din ei unui adăpost de animale. Toate aceste părți sunt din cei 400 de lei. Câți lei îi rămân Evei?',
+        text: 'Eva are 400 de lei. Îi dă mamei 1/4 din ei, cheltuiește 1/8 din ei pe haine și dă 1/5 din ei unui adăpost de animale. Toate aceste părți sunt din cei 400 de lei. Câți lei îi rămân Evei?',
         steps: ['Banii pentru mama', 'Banii pe haine', 'Banii pentru adăpost', 'Cele trei părți împreună', 'Banii care îi rămân'],
         unit: 'lei',
     },

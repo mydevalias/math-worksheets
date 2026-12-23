@@ -12,7 +12,7 @@ export default {
         unit: '个水果',
     },
     es: {
-        text: 'Un manzano tiene 180 manzanas. Eso es 3 veces las ciruelas que hay en un ciruelo. Leo recoge 3/5 de todas esas frutas. ¿Cuántas frutas quedan en los árboles?',
+        text: 'Un manzano tiene 180 manzanas. Es el triple de las ciruelas que hay en un ciruelo. Leo recoge 3/5 de todas esas frutas. ¿Cuántas frutas quedan en los árboles?',
         steps: ['Ciruelas', 'Todas las frutas', 'Frutas que recoge Leo', 'Frutas que quedan'],
         unit: 'frutas',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'फल',
     },
     ro: {
-        text: 'Un măr are 180 de mere. Asta înseamnă de 3 ori mai multe decât prunele dintr-un prun. Leo culege 3/5 din toate aceste fructe. Câte fructe rămân în copaci?',
+        text: 'Un măr are 180 de mere. Sunt de 3 ori mai multe decât prunele dintr-un prun. Leo culege 3/5 din toate aceste fructe. Câte fructe rămân în copaci?',
         steps: ['Prunele', 'Toate fructele', 'Fructele culese de Leo', 'Fructele rămase'],
         unit: 'fructe',
     },

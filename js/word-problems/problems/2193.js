@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Nina aleargă 5 km pentru o faptă bună. Părinții ei dau 10 lei pentru primul kilometru. Pentru fiecare kilometru următor dau de două ori mai mult decât pentru cel dinainte. Câți lei dau în total?',
+        text: 'Nina aleargă 5 km în scop caritabil. Părinții ei dau 10 lei pentru primul kilometru. Pentru fiecare kilometru următor dau de două ori mai mult decât pentru cel dinainte. Câți lei dau în total?',
         steps: ['Al doilea kilometru', 'Al treilea kilometru', 'Al patrulea kilometru', 'Al cincilea kilometru', 'Toți banii'],
         unit: 'lei',
     },

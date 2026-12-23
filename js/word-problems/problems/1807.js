@@ -12,7 +12,7 @@ export default {
         unit: '小时',
     },
     es: {
-        text: 'Un autobús conduce 5 horas. También está parado por la nieve el doble de tiempo. ¿Cuántas horas dura el viaje?',
+        text: 'Un autobús viaja 5 horas. Además, por la nieve, está parado el doble de tiempo. ¿Cuántas horas dura el viaje?',
         steps: ['Horas que está parado', 'Todo el viaje'],
         unit: 'horas',
     },
@@ -27,7 +27,7 @@ export default {
         unit: 'ore',
     },
     de: {
-        text: 'Ein Bus fährt 5 Stunden. Wegen Schnee steht er noch doppelt so lange. Wie viele Stunden dauert die ganze Reise?',
+        text: 'Ein Bus fährt 5 Stunden. Wegen des vielen Schnees steht er außerdem doppelt so lange still. Wie viele Stunden dauert die ganze Reise?',
         steps: ['Stunden, die er steht', 'Die ganze Reise'],
         unit: 'Stunden',
     },

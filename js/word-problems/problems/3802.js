@@ -12,7 +12,7 @@ export default {
         unit: '只动物',
     },
     es: {
-        text: 'El parque A tiene 100 leones, la mitad de serpientes que de leones y 10 jirafas menos que serpientes. El parque B tiene el doble de leones que el parque A, 3 veces las serpientes del parque A y 20 jirafas más que el parque A. ¿Cuántos animales tiene el parque B?',
+        text: 'El parque A tiene 100 leones, la mitad de serpientes que de leones y 10 jirafas menos que serpientes. El parque B tiene el doble de leones que el parque A, 3 veces más serpientes que el parque A y 20 jirafas más que el parque A. ¿Cuántos animales tiene el parque B?',
         steps: ['Serpientes del parque A', 'Jirafas del parque A', 'Leones del parque B', 'Serpientes del parque B', 'Jirafas del parque B', 'Todos los animales del parque B'],
         unit: 'animales',
     },

@@ -12,7 +12,7 @@ export default {
         unit: '只狗',
     },
     es: {
-        text: 'Sam tiene 3 perros grandes y 4 pequeños. Un granjero tiene 3 veces los perros grandes de Sam y 2 veces los pequeños. ¿Cuántos perros tiene el granjero?',
+        text: 'Sam tiene 3 perros grandes y 4 pequeños. Un granjero tiene 3 veces más perros grandes que Sam y 2 veces más perros pequeños que Sam. ¿Cuántos perros tiene el granjero?',
         steps: ['Perros grandes del granjero', 'Perros pequeños del granjero', 'Todos juntos'],
         unit: 'perros',
     },

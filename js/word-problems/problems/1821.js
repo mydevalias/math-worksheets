@@ -27,7 +27,7 @@ export default {
         unit: 'cutii',
     },
     de: {
-        text: 'Eva hat 50 Pralinen. Sie füllen 3 gleiche Schachteln, und 5 Pralinen passen nicht hinein. Ihre Freundin bringt noch 25 Pralinen. Wie viele Schachteln dieser Größe brauchen sie noch?',
+        text: 'Eva hat 50 Pralinen. Damit füllt sie 3 gleich große Schachteln, und 5 Pralinen passen nicht mehr hinein. Ihre Freundin bringt noch 25 Pralinen. Wie viele Schachteln dieser Größe brauchen sie noch?',
         steps: ['Pralinen in den 3 Schachteln', 'Pralinen in einer Schachtel', 'Pralinen ohne Schachtel', 'Schachteln dafür'],
         unit: 'Schachteln',
     },

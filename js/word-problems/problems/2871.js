@@ -22,7 +22,7 @@ export default {
         unit: 'गुलाब',
     },
     ro: {
-        text: 'Emma are 300 de lei și îi cheltuie pe toți pe trandafiri de câte 2 lei. Îi dă Anei 1/3 din trandafiri, iar Evei 1/2 din toți trandafirii. Câți trandafiri dă în total?',
+        text: 'Emma are 300 de lei și îi cheltuiește pe toți pe trandafiri de câte 2 lei. Îi dă Anei 1/3 din trandafiri, iar Evei 1/2 din toți trandafirii. Câți trandafiri dă în total?',
         steps: ['Trandafirii cumpărați', 'Trandafirii pentru Ana', 'Trandafirii pentru Eva', 'Amândouă împreună'],
         unit: 'trandafiri',
     },

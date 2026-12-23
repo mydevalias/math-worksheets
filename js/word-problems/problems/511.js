@@ -23,7 +23,7 @@ export default {
     },
     ro: {
         text: 'Un cofetar face 6 plăcinte și o taie pe fiecare în 10 felii. O felie costă 3 lei. Câți lei primește pe toate feliile?',
-        steps: ['Toate feliile', 'Banii pe felii'],
+        steps: ['Toate feliile', 'Banii pe toate feliile'],
         unit: 'lei',
     },
     de: {

@@ -12,7 +12,7 @@ export default {
         unit: '元',
     },
     es: {
-        text: 'Transportar 80 sacos de 50 kg cada uno cuesta 6000 euros. El precio depende del peso. ¿Cuánto cuesta transportar 3 veces ese número de sacos, si cada saco pesa solo 3/5 de lo que pesaba?',
+        text: 'Transportar 80 sacos de 50 kg cada uno cuesta 6000 euros. El precio depende del peso. ¿Cuánto cuesta transportar el triple de sacos, si cada saco pesa solo 3/5 de lo que pesaba antes un saco?',
         steps: ['Número de sacos nuevos', 'Peso de un saco nuevo', 'Precio de un saco de antes', 'Precio de un saco nuevo', 'Precio de todos los sacos nuevos'],
         unit: 'euros',
     },
@@ -22,7 +22,7 @@ export default {
         unit: 'रुपये',
     },
     ro: {
-        text: 'Transportul a 80 de saci de câte 50 kg costă 6000 de lei. Prețul depinde de greutate. Cât costă transportul a de 3 ori mai mulți saci, dacă fiecare sac cântărește doar 3/5 din cât cântărea?',
+        text: 'Transportul a 80 de saci de câte 50 kg costă 6000 de lei. Prețul depinde de greutate. Cât costă să transporți de 3 ori mai mulți saci, dacă fiecare sac cântărește doar 3/5 din cât cântărea un sac înainte?',
         steps: ['Numărul de saci noi', 'Greutatea unui sac nou', 'Prețul pentru un sac vechi', 'Prețul pentru un sac nou', 'Prețul pentru toți sacii noi'],
         unit: 'lei',
     },

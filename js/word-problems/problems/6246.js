@@ -12,7 +12,7 @@ export default {
         unit: '颗坚果',
     },
     es: {
-        text: 'Mia encuentra 7 nueces. Eva encuentra 5 veces las de Mia, pero 3 menos que Ben. ¿Cuántas nueces encuentran los tres en total?',
+        text: 'Mia encuentra 7 nueces. Eva encuentra 5 veces más nueces que Mia, pero 3 menos que Ben. ¿Cuántas nueces encuentran los tres en total?',
         steps: ['Nueces de Eva', 'Nueces de Ben', 'Los tres juntos'],
         unit: 'nueces',
     },
