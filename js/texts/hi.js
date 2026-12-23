@@ -9,6 +9,8 @@ export default {
     'Generate test': 'टेस्ट बनाओ',
     'Download test (.txt)': 'टेस्ट डाउनलोड करो (.txt)',
     'Download answers (.txt)': 'उत्तर डाउनलोड करो (.txt)',
+    'Print test': 'टेस्ट प्रिंट करो',
+    'Print answers': 'उत्तर प्रिंट करो',
     'Download answers with working (.txt)': 'हल के साथ उत्तर डाउनलोड करो (.txt)',
     'Show answers': 'उत्तर दिखाओ',
     'Check answers': 'उत्तर जाँचो',

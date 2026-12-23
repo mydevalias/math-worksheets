@@ -9,6 +9,8 @@ export default {
     'Generate test': 'Crear ficha',
     'Download test (.txt)': 'Descargar ficha (.txt)',
     'Download answers (.txt)': 'Descargar respuestas (.txt)',
+    'Print test': 'Imprimir ficha',
+    'Print answers': 'Imprimir respuestas',
     'Download answers with working (.txt)': 'Descargar respuestas con solución (.txt)',
     'Show answers': 'Mostrar respuestas',
     'Check answers': 'Comprobar respuestas',

@@ -9,6 +9,8 @@ export default {
     'Generate test': 'Creează fișa',
     'Download test (.txt)': 'Descarcă fișa (.txt)',
     'Download answers (.txt)': 'Descarcă răspunsurile (.txt)',
+    'Print test': 'Tipărește fișa',
+    'Print answers': 'Tipărește răspunsurile',
     'Download answers with working (.txt)': 'Descarcă răspunsurile cu rezolvare (.txt)',
     'Show answers': 'Arată răspunsurile',
     'Check answers': 'Verifică răspunsurile',

@@ -54,3 +54,15 @@ small { color: #666; }
 .languages img { width: 27px; height: 18px; border-radius: 2px; box-shadow: 0 0 0 1px #0003; }
 #savedList .more-item { list-style: none; margin-top: 8px; }
 #savedList button.more { margin-left: 0; }
+
+/* Printing shows only the A4 pages of the text file (80 x 60 characters).
+   10pt monospace with 12 mm margins leaves room to spare both ways. */
+#printSheet { display: none; }
+@page { size: A4; margin: 12mm; }
+@media print {
+    body { background: none; }
+    body > *:not(#printSheet) { display: none !important; }
+    #printSheet { display: block; }
+    .print-page { margin: 0; font: 10pt/1.2 ui-monospace, Menlo, Consolas, monospace; white-space: pre-wrap; break-after: page; }
+    .print-page:last-child { break-after: auto; }
+}

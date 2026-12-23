@@ -9,6 +9,8 @@ export default {
     'Generate test': 'Blatt erstellen',
     'Download test (.txt)': 'Blatt herunterladen (.txt)',
     'Download answers (.txt)': 'Lösungen herunterladen (.txt)',
+    'Print test': 'Blatt drucken',
+    'Print answers': 'Lösungen drucken',
     'Download answers with working (.txt)': 'Lösungen mit Rechenweg herunterladen (.txt)',
     'Show answers': 'Lösungen zeigen',
     'Check answers': 'Antworten prüfen',

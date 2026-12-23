@@ -196,6 +196,25 @@ function downloadText(filename, text) {
     URL.revokeObjectURL(link.href);
 }
 
+// Fills the print area with the text pages: a form feed in the text starts a new page.
+function setPrintSheet(text) {
+    const sheet = byId('printSheet');
+    sheet.innerHTML = '';
+    for (const page of text.split('\f')) {
+        const pre = document.createElement('pre');
+        pre.className = 'print-page';
+        pre.textContent = page.replace(/^\n+/, '');
+        sheet.appendChild(pre);
+    }
+}
+
+// Prints the answers, then puts the test back, so that Ctrl+P prints the test.
+function printText(text) {
+    setPrintSheet(text);
+    window.print();
+    setPrintSheet(buildText(currentTest, false));
+}
+
 function showTestHeader(test) {
     byId('testMeta').textContent = say('Test') + ' ' + test.number + '  ·  ' + test.date + '  ·  ID: ' + test.id;
     byId('score').textContent = test.score === null ? '' : test.score;
@@ -208,6 +227,7 @@ function answerText(problem) {
 
 function showTest(test) {
     currentTest = test;
+    setPrintSheet(buildText(test, false));
 
     byId('test').hidden = false;
     byId('testTitle').textContent = test.title;
@@ -455,6 +475,8 @@ function init() {
     byId('downloadSteps').onclick = () => {
         downloadText('test-' + currentTest.number + '-working.txt', buildStepsText(currentTest));
     };
+    byId('printQuestions').onclick = () => printText(buildText(currentTest, false));
+    byId('printAnswers').onclick = () => printText(buildText(currentTest, true));
     byId('check').onclick = checkAnswers;
     byId('showAnswers').onclick = showAnswers;
 

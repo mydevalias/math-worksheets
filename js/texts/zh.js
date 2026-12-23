@@ -9,6 +9,8 @@ export default {
     'Generate test': '生成试卷',
     'Download test (.txt)': '下载试卷 (.txt)',
     'Download answers (.txt)': '下载答案 (.txt)',
+    'Print test': '打印试卷',
+    'Print answers': '打印答案',
     'Download answers with working (.txt)': '下载答案和解题过程 (.txt)',
     'Show answers': '显示答案',
     'Check answers': '检查答案',
