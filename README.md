@@ -37,6 +37,8 @@ Measures and Thinking.
   Every fact comes once before any repeats. `x` can also be shown as groups of dots, `●●●● ●●●● ●●●●`.
 - **Adding a list of numbers:** 3 to 6 numbers, e.g. `546 + 462 + 795 + 431`, to add in columns. Easy has
   at least one carry, medium carries in the ones and tens, hard mixes 2 to 4 digits and carries in every column.
+- **Times and divided by 10, 100, 1000:** `47 x 100 = 4700`, `3500 : 10 = 350`. Divisions are exact, and on
+  medium and hard many numbers have a 0 inside or at the end (`305 x 100`). Every sign and power take turns.
 - **Missing number:** `a + 35 = 82`, `48 : a = 6`: one operation, a gentler step before equations.
   Pick one or more of `+ - x :`. Or hide the sign instead, `12 ? 3 = 4`: only one of the four signs fits
   (never `2 ? 2 = 4`), and the signs come equally often in a mixed order.
