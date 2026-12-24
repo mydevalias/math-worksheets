@@ -56,6 +56,8 @@ Measures and Thinking.
 - **Number facts:** `GCD (24, 36) = 12`, `LCM (6, 8) = 24`, prime factors `60 = 2 x 2 x 3 x 5` and
   `average of (12, 15, 18) = 15`, one kind or several taking turns. Neither number of a GCD or LCM divides
   the other, the GCD is at least 2, beyond easy the LCM is never just the product, and averages are whole.
+- **Percent:** `25% of 80 = 20` (always a whole answer), `3/4 = 75 %` and `40% = 2/5` (simplest form). Easy
+  uses 10, 20, 25 and 50%, medium the usual ones like 15 and 75%, hard any other percent.
 - **Rounding:** `4768 to the nearest 100 = 4800`, including the tricky half-way and carry-over cases.
 - **Compare:** `7 x 8 ? 72 - 15`, answered with `<`, `>` or `=`; the two sides are close, or on easy
   have the same digits in other places.

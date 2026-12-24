@@ -17,6 +17,7 @@ import { expressionsType } from './expressions.js';
 import { equationsType } from './equations.js';
 import { remainderType } from './remainder.js';
 import { fractionsType } from './fractions.js';
+import { percentType } from './percent.js';
 import { roundingType } from './rounding.js';
 import { compareType } from './compare.js';
 import { patternsType } from './patterns.js';
@@ -29,7 +30,7 @@ import { puzzlesType } from './puzzles.js';
 
 export const PROBLEM_TYPES = [
     simpleType, tablesType, addingType, tensType, missingType, expressionsType, equationsType,
-    remainderType, fractionsType, roundingType, compareType, patternsType, unitsType, romanType, placeType, factorsType, wordType, puzzlesType,
+    remainderType, fractionsType, percentType, roundingType, compareType, patternsType, unitsType, romanType, placeType, factorsType, wordType, puzzlesType,
 ];
 
 // The page shows a topic first, then the types in it, so the list never gets long.
@@ -38,7 +39,7 @@ export const TOPICS = [
     { id: 'calculate', name: 'Calculate', hint: '+ - x :', types: ['simple', 'tables', 'adding', 'tens', 'missing', 'remainder'] },
     { id: 'expressions', name: 'Brackets and equations', hint: '(3 + 4) x 5, a + 3 = 8', types: ['expressions', 'equations'] },
     { id: 'numbers', name: 'Numbers', hint: 'place value, compare, round', types: ['place', 'compare', 'rounding', 'patterns', 'roman', 'factors'] },
-    { id: 'fractions', name: 'Fractions and percent', hint: '1/2, 25%', types: ['fractions'] },
+    { id: 'fractions', name: 'Fractions and percent', hint: '1/2, 25%', types: ['fractions', 'percent'] },
     { id: 'measures', name: 'Measures', hint: 'length, mass, time', types: ['units'] },
     { id: 'thinking', name: 'Thinking', hint: 'word problems, brain teasers', types: ['word', 'puzzles'] },
 ];
