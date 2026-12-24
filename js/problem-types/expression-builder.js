@@ -7,7 +7,8 @@
 //      are exact, subtractions never go below 1, and there is no x 1, : 1 or + 0.
 //
 // When both kinds of operation are picked (+ or - with x or :), every problem also
-// has a "trap": working strictly left to right gives a wrong answer.
+// has a "trap": working strictly left to right gives a wrong answer. (Not when a fixed
+// number of operations leaves no room for one beside the brackets.)
 //
 // Used by expressions.js and equations.js. The expression is a tree:
 //   number: { leaf: true, value, form }   form: 'number', 'square', 'cube' or 'root'
@@ -79,6 +80,39 @@ export function chainOperations(settings) {
     return settings.operations.filter((op) => FOUR_OPERATIONS.includes(op));
 }
 
+// The number of + - x : in every problem, or null for as many as the difficulty gives.
+// Saved settings from before this choice existed have none: they get the mixed default.
+export function fixedOperationCount(settings) {
+    if (settings.operationCount === undefined || settings.operationCount === 'mixed') {
+        return null;
+    }
+    return Number(settings.operationCount);
+}
+
+// Brackets nested `depth` deep take an operation inside each pair and one outside them all.
+// With only + and x a bracket matters only as a sum times something, e.g. [(2 + 3) x 4 + 1] x 2,
+// so each pair takes two. Without -, ( ) [ ] { } with 4 operations almost never works out
+// (found by trying every choice), so it takes 5.
+function fewestOperations(depth, ops) {
+    if (!ops.includes('-') && !ops.includes(':')) {
+        return 2 * depth;
+    }
+    if (!ops.includes('-') && depth === 3) {
+        return 5;
+    }
+    return depth + 1;
+}
+
+// Every problem gets a trap when both kinds of operation are picked and there is room for one:
+// with brackets, the trap takes one operation more than the brackets do.
+function wantsTrap(ops, depth, count) {
+    const bothKinds = ops.some((op) => !isProduct(op)) && ops.some(isProduct);
+    if (!bothKinds || count === null) {
+        return bothKinds;
+    }
+    return depth === 0 ? count >= 2 : count >= depth + 2;
+}
+
 function extraOperations(settings) {
     return settings.operations.filter((op) => EXTRAS.includes(op));
 }
@@ -106,6 +140,18 @@ export function validateExpressionSettings(settings) {
     }
     if (!LEVELS[settings.difficulty]) {
         return 'Unknown difficulty.';
+    }
+    const count = fixedOperationCount(settings);
+    if (count !== null && !(Number.isInteger(count) && count >= 2 && count <= 6)) {
+        return 'Unknown number of operations.';
+    }
+    if (count !== null && count < fewestOperations(brackets, ops)) {
+        return 'With these brackets and operations, each problem needs at least ' +
+            fewestOperations(brackets, ops) + ' operations. Pick a bigger number or fewer brackets.';
+    }
+    // 2 x 2 x 2 x 2 x 2 is already 32, and 100 : 2 : 2 : 2 : 2 is no whole number.
+    if (count !== null && count >= 4 && settings.difficulty === 'easy' && ops.length === 1 && isProduct(ops[0])) {
+        return 'On easy, only ' + ops[0] + ' with 4 or more operations goes past the times tables. Pick fewer operations or add another one.';
     }
     // Each x (...) multiplies a bracket, and three of them outgrow the times tables.
     if (settings.difficulty === 'easy' && brackets === 3 && !ops.includes('-') && !ops.includes(':')) {
@@ -739,19 +785,22 @@ function makeTrap(opCount, ctx) {
     };
 }
 
-function makeShape(settings, level, state, wantsTrap, attempt) {
+function makeShape(settings, level, state, withTrap, attempt) {
     const ops = chainOperations(settings);
     const need = Number(settings.brackets);
+    const count = fixedOperationCount(settings);
     const ctx = { ops, counts: Object.assign({}, state.counts), calls: 0 };
     let shape;
-    if (need === 0 && wantsTrap) {
-        shape = makeTrap(randomInt(level.plainOps[0], level.plainOps[1]), ctx);
-    } else if (need === 0) {
-        shape = makePlain(randomInt(level.plainOps[0], level.plainOps[1]), ops, ctx);
+    if (need === 0) {
+        const opCount = count ?? randomInt(level.plainOps[0], level.plainOps[1]);
+        shape = withTrap ? makeTrap(opCount, ctx) : makePlain(opCount, ops, ctx);
     } else {
+        // Brackets nested `need` deep take need + 1 operations; `extra` are the others.
         let extra = randomInt(level.extraOps[0], level.extraOps[1]);
-        // Brackets take two operations; the trap needs at least one more.
-        if (wantsTrap) {
+        if (count !== null) {
+            extra = count - need - 1;
+        } else if (withTrap) {
+            // The trap needs at least one more.
             extra = Math.max(extra, 1);
         }
         shape = makeBracketed(need, extra, ops, ctx);
@@ -759,9 +808,14 @@ function makeShape(settings, level, state, wantsTrap, attempt) {
     if (shape === null || shape.leaf || markBrackets(shape) !== need) {
         return null;
     }
-    if (wantsTrap && !hasTrap(shape)) {
-        // Rarely needed: after many tries, add the trap in front, as in 7 + 2 x (...)
-        if (attempt < 100 || !isProduct(shape.op)) {
+    // makeBracketed sometimes adds an operation, when only that makes the brackets matter.
+    if (count !== null && countOps(shape) !== count) {
+        return null;
+    }
+    if (withTrap && !hasTrap(shape)) {
+        // Rarely needed: after many tries, add the trap in front, as in 7 + 2 x (...),
+        // unless that would make one operation too many.
+        if (attempt < 100 || !isProduct(shape.op) || count !== null) {
             return null;
         }
         const op = pickBalanced(ops.filter((o) => !isProduct(o)).map((o) => ({ op: o })), ctx).op;
@@ -797,15 +851,20 @@ export function makeExpressionProblem(settings, sheet, maxLength, withUnknown) {
     const ops = chainOperations(settings);
     const extras = extraOperations(settings);
     const state = sheetState(sheet);
-    const wantsTrap = ops.some((op) => !isProduct(op)) && ops.some(isProduct);
+    const trap = wantsTrap(ops, Number(settings.brackets), fixedOperationCount(settings));
 
-    for (let attempt = 0; attempt < 400; attempt++) {
-        const made = makeShape(settings, level, state, wantsTrap, attempt);
+    // A fixed number of operations allows far fewer shapes, and most tries at one fail:
+    // more tries, and shapes may repeat sooner.
+    const fixed = fixedOperationCount(settings) !== null;
+    const attempts = fixed ? 1000 : 400;
+    const newShapeAttempts = fixed ? 100 : 200;
+    for (let attempt = 0; attempt < attempts; attempt++) {
+        const made = makeShape(settings, level, state, trap, attempt);
         if (made === null) {
             continue;
         }
         // A new shape for every problem, unless the settings allow only a few.
-        if (state.shapes.has(made.signature) && attempt < 200) {
+        if (state.shapes.has(made.signature) && attempt < newShapeAttempts) {
             continue;
         }
         let tree = null;
@@ -818,7 +877,7 @@ export function makeExpressionProblem(settings, sheet, maxLength, withUnknown) {
             continue;
         }
         markBrackets(tree);
-        if (wantsTrap && leftToRight(tree) === tree.value) {
+        if (trap && leftToRight(tree) === tree.value) {
             continue;
         }
         if (!bracketsAllMatter(tree)) {

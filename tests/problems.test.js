@@ -158,9 +158,12 @@ function checkExpression(expression, answer, settings) {
     }
 
     // The trap: when both kinds of operation are picked, left to right goes wrong.
+    // A fixed number of operations can leave no room for it: brackets take depth + 1.
     const four = operations.filter((op) => FOUR.includes(op));
     const bothKinds = four.some((op) => op === '+' || op === '-') && four.some((op) => op === 'x' || op === ':');
-    if (bothKinds) {
+    const count = Number(settings.operationCount);
+    const noRoom = depth > 0 && count < depth + 2;
+    if (bothKinds && !noRoom) {
         assert.notEqual(leftToRight(expression), answer, 'no left-to-right trap in ' + expression);
     }
 }
@@ -234,6 +237,84 @@ for (const type of ['expressions', 'equations']) {
         }
     }
 }
+
+// ---------- A fixed number of operations per problem ----------
+
+function operationsIn(expression) {
+    return (expression.match(/ [+\-x:] /g) || []).length;
+}
+
+// What the settings page refuses, in the order it checks.
+function countRefusal(settings) {
+    const four = settings.operations.filter((op) => FOUR.includes(op));
+    const depth = Number(settings.brackets);
+    const count = Number(settings.operationCount);
+    if (depth > 0 && four.length === 1 && (four[0] === '+' || four[0] === 'x')) {
+        return /brackets never change the result/;
+    }
+    let fewest = depth + 1;
+    if (!four.includes('-') && !four.includes(':')) {
+        fewest = 2 * depth;
+    } else if (!four.includes('-') && depth === 3) {
+        fewest = 5;
+    }
+    if (count < fewest) {
+        return new RegExp('each problem needs at least ' + fewest + ' operations');
+    }
+    if (settings.difficulty === 'easy' && count >= 4 && four.length === 1 && (four[0] === 'x' || four[0] === ':')) {
+        return /goes past the times tables/;
+    }
+    return refusal(settings);
+}
+
+const COUNT_OP_SETS = [FOUR, ['+', 'x'], ['-', ':'], [':'], ['x'], ['+', 'x', ':'], ['-', 'x', ':', '^'], ['+', '-', '√']];
+
+for (const type of ['expressions', 'equations']) {
+    for (const difficulty of ['easy', 'medium', 'hard']) {
+        for (const brackets of ['0', '1', '2', '3']) {
+            for (const operations of COUNT_OP_SETS) {
+                test(`${type} ${difficulty}, brackets ${brackets}, ${operations.join('')}, 2 to 6 operations`, () => {
+                    for (const operationCount of ['2', '3', '4', '5', '6']) {
+                        const settings = { type, count: 12, operations, brackets, difficulty, operationCount };
+                        const outcome = generateTest(settings);
+                        const refused = countRefusal(settings);
+                        if (refused) {
+                            assert.match(outcome.error, refused, JSON.stringify(settings));
+                            continue;
+                        }
+                        assert.equal(outcome.error, undefined, JSON.stringify(settings));
+                        assert.equal(outcome.test.problems.length, 12);
+                        assert.match(outcome.test.title, new RegExp(', ' + operationCount + ' operations\\)'));
+                        for (const p of outcome.test.problems) {
+                            const left = p.text.split(' = ')[0];
+                            assert.equal(operationsIn(left), Number(operationCount), p.text);
+                            if (type === 'expressions') {
+                                checkExpression(p.text, p.answer, settings);
+                                checkExpressionSteps(p);
+                            } else {
+                                checkEquation(p, settings);
+                            }
+                        }
+                    }
+                });
+            }
+        }
+    }
+}
+
+test('mixed is the default number of operations, and keeps 2 to 6 as before', () => {
+    for (const id of ['expressions', 'equations']) {
+        const field = findType(id).fields.find((f) => f.name === 'operationCount');
+        assert.equal(field.default, 'mixed');
+    }
+    // Saved settings from before the choice existed have no operationCount.
+    for (const operationCount of [undefined, 'mixed']) {
+        const { test: sheet } = generateTest({ type: 'expressions', count: 28, operations: FOUR, brackets: '1', difficulty: 'hard', operationCount });
+        const counts = new Set(sheet.problems.map((p) => operationsIn(p.text)));
+        assert.ok(counts.size >= 2, 'one length only: ' + [...counts]);
+        assert.doesNotMatch(sheet.title, /operations\)/);
+    }
+});
 
 // Each working line is worth the answer, and the last one is just the answer.
 function checkExpressionSteps(p) {
