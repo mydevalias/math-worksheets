@@ -28,8 +28,12 @@ Numbers go up by one for every new test and are never given twice, even after a 
 
 ## Problem types
 
+The page shows them by topic: Calculate, Numbers, Fractions and percent, Measures and Thinking.
+
 - **One operation (digits):** e.g. `47 x 382`, with the number of digits on each side. Pick one or more
   of `+ - x :`; they are used about equally, and `-` and `:` put the longer number first. For `+` and `-` you can ask for problems with or without carrying (borrowing).
+- **Times tables:** only the tables you pick (2 to 12), with `x`, `:` or both, e.g. `7 x 8`, `56 : 7`.
+  Every fact comes once before any repeats. `x` can also be shown as groups of dots, `●●●● ●●●● ●●●●`.
 - **Missing number:** `a + 35 = 82`, `48 : a = 6`: one operation, a gentler step before equations.
   Pick one or more of `+ - x :`.
 - **Order of operations with brackets:** e.g. `{[(12 + 8) : 4 + 3] x 2 - 5} : 3`.

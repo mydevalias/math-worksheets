@@ -9,6 +9,7 @@
 // makeProblem), and answerLabel on a problem ("Answer:", as a question in words does not end in "=").
 
 import { simpleType } from './simple.js';
+import { tablesType } from './tables.js';
 import { missingType } from './missing.js';
 import { expressionsType } from './expressions.js';
 import { equationsType } from './equations.js';
@@ -23,14 +24,14 @@ import { wordType } from './word.js';
 import { puzzlesType } from './puzzles.js';
 
 export const PROBLEM_TYPES = [
-    simpleType, missingType, expressionsType, equationsType,
+    simpleType, tablesType, missingType, expressionsType, equationsType,
     remainderType, fractionsType, roundingType, compareType, patternsType, unitsType, romanType, wordType, puzzlesType,
 ];
 
 // The page shows a topic first, then the types in it, so the list never gets long.
 // Every type is in exactly one topic; the first type of a topic is picked with it.
 export const TOPICS = [
-    { id: 'calculate', name: 'Calculate', hint: '+ - x : ( )', types: ['simple', 'missing', 'remainder', 'expressions', 'equations'] },
+    { id: 'calculate', name: 'Calculate', hint: '+ - x : ( )', types: ['simple', 'tables', 'missing', 'remainder', 'expressions', 'equations'] },
     { id: 'numbers', name: 'Numbers', hint: 'compare, round, patterns', types: ['compare', 'rounding', 'patterns', 'roman'] },
     { id: 'fractions', name: 'Fractions and percent', hint: '1/2, 25%', types: ['fractions'] },
     { id: 'measures', name: 'Measures', hint: 'length, mass, time', types: ['units'] },
