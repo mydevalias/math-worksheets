@@ -47,6 +47,8 @@ Measures and Thinking.
   unknown is `a`). On harder levels `a` sits deeper, so it takes more steps to undo.
 - **Division with remainder:** `47 : 5 = 9 r 2` (typed as `9 r 2`, `9r2` or `9 rest 2`).
 - **Fraction of a number:** `3/4 of 20 = 15`.
+- **Place value:** `value of 7 in 4738 = 700` (no digit twice, so one answer; the places take turns), or
+  expanded form, `4038 = 4000 + 30 + 8`, often with a 0 on medium and hard.
 - **Rounding:** `4768 to the nearest 100 = 4800`, including the tricky half-way and carry-over cases.
 - **Compare:** `7 x 8 ? 72 - 15`, answered with `<`, `>` or `=`; the two sides are close, or on easy
   have the same digits in other places.

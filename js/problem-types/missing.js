@@ -55,16 +55,20 @@ function signsThatFit({ left, right, result }) {
     return Object.keys(SIGNS).filter((sign) => SIGNS[sign](left, right) === result);
 }
 
-function makeSignProblem(operation, level) {
+// `used`: the problems already on the sheet. Skipping them here, not in generateTest,
+// keeps the turns of the signs, so each comes equally often.
+function makeSignProblem(operation, level, used) {
     for (let attempt = 0; attempt < 100; attempt++) {
         const numbers = operation === '+' || operation === '-' ? makeSum(level) : makeProduct(level);
         const question = signQuestion(operation, numbers);
-        if (signsThatFit(question).length !== 1) {
+        const { left, right, result } = question;
+        const text = left + ' ? ' + right + ' = ' + result;
+        if (signsThatFit(question).length !== 1 || (used.has(text) && attempt < 90)) {
             continue;
         }
-        const { left, right, result } = question;
+        used.add(text);
         return {
-            text: left + ' ? ' + right + ' = ' + result,
+            text,
             unknown: '?',
             answer: operation,
             steps: [left + ' ' + operation + ' ' + right + ' = ' + result],
@@ -151,7 +155,8 @@ export const missingType = {
         sheet.nextMissing = turn + 1;
         const operation = operations[turn % operations.length];
         if (settings.hide === 'sign') {
-            return makeSignProblem(operation, level);
+            sheet.signTexts ??= new Set();
+            return makeSignProblem(operation, level, sheet.signTexts);
         }
         const form = FORMS[operation][Math.floor(turn / operations.length) % 2];
         const numbers = operation === '+' || operation === '-' ? makeSum(level) : makeProduct(level);
