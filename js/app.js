@@ -2,7 +2,7 @@
 
 import { hasHelp } from '../help/topics.js';
 import { TOPICS, findType, topicOf } from './problem-types/index.js';
-import { generateTest, buildText, buildStepsText, question, isCorrect, translateProblem, textWidth } from './worksheet.js';
+import { generateTest, buildText, buildStepsText, question, isCorrect, translateProblem, textWidth, shownAnswer } from './worksheet.js';
 import { firstLanguage, showFlags } from './language.js';
 import { translate } from './texts/index.js';
 import { loadAllTests, saveTest, saveNewTest, findTest, deleteTest } from './storage.js';
@@ -258,7 +258,7 @@ function showTestHeader(test) {
 
 // "345 cm", or just "345"
 function answerText(problem) {
-    return problem.answer + (problem.answerUnit ? ' ' + problem.answerUnit : '');
+    return shownAnswer(problem) + (problem.answerUnit ? ' ' + problem.answerUnit : '');
 }
 
 function showTest(test) {
@@ -342,7 +342,7 @@ function checkAnswers() {
             if (!item.querySelector('.shown-answer')) {
                 const correction = document.createElement('span');
                 correction.className = 'correction';
-                correction.textContent = test.problems[i].answer;
+                correction.textContent = shownAnswer(test.problems[i]);
                 item.appendChild(correction);
             }
         }
@@ -366,7 +366,7 @@ function showAnswers() {
         if (!items[i].querySelector('.shown-answer')) {
             const answer = document.createElement('span');
             answer.className = 'shown-answer';
-            answer.textContent = test.problems[i].answer;
+            answer.textContent = shownAnswer(test.problems[i]);
             items[i].appendChild(answer);
         }
     }

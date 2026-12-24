@@ -40,6 +40,12 @@ export function question(problem) {
     return problem.text + ' =';
 }
 
+// The answer as the sheet shows it: a decimal answer is a number for checking (2.5 and
+// 2,5 are both right) but is shown as the sheet writes decimals, given as shownAnswer.
+export function shownAnswer(problem) {
+    return problem.shownAnswer ?? String(problem.answer);
+}
+
 // Whether what was typed is the answer. Numbers may be typed with spaces (1 000);
 // text answers (9 r 2, XLVII) ignore spaces and capitals, and "rest" counts as "r".
 export function isCorrect(problem, typed) {
@@ -168,7 +174,7 @@ function headerLines(test, heading) {
 function blankWidth(test) {
     let longestAnswer = 0;
     for (const p of test.problems) {
-        longestAnswer = Math.max(longestAnswer, String(p.answer).length);
+        longestAnswer = Math.max(longestAnswer, shownAnswer(p).length);
     }
     return Math.max(8, longestAnswer + 2);
 }
@@ -177,7 +183,7 @@ function blankWidth(test) {
 function problemLine(test, index, withAnswer) {
     const p = test.problems[index];
     const width = blankWidth(test);
-    const answer = withAnswer ? String(p.answer).padEnd(width) : '_'.repeat(width);
+    const answer = withAnswer ? shownAnswer(p).padEnd(width) : '_'.repeat(width);
     const number = String(index + 1).padStart(String(test.problems.length).length);
     return number + ') ' + question(p) + ' ' + answer + (p.answerUnit ? ' ' + p.answerUnit : '');
 }

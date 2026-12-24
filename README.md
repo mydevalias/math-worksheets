@@ -28,8 +28,8 @@ Numbers go up by one for every new test and are never given twice, even after a 
 
 ## Problem types
 
-The page shows them by topic: Calculate, Brackets and equations, Numbers, Fractions and percent,
-Measures and Thinking.
+The page shows them by topic: Calculate, Brackets and equations, Numbers, Fractions, decimals and
+percent, Measures and Thinking.
 
 - **One operation (digits):** e.g. `47 x 382`, with the number of digits on each side. Pick one or more
   of `+ - x :`; they are used about equally, and `-` and `:` put the longer number first. For `+` and `-` you can ask for problems with or without carrying (borrowing).
@@ -56,6 +56,9 @@ Measures and Thinking.
 - **Number facts:** `GCD (24, 36) = 12`, `LCM (6, 8) = 24`, prime factors `60 = 2 x 2 x 3 x 5` and
   `average of (12, 15, 18) = 15`, one kind or several taking turns. Neither number of a GCD or LCM divides
   the other, the GCD is at least 2, beyond easy the LCM is never just the product, and averages are whole.
+- **Decimals:** `2.5 + 1.7`, `3.5 - 1.27`, `0.4 x 0.3 = 0.12`, `1.2 : 0.3 = 4`, worked out exactly. Sheets write
+  decimals with a point or a comma, as the language does or as picked; either is accepted as an answer.
+  Hard has the classic traps: different numbers of decimal places, and decimal times decimal.
 - **Percent:** `25% of 80 = 20` (always a whole answer), `3/4 = 75 %` and `40% = 2/5` (simplest form). Easy
   uses 10, 20, 25 and 50%, medium the usual ones like 15 and 75%, hard any other percent.
 - **Rounding:** `4768 to the nearest 100 = 4800`, including the tricky half-way and carry-over cases.
