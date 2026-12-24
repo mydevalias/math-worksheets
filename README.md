@@ -49,6 +49,9 @@ Measures and Thinking.
 - **Fraction of a number:** `3/4 of 20 = 15`.
 - **Place value:** `value of 7 in 4738 = 700` (no digit twice, so one answer; the places take turns), or
   expanded form, `4038 = 4000 + 30 + 8`, often with a 0 on medium and hard.
+- **Number facts:** `GCD (24, 36) = 12`, `LCM (6, 8) = 24`, prime factors `60 = 2 x 2 x 3 x 5` and
+  `average of (12, 15, 18) = 15`, one kind or several taking turns. Neither number of a GCD or LCM divides
+  the other, the GCD is at least 2, beyond easy the LCM is never just the product, and averages are whole.
 - **Rounding:** `4768 to the nearest 100 = 4800`, including the tricky half-way and carry-over cases.
 - **Compare:** `7 x 8 ? 72 - 15`, answered with `<`, `>` or `=`; the two sides are close, or on easy
   have the same digits in other places.
