@@ -63,6 +63,8 @@ Measures and Thinking.
   have the same digits in other places.
 - **Number patterns:** `4, 7, 10, 13, 16, a`; harder ones double, halve or change the step.
 - **Converting units:** `3 m 45 cm = ___ cm` for length, mass, capacity and time.
+- **Time:** adding times, `2 h 45 min + 1 h 30 min = 4 h 15 min`, and how long from one time to another,
+  `from 14:45 to 16:20 = 95 min`. Both always pass a full hour; easy uses quarter hours, hard any minute.
 - **Roman numerals:** `47 = XLVII` and back.
 - **Word problems:** a random problem from a growing set, in English, Chinese, Spanish, Hindi,
   Romanian or German. Each one is printed on its own A4 page, with room to work and a line for the answer.

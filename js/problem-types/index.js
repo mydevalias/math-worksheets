@@ -22,6 +22,7 @@ import { roundingType } from './rounding.js';
 import { compareType } from './compare.js';
 import { patternsType } from './patterns.js';
 import { unitsType } from './units.js';
+import { timeType } from './time.js';
 import { romanType } from './roman.js';
 import { placeType } from './place.js';
 import { factorsType } from './factors.js';
@@ -30,7 +31,7 @@ import { puzzlesType } from './puzzles.js';
 
 export const PROBLEM_TYPES = [
     simpleType, tablesType, addingType, tensType, missingType, expressionsType, equationsType,
-    remainderType, fractionsType, percentType, roundingType, compareType, patternsType, unitsType, romanType, placeType, factorsType, wordType, puzzlesType,
+    remainderType, fractionsType, percentType, roundingType, compareType, patternsType, unitsType, timeType, romanType, placeType, factorsType, wordType, puzzlesType,
 ];
 
 // The page shows a topic first, then the types in it, so the list never gets long.
@@ -40,7 +41,7 @@ export const TOPICS = [
     { id: 'expressions', name: 'Brackets and equations', hint: '(3 + 4) x 5, a + 3 = 8', types: ['expressions', 'equations'] },
     { id: 'numbers', name: 'Numbers', hint: 'place value, compare, round', types: ['place', 'compare', 'rounding', 'patterns', 'roman', 'factors'] },
     { id: 'fractions', name: 'Fractions and percent', hint: '1/2, 25%', types: ['fractions', 'percent'] },
-    { id: 'measures', name: 'Measures', hint: 'length, mass, time', types: ['units'] },
+    { id: 'measures', name: 'Measures', hint: 'length, mass, time', types: ['units', 'time'] },
     { id: 'thinking', name: 'Thinking', hint: 'word problems, brain teasers', types: ['word', 'puzzles'] },
 ];
 
