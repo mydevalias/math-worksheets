@@ -25,10 +25,14 @@ function nowText() {
         ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
 }
 
-// "12 + 8 =", or for an equation "3 x a + 5 = 26   a ="
+// "12 + 8 =", or for an equation "3 x a + 5 = 26   a =". A problem that already has its
+// result, such as "3 + 4 x 5 = 35" for putting in the brackets, gives its own `prompt`.
 export function question(problem) {
     if (problem.answerLabel) {
         return problem.text + ' ' + problem.answerLabel;
+    }
+    if (problem.prompt) {
+        return problem.text + ' ' + problem.prompt;
     }
     if (problem.unknown) {
         return problem.text + '   ' + problem.unknown + ' =';

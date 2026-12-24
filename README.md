@@ -41,6 +41,8 @@ Measures and Thinking.
   Pick one or more of `+ - x :`. Or hide the sign instead, `12 ? 3 = 4`: only one of the four signs fits
   (never `2 ? 2 = 4`), and the signs come equally often in a mixed order.
 - **Order of operations with brackets:** e.g. `{[(12 + 8) : 4 + 3] x 2 - 5} : 3`.
+- **Put in the brackets:** a task of order of operations: `3 + 4 x 5 = 35`, answered `(3 + 4) x 5`. One
+  pair of brackets, and only one place for it gives the result (every place is tried).
 - **Equations (find a):** e.g. `3 x a + 5 = 26   a = ___` (`x` is the multiplication sign, so the
   unknown is `a`). On harder levels `a` sits deeper, so it takes more steps to undo.
 - **Division with remainder:** `47 : 5 = 9 r 2` (typed as `9 r 2`, `9r2` or `9 rest 2`).

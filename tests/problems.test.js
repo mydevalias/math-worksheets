@@ -355,6 +355,78 @@ function checkEquation(p, settings) {
     assert.ok(last.startsWith('a = ') && last.endsWith(' = ' + p.answer), last);
 }
 
+// ---------- Put in the brackets ----------
+
+// Every way to put one pair of brackets around two or more numbers (not all of them),
+// worked out by the independent calculator above.
+function placementsGiving(flat, value) {
+    const parts = flat.split(' ');
+    const count = (parts.length + 1) / 2;
+    const found = [];
+    for (let first = 0; first < count; first++) {
+        for (let last = first + 1; last < count; last++) {
+            if (first === 0 && last === count - 1) {
+                continue;
+            }
+            const withBrackets = parts.map((part, i) => {
+                if (i === 2 * first) {
+                    return '(' + part;
+                }
+                return i === 2 * last ? part + ')' : part;
+            }).join(' ');
+            if (Math.abs(evaluate(withBrackets, { anyNumber: true }) - value) < 1e-9) {
+                found.push(withBrackets);
+            }
+        }
+    }
+    return found;
+}
+
+for (const difficulty of ['easy', 'medium', 'hard']) {
+    for (const operations of [FOUR, ['+', 'x'], ['-', ':'], ['+', '-', 'x']]) {
+        test(`put in the brackets ${difficulty} ${operations.join('')}`, () => {
+            for (const operationCount of ['mixed', '2', '4', '6']) {
+                const settings = { type: 'expressions', task: 'brackets', count: 25, operations, difficulty, operationCount };
+                const outcome = generateTest(settings);
+                if (difficulty === 'hard' && operationCount === '6') {
+                    assert.match(outcome.error, /at most 5 operations/);
+                    continue;
+                }
+                assert.equal(outcome.error, undefined, JSON.stringify(settings));
+                assert.match(outcome.test.title, /^Put in the brackets/);
+                for (const p of outcome.test.problems) {
+                    const [flat, result] = p.text.split(' = ');
+                    assert.equal(p.prompt, '→');
+                    assert.equal(p.answer.replace(/[()]/g, ''), flat, 'the answer is the problem with brackets: ' + p.text);
+                    assert.equal((p.answer.match(/\(/g) || []).length, 1, p.answer);
+                    assert.doesNotMatch(p.answer, /[[\]{}]/, p.answer);
+                    assert.equal(evaluate(p.answer), Number(result), p.answer);
+                    // Only one place works, and no brackets at all gives something else.
+                    assert.deepEqual(placementsGiving(flat, Number(result)), [p.answer], p.text);
+                    assert.notEqual(evaluate(flat, { anyNumber: true }), Number(result), 'no brackets needed: ' + p.text);
+                    assert.doesNotMatch(flat, /[x:] 1( |$)|(^| )1 x /, 'x 1 or : 1 in ' + flat);
+                    if (operationCount !== 'mixed') {
+                        assert.equal(operationsIn(flat), Number(operationCount), p.text);
+                    }
+                    // Typed with or without spaces, it counts.
+                    assert.ok(isCorrect(p, p.answer.replaceAll(' ', '')), p.answer);
+                }
+            }
+        });
+    }
+}
+
+test('putting in the brackets refuses squares and a single kind of operation', () => {
+    const base = { type: 'expressions', task: 'brackets', count: 10, difficulty: 'easy' };
+    assert.match(generateTest({ ...base, operations: [...FOUR, '^'] }).error, /\+ - x : only/);
+    assert.match(generateTest({ ...base, operations: ['+', '-'] }).error, /change nothing/);
+    assert.match(generateTest({ ...base, operations: FOUR, operationCount: '2' }).test.answerHint, /one pair of brackets/);
+    // Saved tests from before the choice have no task: they are worked out.
+    const old = generateTest({ type: 'expressions', count: 10, operations: FOUR, brackets: '1', difficulty: 'easy' });
+    assert.equal(old.test.answerHint, '');
+    assert.ok(old.test.problems.every((p) => typeof p.answer === 'number'));
+});
+
 test('harder equations take more steps to undo', () => {
     const steps = {};
     for (const difficulty of ['easy', 'hard']) {

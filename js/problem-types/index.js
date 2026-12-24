@@ -1,7 +1,7 @@
 // Every problem type the page offers. To add one, write a file like simple.js
 // (id, name, fields, validate, title, makeProblem) and list it here.
 // makeProblem(settings, sheet) returns { text, answer } and may add: steps (lines of
-// working), difficulty (easier first), unknown, answerUnit; `answerHint` on the type
+// working), difficulty (easier first), unknown, answerUnit, prompt (instead of "="); `answerHint` on the type
 // (a text, or a function of the settings) says how to write answers that are not plain numbers, and `oneColumn` keeps the page
 // to one problem per line.
 // Word problems also use: onePerPage (a printed page for each problem), defaultCount,

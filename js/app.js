@@ -284,6 +284,10 @@ function showTest(test) {
         label.textContent = String(i + 1).padStart(2) + ') ' + (p.answerLabel ? p.text : question(p));
         const input = document.createElement('input');
         input.inputMode = typeof p.answer === 'number' ? 'numeric' : 'text';
+        // Long written answers, such as a problem with its brackets, get a box to match.
+        if (String(p.answer).length > 8) {
+            input.style.width = (String(p.answer).length + 3) + 'ch';
+        }
         input.value = test.typed[i] || '';
         item.appendChild(label);
         if (p.answerLabel) {
