@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { generateTest, buildText, buildStepsText, isCorrect } from '../js/worksheet.js';
-import { findType, PROBLEM_TYPES } from '../js/problem-types/index.js';
+import { findType, PROBLEM_TYPES, TOPICS } from '../js/problem-types/index.js';
 
 // ---------- An independent calculator ----------
 
@@ -782,5 +782,13 @@ test('text file has every problem, its answer and its unit', () => {
     const working = buildStepsText(sheet);
     for (const p of sheet.problems) {
         assert.ok(working.includes(p.steps[0]), p.steps[0]);
+    }
+});
+
+test('every problem type is in exactly one topic, and every topic has a type', () => {
+    const listed = TOPICS.flatMap((topic) => topic.types);
+    assert.deepEqual([...listed].sort(), PROBLEM_TYPES.map((type) => type.id).sort());
+    for (const topic of TOPICS) {
+        assert.ok(topic.types.length >= 1 && topic.types.length <= 6, topic.id + ' has ' + topic.types.length + ' types');
     }
 });

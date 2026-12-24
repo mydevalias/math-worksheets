@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { LANGUAGE_NAMES } from '../js/language.js';
 import { LANGUAGES } from '../js/problem-types/word.js';
-import { PROBLEM_TYPES } from '../js/problem-types/index.js';
+import { PROBLEM_TYPES, TOPICS } from '../js/problem-types/index.js';
 import { TEXTS, translate } from '../js/texts/index.js';
 import { TEXTS as HELP_TEXTS } from '../help/texts/index.js';
 import { generateTest, buildText, buildStepsText, textWidth } from '../js/worksheet.js';
@@ -74,6 +74,14 @@ test('the texts of index.html and app.js are translated', () => {
     // Nothing in the page's HTML may be left without the mark.
     const body = html.slice(html.indexOf('<body>')).replace(/data-translate>[^<]+</g, '><');
     assert.doesNotMatch(body.replace(/<[^>]*>/g, ''), /[A-Za-z]/);
+});
+
+test('topic names and hints are translated', () => {
+    for (const code of CODES) {
+        for (const topic of TOPICS) {
+            assertTranslated(topic.name + ' ' + topic.hint, code);
+        }
+    }
 });
 
 test('names, labels and hints of every type are translated', () => {

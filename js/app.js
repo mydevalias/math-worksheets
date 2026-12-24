@@ -1,7 +1,7 @@
 // Page wiring: builds the settings form, shows tests, checks answers.
 
 import { hasHelp } from '../help/topics.js';
-import { PROBLEM_TYPES, findType } from './problem-types/index.js';
+import { TOPICS, findType, topicOf } from './problem-types/index.js';
 import { generateTest, buildText, buildStepsText, question, isCorrect, translateProblem, textWidth } from './worksheet.js';
 import { firstLanguage, showFlags } from './language.js';
 import { translate } from './texts/index.js';
@@ -73,9 +73,45 @@ function makeFieldControl(field) {
     throw new Error('Unknown field kind: ' + field.kind);
 }
 
+// ---------- Topic and problem type ----------
+
+// The type whose settings are on the page.
+let shownType = null;
+
+function pickedType() {
+    return findType(byId('field-pickType').querySelector('input:checked').value);
+}
+
+// The topic buttons, and under them the buttons for the types in the topic, with `typeId` on.
+function showTypePicker(typeId) {
+    const topic = topicOf(typeId);
+    const topics = makeChips({
+        name: 'pickTopic', default: topic.id,
+        options: TOPICS.map((t) => ({ value: t.id, label: t.name, hint: t.hint })),
+    }, false);
+    const types = makeChips({
+        name: 'pickType', default: typeId,
+        options: topic.types.map((id) => ({ value: id, label: findType(id).name, hint: '' })),
+    }, false);
+    topics.classList.add('word-chips');
+    types.classList.add('word-chips');
+    byId('topicChips').replaceChildren(topics);
+    byId('typeChips').replaceChildren(types);
+}
+
+// Keeps the number that was typed, except when going to or from word problems.
+function typePicked() {
+    const type = pickedType();
+    if (type.defaultCount || shownType.defaultCount) {
+        byId('count').value = type.defaultCount || DEFAULT_COUNT;
+    }
+    showTypeFields();
+}
+
 // `values`: what to start with instead of the defaults.
 function showTypeFields(values = {}) {
-    const type = findType(byId('type').value);
+    const type = pickedType();
+    shownType = type;
     showHelpLink('typeHelp', type.id);
     const container = byId('typeFields');
     container.innerHTML = '';
@@ -105,7 +141,7 @@ function isShown(field) {
 }
 
 function settingsChanged() {
-    const type = findType(byId('type').value);
+    const type = pickedType();
     for (const field of type.fields) {
         byId('wrapper-' + field.name).hidden = !isShown(field);
     }
@@ -125,7 +161,7 @@ function readFieldValue(field) {
 }
 
 function readSettings() {
-    const type = findType(byId('type').value);
+    const type = pickedType();
     const settings = { type: type.id, count: Number(byId('count').value), language };
     for (const field of type.fields) {
         if (isShown(field)) {
@@ -399,9 +435,6 @@ function showPageTexts() {
     }
     document.title = say('Math worksheet generator');
     byId('findId').placeholder = say('Test number (e.g. 12) or ID');
-    for (const option of byId('type').options) {
-        option.textContent = say(findType(option.value).name);
-    }
 }
 
 // The settings that were picked stay. An open test keeps the language it was made in,
@@ -411,6 +444,7 @@ function changeLanguage(code) {
     language = code;
     showFlags(byId('languages'), language, changeLanguage);
     showPageTexts();
+    showTypePicker(picked.type);
     showTypeFields(picked);
     byId('error').textContent = '';
     if (currentTest) {
@@ -424,23 +458,14 @@ function changeLanguage(code) {
 function init() {
     language = firstLanguage();
     showFlags(byId('languages'), language, changeLanguage);
-    const typeSelect = byId('type');
-    for (const type of PROBLEM_TYPES) {
-        const option = document.createElement('option');
-        option.value = type.id;
-        typeSelect.appendChild(option);
-    }
     showPageTexts();
-    let previousType = findType(typeSelect.value);
-    typeSelect.onchange = () => {
-        const type = findType(typeSelect.value);
-        // Keep the number that was typed, except when going to or from word problems.
-        if (type.defaultCount || previousType.defaultCount) {
-            byId('count').value = type.defaultCount || DEFAULT_COUNT;
-        }
-        previousType = type;
-        showTypeFields();
-    };
+    showTypePicker(TOPICS[0].types[0]);
+    // A topic button picks the first type in it; a type button just that type.
+    byId('topicChips').addEventListener('change', (event) => {
+        showTypePicker(TOPICS.find((topic) => topic.id === event.target.value).types[0]);
+        typePicked();
+    });
+    byId('typeChips').addEventListener('change', typePicked);
     byId('typeFields').addEventListener('input', settingsChanged);
     byId('moreExamples').onclick = showExamples;
     showTypeFields();

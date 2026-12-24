@@ -27,6 +27,20 @@ export const PROBLEM_TYPES = [
     remainderType, fractionsType, roundingType, compareType, patternsType, unitsType, romanType, wordType, puzzlesType,
 ];
 
+// The page shows a topic first, then the types in it, so the list never gets long.
+// Every type is in exactly one topic; the first type of a topic is picked with it.
+export const TOPICS = [
+    { id: 'calculate', name: 'Calculate', hint: '+ - x : ( )', types: ['simple', 'missing', 'remainder', 'expressions', 'equations'] },
+    { id: 'numbers', name: 'Numbers', hint: 'compare, round, patterns', types: ['compare', 'rounding', 'patterns', 'roman'] },
+    { id: 'fractions', name: 'Fractions and percent', hint: '1/2, 25%', types: ['fractions'] },
+    { id: 'measures', name: 'Measures', hint: 'length, mass, time', types: ['units'] },
+    { id: 'thinking', name: 'Thinking', hint: 'word problems, brain teasers', types: ['word', 'puzzles'] },
+];
+
+export function topicOf(typeId) {
+    return TOPICS.find((topic) => topic.types.includes(typeId));
+}
+
 export function findType(id) {
     return PROBLEM_TYPES.find((type) => type.id === id);
 }
