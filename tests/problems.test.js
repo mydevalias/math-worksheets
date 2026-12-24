@@ -585,6 +585,48 @@ for (const operations of [['+'], [':'], ['+', '-'], ['x', ':'], ['-', 'x', ':'],
     }
 }
 
+// ---------- Missing sign ----------
+
+const SIGN_RESULTS = { '+': (x, y) => x + y, '-': (x, y) => x - y, 'x': (x, y) => x * y, ':': (x, y) => x / y };
+
+for (const operations of [['+', '-'], ['x', ':'], ['+', 'x'], ['+', '-', 'x', ':']]) {
+    for (const difficulty of ['easy', 'medium', 'hard']) {
+        test(`missing sign ${operations.join('')} ${difficulty}`, () => {
+            const settings = { type: 'missing', hide: 'sign', count: 40, operations, difficulty };
+            const outcome = generateTest(settings);
+            assert.equal(outcome.error, undefined);
+            assert.match(outcome.test.answerHint, /missing sign/);
+            const used = {};
+            for (const p of outcome.test.problems) {
+                const [, left, right, result] = p.text.match(/^(\d+) \? (\d+) = (\d+)$/).map(Number);
+                assert.ok(left >= 2 && right >= 2 && result >= 2, p.text);
+                // Exactly one of the four signs fits, whichever were picked.
+                const fits = Object.keys(SIGN_RESULTS).filter((sign) => SIGN_RESULTS[sign](left, right) === result);
+                assert.deepEqual(fits, [p.answer], p.text);
+                assert.ok(operations.includes(p.answer), p.text);
+                assert.equal(p.unknown, '?');
+                used[p.answer] = (used[p.answer] || 0) + 1;
+            }
+            assert.deepEqual(Object.keys(used).sort(), [...operations].sort());
+            assert.ok(Math.min(...Object.values(used)) >= 0.8 * Math.max(...Object.values(used)), JSON.stringify(used));
+            // Mixed down the page, not + - x : + - x : in turn.
+            const answers = outcome.test.problems.map((p) => p.answer);
+            const inTurn = answers.every((answer, i) => i < operations.length || answer === answers[i - operations.length]);
+            assert.ok(!inTurn, 'answers in a fixed order: ' + answers.join(''));
+        });
+    }
+}
+
+test('missing sign needs two or more operations, and missing number is the default', () => {
+    const outcome = generateTest({ type: 'missing', hide: 'sign', count: 10, operations: ['+'], difficulty: 'easy' });
+    assert.match(outcome.error, /only one sign/);
+    assert.equal(findType('missing').fields.find((f) => f.name === 'hide').default, 'number');
+    // Saved tests from before the choice have no `hide`: they are missing numbers.
+    const old = generateTest({ type: 'missing', count: 10, operations: ['+'], difficulty: 'easy' });
+    assert.ok(old.test.problems.every((p) => p.unknown === 'a'));
+    assert.equal(old.test.answerHint, '');
+});
+
 // ---------- Compare ----------
 
 for (const difficulty of ['easy', 'medium', 'hard']) {

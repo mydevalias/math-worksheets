@@ -86,7 +86,10 @@ test('topic names and hints are translated', () => {
 
 test('names, labels and hints of every type are translated', () => {
     for (const type of PROBLEM_TYPES) {
-        const shown = [type.name, type.answerHint || ''];
+        // A hint may depend on the settings: then every one it can give.
+        const hints = typeof type.answerHint === 'function' ? allSettings(type).map((settings) => type.answerHint(settings))
+            : [type.answerHint || ''];
+        const shown = [type.name, ...new Set(hints)];
         for (const field of type.fields) {
             shown.push(field.label, ...(field.options || []).flatMap((option) => [option.label, option.hint]));
         }

@@ -1,5 +1,6 @@
 // Missing number: one operation with one number hidden, e.g. a + 35 = 82 or 48 : a = 6.
 // The step before equations.js, whose problems have at least two operations.
+// Or the sign hidden instead, e.g. 12 ? 3 = 4: then only one of + - x : may fit, so never 2 ? 2 = 4.
 // Every number is at least 2 and divisions are exact.
 
 import { randomInt } from '../random.js';
@@ -34,6 +35,47 @@ const FORMS = {
     ],
 };
 
+// What each sign gives for left ? right.
+const SIGNS = {
+    '+': (left, right) => left + right,
+    '-': (left, right) => left - right,
+    'x': (left, right) => left * right,
+    ':': (left, right) => left / right,
+};
+
+// left ? right = result for `operation`, from the two parts p and q and their sum or product.
+function signQuestion(operation, [p, q, whole]) {
+    if (operation === '+' || operation === 'x') {
+        return { left: p, right: q, result: whole };
+    }
+    return { left: whole, right: q, result: p };
+}
+
+function signsThatFit({ left, right, result }) {
+    return Object.keys(SIGNS).filter((sign) => SIGNS[sign](left, right) === result);
+}
+
+function makeSignProblem(operation, level) {
+    for (let attempt = 0; attempt < 100; attempt++) {
+        const numbers = operation === '+' || operation === '-' ? makeSum(level) : makeProduct(level);
+        const question = signQuestion(operation, numbers);
+        if (signsThatFit(question).length !== 1) {
+            continue;
+        }
+        const { left, right, result } = question;
+        return {
+            text: left + ' ? ' + right + ' = ' + result,
+            unknown: '?',
+            answer: operation,
+            steps: [left + ' ' + operation + ' ' + right + ' = ' + result],
+            // The signs take turns, so they come equally often; sorting by a random
+            // difficulty mixes them, or the answers would go + - x : + - x : down the page.
+            difficulty: Math.random(),
+        };
+    }
+    return null;
+}
+
 function makeSum(level) {
     const whole = randomInt(Math.max(level.part * 2, Math.floor(level.total / 4)), level.total);
     const p = randomInt(level.part, whole - level.part);
@@ -50,7 +92,17 @@ function makeProduct(level) {
 export const missingType = {
     id: 'missing',
     name: 'Missing number',
+    answerHint(settings) {
+        return settings.hide === 'sign' ? 'Write the missing sign: + - x or :' : '';
+    },
     fields: [
+        {
+            name: 'hide', label: 'What is missing', kind: 'choice', default: 'number',
+            options: [
+                { value: 'number', label: 'a + 35 = 82', hint: 'a number' },
+                { value: 'sign', label: '12 ? 3 = 4', hint: 'the sign' },
+            ],
+        },
         {
             name: 'operations', label: 'Operations (pick one or more)', kind: 'multi', default: ['+', '-', 'x', ':'],
             options: [
@@ -77,11 +129,18 @@ export const missingType = {
         if (!settings.operations.every((operation) => FORMS[operation])) {
             return 'Unknown operation.';
         }
+        if (settings.hide !== undefined && settings.hide !== 'number' && settings.hide !== 'sign') {
+            return 'Unknown choice of what is missing.';
+        }
+        if (settings.hide === 'sign' && settings.operations.length === 1) {
+            return 'With only one sign the answer is always the same. Pick two or more operations.';
+        }
         return LEVELS[settings.difficulty] ? '' : 'Unknown difficulty.';
     },
 
     title(settings) {
-        return 'Missing number [' + settings.operations.join(' ') + ']' + ' (' + settings.difficulty + ')';
+        const name = settings.hide === 'sign' ? 'Missing sign [' : 'Missing number [';
+        return name + settings.operations.join(' ') + ']' + ' (' + settings.difficulty + ')';
     },
 
     makeProblem(settings, sheet) {
@@ -91,6 +150,9 @@ export const missingType = {
         const turn = sheet.nextMissing || 0;
         sheet.nextMissing = turn + 1;
         const operation = operations[turn % operations.length];
+        if (settings.hide === 'sign') {
+            return makeSignProblem(operation, level);
+        }
         const form = FORMS[operation][Math.floor(turn / operations.length) % 2];
         const numbers = operation === '+' || operation === '-' ? makeSum(level) : makeProduct(level);
         const { text, answer, step, rank } = form(...numbers);

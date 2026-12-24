@@ -70,6 +70,14 @@ export function translateProblem(problem, language) {
     };
 }
 
+// What the sheet says about writing the answers; some types say it only for some settings.
+function answerHintOf(type, settings) {
+    if (typeof type.answerHint === 'function') {
+        return type.answerHint(settings);
+    }
+    return type.answerHint || '';
+}
+
 function makeTest(settings, sheet) {
     const type = findType(settings.type);
     if (!type) {
@@ -109,7 +117,7 @@ function makeTest(settings, sheet) {
         id: newId(),
         date: nowText(),
         title: type.onePerPage ? type.title(settings) : translate(type.title(settings), settings.language),
-        answerHint: translate(type.answerHint || '', settings.language),
+        answerHint: translate(answerHintOf(type, settings), settings.language),
         labels: LANGUAGES[settings.language || 'en'].labels,
         settings: settings,
         problems: problems,

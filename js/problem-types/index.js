@@ -2,7 +2,7 @@
 // (id, name, fields, validate, title, makeProblem) and list it here.
 // makeProblem(settings, sheet) returns { text, answer } and may add: steps (lines of
 // working), difficulty (easier first), unknown, answerUnit; `answerHint` on the type
-// says how to write answers that are not plain numbers, and `oneColumn` keeps the page
+// (a text, or a function of the settings) says how to write answers that are not plain numbers, and `oneColumn` keeps the page
 // to one problem per line.
 // Word problems also use: onePerPage (a printed page for each problem), defaultCount,
 // loadSheet(settings, count) (loads the problems first, and gives the `sheet` for

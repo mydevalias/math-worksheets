@@ -38,7 +38,8 @@ Measures and Thinking.
 - **Adding a list of numbers:** 3 to 6 numbers, e.g. `546 + 462 + 795 + 431`, to add in columns. Easy has
   at least one carry, medium carries in the ones and tens, hard mixes 2 to 4 digits and carries in every column.
 - **Missing number:** `a + 35 = 82`, `48 : a = 6`: one operation, a gentler step before equations.
-  Pick one or more of `+ - x :`.
+  Pick one or more of `+ - x :`. Or hide the sign instead, `12 ? 3 = 4`: only one of the four signs fits
+  (never `2 ? 2 = 4`), and the signs come equally often in a mixed order.
 - **Order of operations with brackets:** e.g. `{[(12 + 8) : 4 + 3] x 2 - 5} : 3`.
 - **Equations (find a):** e.g. `3 x a + 5 = 26   a = ___` (`x` is the multiplication sign, so the
   unknown is `a`). On harder levels `a` sits deeper, so it takes more steps to undo.
