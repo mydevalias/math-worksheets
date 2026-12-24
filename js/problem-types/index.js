@@ -4,6 +4,7 @@
 // working), difficulty (easier first), unknown, answerUnit, prompt (instead of "="); `answerHint` on the type
 // (a text, or a function of the settings) says how to write answers that are not plain numbers, and `oneColumn` keeps the page
 // to one problem per line.
+// signedAnswers: answers may be negative (the answer boxes then get a keyboard with a minus).
 // Word problems also use: onePerPage (a printed page for each problem), defaultCount,
 // loadSheet(settings, count) (loads the problems first, and gives the `sheet` for
 // makeProblem), and answerLabel on a problem ("Answer:", as a question in words does not end in "=").
@@ -12,6 +13,7 @@ import { simpleType } from './simple.js';
 import { tablesType } from './tables.js';
 import { addingType } from './adding.js';
 import { tensType } from './tens.js';
+import { negativesType } from './negatives.js';
 import { missingType } from './missing.js';
 import { expressionsType } from './expressions.js';
 import { equationsType } from './equations.js';
@@ -32,14 +34,14 @@ import { wordType } from './word.js';
 import { puzzlesType } from './puzzles.js';
 
 export const PROBLEM_TYPES = [
-    simpleType, tablesType, addingType, tensType, missingType, expressionsType, equationsType,
+    simpleType, tablesType, addingType, tensType, negativesType, missingType, expressionsType, equationsType,
     remainderType, fractionsType, decimalsType, percentType, roundingType, compareType, patternsType, unitsType, timeType, areaType, romanType, placeType, factorsType, wordType, puzzlesType,
 ];
 
 // The page shows a topic first, then the types in it, so the list never gets long.
 // Every type is in exactly one topic; the first type of a topic is picked with it.
 export const TOPICS = [
-    { id: 'calculate', name: 'Calculate', hint: '+ - x :', types: ['simple', 'tables', 'adding', 'tens', 'remainder'] },
+    { id: 'calculate', name: 'Calculate', hint: '+ - x :', types: ['simple', 'tables', 'adding', 'tens', 'remainder', 'negatives'] },
     { id: 'expressions', name: 'Brackets and equations', hint: 'a + 3 = 8, (3 + 4) x 5', types: ['missing', 'expressions', 'equations'] },
     { id: 'numbers', name: 'Numbers', hint: 'place value, compare, round', types: ['place', 'compare', 'rounding', 'patterns', 'roman', 'factors'] },
     { id: 'fractions', name: 'Fractions, decimals and percent', hint: '1/2, 2.5, 25%', types: ['fractions', 'decimals', 'percent'] },

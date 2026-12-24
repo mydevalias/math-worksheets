@@ -257,6 +257,10 @@ function showTestHeader(test) {
 }
 
 // "345 cm", or just "345"
+function typeOfTest(test) {
+    return findType(test.settings.type);
+}
+
 function answerText(problem) {
     return shownAnswer(problem) + (problem.answerUnit ? ' ' + problem.answerUnit : '');
 }
@@ -283,7 +287,9 @@ function showTest(test) {
         const label = document.createElement('span');
         label.textContent = String(i + 1).padStart(2) + ') ' + (p.answerLabel ? p.text : question(p));
         const input = document.createElement('input');
-        input.inputMode = typeof p.answer === 'number' ? 'numeric' : 'text';
+        // A phone's number keyboard may have no minus, so types with negative answers get the
+        // text keyboard on every problem: one only where the answer is negative would give it away.
+        input.inputMode = typeof p.answer === 'number' && !typeOfTest(test).signedAnswers ? 'numeric' : 'text';
         // Long written answers, such as a problem with its brackets, get a box to match.
         if (String(p.answer).length > 8) {
             input.style.width = (String(p.answer).length + 3) + 'ch';

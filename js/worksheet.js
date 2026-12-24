@@ -49,7 +49,8 @@ export function shownAnswer(problem) {
 // Whether what was typed is the answer. Numbers may be typed with spaces (1 000);
 // text answers (9 r 2, XLVII) ignore spaces and capitals, and "rest" counts as "r".
 export function isCorrect(problem, typed) {
-    const cleaned = typed.trim().toUpperCase().replace(/\s+/g, '').replace('REST', 'R');
+    // A typed minus may be the long one (−) that some keyboards give.
+    const cleaned = typed.trim().toUpperCase().replace(/\s+/g, '').replace('REST', 'R').replace(/\u2212/g, '-');
     if (cleaned === '') {
         return false;
     }

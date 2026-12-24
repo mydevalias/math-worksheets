@@ -39,6 +39,8 @@ percent, Measures and Thinking.
   at least one carry, medium carries in the ones and tens, hard mixes 2 to 4 digits and carries in every column.
 - **Times and divided by 10, 100, 1000:** `47 x 100 = 4700`, `3500 : 10 = 350`. Divisions are exact, and on
   medium and hard many numbers have a 0 inside or at the end (`305 x 100`). Every sign and power take turns.
+- **Negative numbers:** `4 - 9 = -5`, `5 - (-3) = 8`, `-12 : (-3) = 4`. Every problem has a negative number
+  in it or as its answer; a negative after a sign is in brackets. The answer boxes get a keyboard with a minus.
 - **Missing number:** `a + 35 = 82`, `48 : a = 6`: one operation, a gentler step before equations.
   Pick one or more of `+ - x :`. Or hide the sign instead, `12 ? 3 = 4`: only one of the four signs fits
   (never `2 ? 2 = 4`), and the signs come equally often in a mixed order.
