@@ -48,7 +48,9 @@ Measures and Thinking.
 - **Equations (find a):** e.g. `3 x a + 5 = 26   a = ___` (`x` is the multiplication sign, so the
   unknown is `a`). On harder levels `a` sits deeper, so it takes more steps to undo.
 - **Division with remainder:** `47 : 5 = 9 r 2` (typed as `9 r 2`, `9r2` or `9 rest 2`).
-- **Fraction of a number:** `3/4 of 20 = 15`.
+- **Fractions:** a fraction of a number, `3/4 of 20 = 15`; simplifying, `12/18 = 2/3` (never already
+  simplest, never a whole number); or adding and subtracting, `1/3 + 1/6 = 1/2`, with one denominator on
+  easy, one a multiple of the other on medium and neither on hard. Answers are in simplest form, between 0 and 1.
 - **Place value:** `value of 7 in 4738 = 700` (no digit twice, so one answer; the places take turns), or
   expanded form, `4038 = 4000 + 30 + 8`, often with a 0 on medium and hard.
 - **Number facts:** `GCD (24, 36) = 12`, `LCM (6, 8) = 24`, prime factors `60 = 2 x 2 x 3 x 5` and
